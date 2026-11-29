@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-11-29T12:00:33-05:00",
- "generated_at_utc": "2026-11-29T17:00:33+00:00",
+ "generated_at": "2026-11-29T12:15:28-05:00",
+ "generated_at_utc": "2026-11-29T17:15:28+00:00",
  "weekday": "Sunday",
  "date_label": "Sunday, November 29",
  "is_weekend": true,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-11-29T12:00:33-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-11-29T12:15:29-05:00",
+  "curve": [
+   {
+    "time": "2026-11-29T05:00",
+    "hour": 5,
+    "temp": 63.1,
+    "feels": 65.4,
+    "humidity": 89,
+    "pop": 0
+   },
+   {
+    "time": "2026-11-29T06:00",
+    "hour": 6,
+    "temp": 63.5,
+    "feels": 66.3,
+    "humidity": 89,
+    "pop": 0
+   },
+   {
+    "time": "2026-11-29T07:00",
+    "hour": 7,
+    "temp": 64.5,
+    "feels": 67.8,
+    "humidity": 91,
+    "pop": 1
+   },
+   {
+    "time": "2026-11-29T08:00",
+    "hour": 8,
+    "temp": 67.1,
+    "feels": 70.8,
+    "humidity": 88,
+    "pop": 2
+   },
+   {
+    "time": "2026-11-29T09:00",
+    "hour": 9,
+    "temp": 70.0,
+    "feels": 74.9,
+    "humidity": 88,
+    "pop": 1
+   },
+   {
+    "time": "2026-11-29T10:00",
+    "hour": 10,
+    "temp": 73.0,
+    "feels": 78.3,
+    "humidity": 82,
+    "pop": 2
+   },
+   {
+    "time": "2026-11-29T11:00",
+    "hour": 11,
+    "temp": 76.7,
+    "feels": 82.8,
+    "humidity": 81,
+    "pop": 1
+   },
+   {
+    "time": "2026-11-29T12:00",
+    "hour": 12,
+    "temp": 78.0,
+    "feels": 83.1,
+    "humidity": 75,
+    "pop": 1
+   },
+   {
+    "time": "2026-11-29T13:00",
+    "hour": 13,
+    "temp": 78.2,
+    "feels": 83.4,
+    "humidity": 77,
+    "pop": 2
+   },
+   {
+    "time": "2026-11-29T14:00",
+    "hour": 14,
+    "temp": 77.9,
+    "feels": 83.3,
+    "humidity": 79,
+    "pop": 3
+   },
+   {
+    "time": "2026-11-29T15:00",
+    "hour": 15,
+    "temp": 77.5,
+    "feels": 83.5,
+    "humidity": 82,
+    "pop": 3
+   },
+   {
+    "time": "2026-11-29T16:00",
+    "hour": 16,
+    "temp": 76.9,
+    "feels": 83.3,
+    "humidity": 85,
+    "pop": 3
+   },
+   {
+    "time": "2026-11-29T17:00",
+    "hour": 17,
+    "temp": 75.7,
+    "feels": 83.2,
+    "humidity": 89,
+    "pop": 4
+   },
+   {
+    "time": "2026-11-29T18:00",
+    "hour": 18,
+    "temp": 74.3,
+    "feels": 81.9,
+    "humidity": 92,
+    "pop": 4
+   },
+   {
+    "time": "2026-11-29T19:00",
+    "hour": 19,
+    "temp": 73.4,
+    "feels": 80.6,
+    "humidity": 93,
+    "pop": 4
+   },
+   {
+    "time": "2026-11-29T20:00",
+    "hour": 20,
+    "temp": 72.9,
+    "feels": 80.1,
+    "humidity": 94,
+    "pop": 3
+   },
+   {
+    "time": "2026-11-29T21:00",
+    "hour": 21,
+    "temp": 72.5,
+    "feels": 79.8,
+    "humidity": 94,
+    "pop": 3
+   }
+  ],
+  "current": {
+   "temp": 78.0,
+   "feels": 82.4,
+   "humidity": 75,
+   "wind_mph": 7.8,
+   "wind_dir": 124,
+   "observed_at": "2026-11-29T12:15"
+  },
+  "today": {
+   "high": 78.6,
+   "low": 62.6,
+   "feels_max": 83.5,
+   "pop_max": 6
+  },
+  "peak_feels": 83.5,
+  "peak_hour": 15
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-11-29T12:00:34-05:00",
+  "fetched_at": "2026-11-29T12:15:29-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-11-29T12:00:34-05:00",
+  "fetched_at": "2026-11-29T12:15:30-05:00",
   "aqi": 67,
   "category": "Moderate",
   "pm25": 15.6,
@@ -32,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-11-29T12:00:35-05:00",
+  "fetched_at": "2026-11-29T12:15:30-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -45,7 +198,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-11-29T12:00:35-05:00",
+  "fetched_at": "2026-11-29T12:15:31-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -81,14 +234,17 @@
    }
   ],
   "fl511_all": [
-   "Northeast | Duval | Jacksonville: There is a special event today in downtown Jacksonville. Expect heavy traffic and detours throughout the day. | Nov 29 2026, 10:02 AM"
+   "Northeast | Duval | Jacksonville: There is a special event today in downtown Jacksonville. Expect heavy traffic and detours throughout the day. | Nov 29 2026, 10:02 AM",
+   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Silver Alert has been issued for Laurel Henderson out of North Port. Look for a 2017 Blue Chevrolet Malibu, FL Tag FMZM62. Call *347 | Nov 29 2026, 11:59 AM"
   ],
-  "fl511_local": []
+  "fl511_local": [
+   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Silver Alert has been issued for Laurel Henderson out of North Port. Look for a 2017 Blue Chevrolet Malibu, FL Tag FMZM62. Call *347 | Nov 29 2026, 11:59 AM"
+  ]
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-11-29T12:00:36-05:00",
+  "fetched_at": "2026-11-29T12:15:31-05:00",
   "issued": "700 AM EST Sun Nov 29 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 291119\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 AM EST Sun Nov 29 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\n$$\nForecaster Cangialosi"
@@ -96,7 +252,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-11-29T12:00:36-05:00",
+  "fetched_at": "2026-11-29T12:15:31-05:00",
   "florida": "$3.3338",
   "national": "$3.5174",
   "diesel": "$5.4682",
@@ -105,7 +261,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-11-29T12:00:36-05:00",
+  "fetched_at": "2026-11-29T12:15:32-05:00",
   "streams": {
    "local": [
     {
@@ -346,15 +502,15 @@
    {
     "title": "Así cayó el edificio Invico de Pereira, primer gran infraestructura implosionada tras el terremoto del 10 de agosto",
     "url": "https://www.eltiempo.com/colombia/asi-cayo-el-edificio-invico-de-pereira-primer-gran-infraestructura-implosionada-tras-el-terremoto-del-10-de-agosto-3605336",
-    "published": "2026-11-29T11:27:55-05:00",
+    "published": "2026-11-29T11:57:04-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c50cf56daf.r_d.1500-834-0.jpeg",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c591ade360.png",
     "media_type": "image"
    },
    {
     "title": "Cuando el sur y el suroccidente colombianos se quedaron sin luz: la historia detrás de las explosiones que apagaron cinco departamentos",
     "url": "https://www.eltiempo.com/colombia/cali/cuando-el-sur-y-el-suroccidente-colombiano-se-quedaron-sin-luz-la-historia-detras-de-las-explosiones-que-apagaron-cinco-departamentos-3605325",
-    "published": "2026-11-29T11:42:19-05:00",
+    "published": "2026-11-29T12:01:32-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06beca12979.r_d.751-208-1.png",
     "media_type": "image"
@@ -478,29 +634,16 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-11-29T12:00:37-05:00",
+  "fetched_at": "2026-11-29T12:15:32-05:00",
   "items": [],
   "scanned": 0,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (173) + USGS (20)",
-  "fetched_at": "2026-11-29T12:00:38-05:00",
+  "source": "GDACS (173) + USGS (19)",
+  "fetched_at": "2026-11-29T12:15:34-05:00",
   "events": [
-   {
-    "lat": -35.8894,
-    "lon": 178.3801,
-    "kind": "earthquake",
-    "level": "orange",
-    "title": "M5.5 — 189 km N of Hicks Bay, New Zealand",
-    "place": "189 km N of Hicks Bay, New Zealand",
-    "severity": "M5.5",
-    "mag": 5.5,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
-    "when": 1795885804081,
-    "source": "USGS"
-   },
    {
     "lat": 6.5,
     "lon": 39.5,
@@ -1947,12 +2090,24 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033991",
     "when": "Sat, 21 Nov 2026 08:04:56 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": -12.520568014432802,
+    "lon": -63.866998488161855,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Bolivia, Brazil",
+    "place": "Bolivia, Brazil",
+    "severity": "Green impact for forestfire in 5779 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034085",
+    "when": "Thu, 26 Nov 2026 08:07:04 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 193,
+  "event_count": 192,
   "counts": {
    "red": 0,
-   "orange": 5,
+   "orange": 4,
    "green": 188
   },
   "failed_sources": [],
@@ -1961,7 +2116,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-11-29T12:00:38-05:00",
+  "fetched_at": "2026-11-29T12:15:34-05:00",
   "countries": [
    {
     "iso": "AFG",
@@ -2122,8 +2277,6 @@
   "countries_matched": 11,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
