@@ -1,38 +1,191 @@
 {
- "generated_at": "2026-11-29T06:45:34-05:00",
- "generated_at_utc": "2026-11-29T11:45:34+00:00",
+ "generated_at": "2026-11-29T07:00:33-05:00",
+ "generated_at_utc": "2026-11-29T12:00:33+00:00",
  "weekday": "Sunday",
  "date_label": "Sunday, November 29",
  "is_weekend": true,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-11-29T06:45:34-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-11-29T07:00:33-05:00",
+  "curve": [
+   {
+    "time": "2026-11-29T05:00",
+    "hour": 5,
+    "temp": 63.1,
+    "feels": 65.4,
+    "humidity": 89,
+    "pop": 0
+   },
+   {
+    "time": "2026-11-29T06:00",
+    "hour": 6,
+    "temp": 63.3,
+    "feels": 65.2,
+    "humidity": 89,
+    "pop": 0
+   },
+   {
+    "time": "2026-11-29T07:00",
+    "hour": 7,
+    "temp": 64.1,
+    "feels": 65.0,
+    "humidity": 88,
+    "pop": 1
+   },
+   {
+    "time": "2026-11-29T08:00",
+    "hour": 8,
+    "temp": 65.7,
+    "feels": 69.9,
+    "humidity": 93,
+    "pop": 1
+   },
+   {
+    "time": "2026-11-29T09:00",
+    "hour": 9,
+    "temp": 68.6,
+    "feels": 73.1,
+    "humidity": 93,
+    "pop": 1
+   },
+   {
+    "time": "2026-11-29T10:00",
+    "hour": 10,
+    "temp": 73.3,
+    "feels": 80.6,
+    "humidity": 92,
+    "pop": 3
+   },
+   {
+    "time": "2026-11-29T11:00",
+    "hour": 11,
+    "temp": 75.1,
+    "feels": 81.1,
+    "humidity": 86,
+    "pop": 2
+   },
+   {
+    "time": "2026-11-29T12:00",
+    "hour": 12,
+    "temp": 76.8,
+    "feels": 83.0,
+    "humidity": 84,
+    "pop": 2
+   },
+   {
+    "time": "2026-11-29T13:00",
+    "hour": 13,
+    "temp": 75.0,
+    "feels": 80.9,
+    "humidity": 87,
+    "pop": 3
+   },
+   {
+    "time": "2026-11-29T14:00",
+    "hour": 14,
+    "temp": 75.5,
+    "feels": 83.1,
+    "humidity": 89,
+    "pop": 3
+   },
+   {
+    "time": "2026-11-29T15:00",
+    "hour": 15,
+    "temp": 76.3,
+    "feels": 82.8,
+    "humidity": 86,
+    "pop": 4
+   },
+   {
+    "time": "2026-11-29T16:00",
+    "hour": 16,
+    "temp": 75.5,
+    "feels": 82.8,
+    "humidity": 89,
+    "pop": 4
+   },
+   {
+    "time": "2026-11-29T17:00",
+    "hour": 17,
+    "temp": 74.9,
+    "feels": 82.4,
+    "humidity": 91,
+    "pop": 5
+   },
+   {
+    "time": "2026-11-29T18:00",
+    "hour": 18,
+    "temp": 73.6,
+    "feels": 81.2,
+    "humidity": 93,
+    "pop": 5
+   },
+   {
+    "time": "2026-11-29T19:00",
+    "hour": 19,
+    "temp": 73.3,
+    "feels": 81.1,
+    "humidity": 95,
+    "pop": 4
+   },
+   {
+    "time": "2026-11-29T20:00",
+    "hour": 20,
+    "temp": 73.3,
+    "feels": 80.9,
+    "humidity": 95,
+    "pop": 4
+   },
+   {
+    "time": "2026-11-29T21:00",
+    "hour": 21,
+    "temp": 72.8,
+    "feels": 79.7,
+    "humidity": 93,
+    "pop": 4
+   }
+  ],
+  "current": {
+   "temp": 64.1,
+   "feels": 65.0,
+   "humidity": 88,
+   "wind_mph": 6.3,
+   "wind_dir": 17,
+   "observed_at": "2026-11-29T07:00"
+  },
+  "today": {
+   "high": 76.8,
+   "low": 62.6,
+   "feels_max": 83.1,
+   "pop_max": 10
+  },
+  "peak_feels": 83.1,
+  "peak_hour": 14
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-11-29T06:45:35-05:00",
+  "fetched_at": "2026-11-29T07:00:37-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-11-29T06:45:35-05:00",
+  "fetched_at": "2026-11-29T07:00:38-05:00",
   "aqi": 64,
   "category": "Moderate",
-  "pm25": 16.7,
-  "pm10": 17.7,
-  "observed": "2026-11-29T06:00",
+  "pm25": 17.1,
+  "pm10": 18.0,
+  "observed": "2026-11-29T07:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-11-29T06:45:35-05:00",
+  "fetched_at": "2026-11-29T07:00:38-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -45,7 +198,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:06:35Z"
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -55,7 +208,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-01-12T19:06:35Z"
    },
    {
     "county": "Broward",
@@ -163,6 +316,17 @@
    {
     "county": "Miami-Dade",
     "roads": [
+     "FL-91 S",
+     "Florida's Tpke S"
+    ],
+    "delay_s": null,
+    "magnitude": 0,
+    "description": "Multi-vehicle accident",
+    "start": "2026-11-29T11:52:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "FL-7",
      "US-441 N"
     ],
@@ -253,7 +417,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed",
-    "start": "2026-11-18T16:18:15Z"
+    "start": "2026-11-18T15:46:45Z"
    },
    {
     "county": "Broward",
@@ -261,7 +425,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed",
-    "start": "2026-11-18T15:46:45Z"
+    "start": "2026-11-18T16:18:15Z"
    },
    {
     "county": "Broward",
@@ -302,25 +466,17 @@
     "magnitude": 4,
     "description": "Closed",
     "start": "2026-11-04T00:18:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-20T17:02:45Z"
    }
   ],
-  "incident_count": 240,
-  "named_count": 15,
+  "incident_count": 244,
+  "named_count": 16,
   "major_count": 5,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-11-29T06:45:36-05:00",
+  "fetched_at": "2026-11-29T07:00:39-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -361,7 +517,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-11-29T06:45:36-05:00",
+  "fetched_at": "2026-11-29T07:00:39-05:00",
   "issued": "700 AM EST Sun Nov 29 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 291119\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 AM EST Sun Nov 29 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\n$$\nForecaster Cangialosi"
@@ -369,7 +525,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-11-29T06:45:36-05:00",
+  "fetched_at": "2026-11-29T07:00:39-05:00",
   "florida": "$3.3338",
   "national": "$3.5174",
   "diesel": "$5.4682",
@@ -378,7 +534,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-11-29T06:45:37-05:00",
+  "fetched_at": "2026-11-29T07:00:40-05:00",
   "streams": {
    "local": [
     {
@@ -683,6 +839,14 @@
   ],
   "world": [
    {
+    "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+    "published": "Sun, 29 Nov 2026 06:46:08 -0500",
+    "feed": "https://feeds.npr.org/1004/rss.xml",
+    "media": null,
+    "media_type": null
+   },
+   {
     "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
     "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
     "published": "Sun, 29 Nov 2026 06:29:44 -0500",
@@ -737,21 +901,13 @@
     "feed": "https://feeds.npr.org/1004/rss.xml",
     "media": null,
     "media_type": null
-   },
-   {
-    "title": "As UN Secretary General's last day approaches, search for his replacement continues",
-    "url": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
-    "published": "Fri, 27 Nov 2026 04:46:13 -0500",
-    "feed": "https://feeds.npr.org/1004/rss.xml",
-    "media": null,
-    "media_type": null
    }
   ]
  },
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-11-29T06:45:37-05:00",
+  "fetched_at": "2026-11-29T07:00:40-05:00",
   "items": [],
   "scanned": 0,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -759,7 +915,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (165) + USGS (20)",
-  "fetched_at": "2026-11-29T06:45:39-05:00",
+  "fetched_at": "2026-11-29T07:00:42-05:00",
   "events": [
    {
     "lat": 53.7048,
@@ -2234,7 +2390,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-11-29T06:45:39-05:00",
+  "fetched_at": "2026-11-29T07:00:42-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2297,6 +2453,20 @@
     ],
     "count": 1,
     "issue": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault"
+   },
+   {
+    "iso": "ISR",
+    "name": "Israel",
+    "stories": [
+     {
+      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "published": "Sun, 29 Nov 2026 06:46:08 -0500",
+      "section": "world"
+     }
+    ],
+    "count": 1,
+    "issue": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government"
    },
    {
     "iso": "PAK",
@@ -2398,11 +2568,9 @@
    }
   ],
   "headlines_scanned": 32,
-  "countries_matched": 11,
+  "countries_matched": 12,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
