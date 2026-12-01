@@ -1,111 +1,48 @@
 {
- "generated_at": "2026-12-01T08:45:52-05:00",
- "generated_at_utc": "2026-12-01T13:45:52+00:00",
+ "generated_at": "2026-12-01T09:00:55-05:00",
+ "generated_at_utc": "2026-12-01T14:00:55+00:00",
  "weekday": "Tuesday",
  "date_label": "Tuesday, December 1",
  "is_weekend": false,
  "weather": {
   "ok": false,
   "source": "Open-Meteo",
-  "fetched_at": "2026-12-01T08:45:52-05:00",
-  "error": "503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpre"
+  "fetched_at": "2026-12-01T09:01:20-05:00",
+  "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=25)"
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-01T08:45:53-05:00",
+  "fetched_at": "2026-12-01T09:01:21-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-01T08:45:53-05:00",
-  "aqi": 56,
+  "fetched_at": "2026-12-01T09:01:22-05:00",
+  "aqi": 57,
   "category": "Moderate",
-  "pm25": 21.3,
-  "pm10": 23.8,
-  "observed": "2026-12-01T08:00",
+  "pm25": 16.1,
+  "pm10": 19.7,
+  "observed": "2026-12-01T09:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
-  "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-01T08:45:55-05:00",
-  "route_shown": true,
-  "leg": "Home → Jackson Memorial",
-  "direction": "outbound",
-  "depart_clock": "5:45 AM",
-  "depart_at": "now",
-  "miles": 19.9,
-  "minutes": 59,
-  "delay_minutes": 13,
-  "toll_free": true,
-  "alternates": [
-   {
-    "miles": 21.9,
-    "minutes": 53,
-    "toll": true,
-    "saves": 6
-   },
-   {
-    "miles": 24.2,
-    "minutes": 55,
-    "toll": true,
-    "saves": 4
-   },
-   {
-    "miles": 26.8,
-    "minutes": 56,
-    "toll": true,
-    "saves": 3
-   },
-   {
-    "miles": 26.2,
-    "minutes": 58,
-    "toll": true,
-    "saves": 1
-   }
-  ],
-  "alternates_worth_taking": [],
-  "free_alternates": [
-   {
-    "miles": 19.9,
-    "minutes": 58,
-    "delay_minutes": 11,
-    "saves": 1
-   },
-   {
-    "miles": 23.1,
-    "minutes": 63,
-    "delay_minutes": 0
-   },
-   {
-    "miles": 22.8,
-    "minutes": 67,
-    "delay_minutes": 2
-   },
-   {
-    "miles": 22.8,
-    "minutes": 70,
-    "delay_minutes": 2
-   }
-  ],
-  "best_free": {
-   "miles": 19.9,
-   "minutes": 58,
-   "delay_minutes": 11,
-   "saves": 1
-  },
+  "source": "TomTom Traffic",
+  "fetched_at": "2026-12-01T09:01:22-05:00",
+  "route_shown": false,
+  "leg": null,
+  "direction": null,
   "incidents": [
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-836 E",
-     "I-395 E"
+     "FL-836 E"
     ],
-    "delay_s": 2404,
+    "delay_s": 1879,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T13:42:15Z"
@@ -115,7 +52,7 @@
     "roads": [
      "US-41 S"
     ],
-    "delay_s": 1932,
+    "delay_s": 1501,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T12:14:45Z"
@@ -125,7 +62,7 @@
     "roads": [
      "I-95 S"
     ],
-    "delay_s": 1265,
+    "delay_s": 1475,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T11:32:45Z"
@@ -133,22 +70,12 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-922"
+     "FL-972"
     ],
-    "delay_s": 1247,
+    "delay_s": 1394,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T12:58:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-854"
-    ],
-    "delay_s": 1175,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T12:29:45Z"
+    "start": "2026-12-01T13:23:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -156,30 +83,31 @@
      "FL-91 S",
      "Florida's Tpke S"
     ],
-    "delay_s": 1158,
+    "delay_s": 1139,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T10:37:45Z"
    },
    {
-    "county": "Broward",
+    "county": "Miami-Dade",
     "roads": [
-     "I-95 S"
+     "US-1 N",
+     "FL-5"
     ],
-    "delay_s": 918,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-01T11:16:45Z"
+    "delay_s": 1090,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T11:19:45Z"
    },
    {
-    "county": "Broward",
+    "county": "Miami-Dade",
     "roads": [
-     "FL-827"
+     "FL-922"
     ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-11-30T15:55:15Z"
+    "delay_s": 999,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T12:58:45Z"
    },
    {
     "county": "Broward",
@@ -199,7 +127,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:06:35Z"
+    "start": "2026-11-30T15:55:15Z"
    },
    {
     "county": "Broward",
@@ -210,6 +138,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-01-12T19:05:30Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-01-12T19:06:35Z"
    },
    {
     "county": "Broward",
@@ -264,32 +202,33 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "I-195 E"
+     "US-41 W",
+     "US-41 E"
     ],
-    "delay_s": 825,
+    "delay_s": 784,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T11:51:45Z"
+    "start": "2026-12-01T13:08:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 776,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-01T11:16:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-972"
+     "I-75 S"
     ],
-    "delay_s": 822,
+    "delay_s": 741,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T12:25:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-976"
-    ],
-    "delay_s": 803,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T12:28:45Z"
+    "start": "2026-12-01T12:55:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -298,69 +237,37 @@
      "US-1 S",
      "FL-5"
     ],
-    "delay_s": 794,
+    "delay_s": 738,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T11:40:45Z"
    },
    {
-    "county": "Broward",
-    "roads": [
-     "FL-858"
-    ],
-    "delay_s": 775,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T12:12:15Z"
-   },
-   {
     "county": "Miami-Dade",
     "roads": [
-     "FL-7",
-     "US-441 S"
+     "I-195 E"
     ],
-    "delay_s": 772,
+    "delay_s": 730,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T12:51:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-826"
-    ],
-    "delay_s": 758,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T13:07:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-869"
-    ],
-    "delay_s": 755,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T12:26:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "Florida's Tpke N",
-     "FL-821 N"
-    ],
-    "delay_s": 747,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-01T11:23:45Z"
+    "start": "2026-12-01T11:51:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-854"
     ],
-    "delay_s": 745,
+    "delay_s": 697,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T12:29:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-854"
+    ],
+    "delay_s": 691,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T12:42:45Z"
@@ -370,7 +277,7 @@
     "roads": [
      "I-95 N"
     ],
-    "delay_s": 743,
+    "delay_s": 680,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2026-12-01T11:49:45Z"
@@ -381,41 +288,72 @@
      "US-1 N",
      "FL-5"
     ],
-    "delay_s": 724,
+    "delay_s": 677,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T11:19:45Z"
+    "start": "2026-12-01T13:44:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-976"
     ],
-    "delay_s": 700,
+    "delay_s": 648,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T12:05:15Z"
+    "start": "2026-12-01T12:28:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
+     "FL-826 S"
+    ],
+    "delay_s": 643,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2026-12-01T12:48:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "Florida's Tpke N",
      "FL-821 N"
     ],
-    "delay_s": 690,
+    "delay_s": 593,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2026-12-01T11:26:45Z"
+    "start": "2026-12-01T11:23:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-869"
+    ],
+    "delay_s": 585,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T12:26:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-836 E"
+    ],
+    "delay_s": 580,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T11:31:45Z"
    }
   ],
-  "incident_count": 711,
-  "named_count": 253,
-  "major_count": 37,
+  "incident_count": 615,
+  "named_count": 221,
+  "major_count": 27,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-01T08:45:56-05:00",
+  "fetched_at": "2026-12-01T09:01:23-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -451,14 +389,14 @@
    }
   ],
   "fl511_all": [
-   "Northeast | Alachua | Gainesville: There is lane blocking construction on SR-26/W Newberry Rd between Clarke Rd and NW 76th Blvd. Use caution in area. | Dec 1 2026, 8:38 AM"
+   "Northeast | Alachua | Gainesville: There is lane blocking construction on SR-26/W Newberry Rd between Fort Clarke Rd and NW 76th Blvd. Also, there is lane blocking construction on SR-121 between SW 35th Place and Archer RD. Use caution in areas. | Dec 1 2026, 9:00 AM"
   ],
   "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-01T08:45:56-05:00",
+  "fetched_at": "2026-12-01T09:01:23-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -466,7 +404,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-01T08:45:56-05:00",
+  "fetched_at": "2026-12-01T09:01:23-05:00",
   "florida": "$3.3054",
   "national": "$3.4889",
   "diesel": "$5.4420",
@@ -475,7 +413,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-01T08:45:56-05:00",
+  "fetched_at": "2026-12-01T09:01:24-05:00",
   "streams": {
    "local": [
     {
@@ -668,7 +606,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/fire-extinguished-riviera-notti-miami/",
     "published": "Mon, 30 Nov 2026 15:38:23 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/37da5b5d-e156-4468-ad5c-44909ba26261/8960eb74-13b9-41ee-8a98-e3e5ca6048a3/main.mp4?fastly_token=NmIwZWRkMmZfYmUzYjhkNGNlYzZlY2IwODEwNTYwZTM5ODUwZDg3NTVhMTUzYzA2NTkzZTllNzZjY2U0MzI3YWZmNjI3YzVmMF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8zN2RhNWI1ZC1lMTU2LTQ0NjgtYWQ1Yy00NDkwOWJhMjYyNjEvODk2MGViNzQtMTNiOS00MWVlLThhOTgtZTNlNWNhNjA0OGEzL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/37da5b5d-e156-4468-ad5c-44909ba26261/8960eb74-13b9-41ee-8a98-e3e5ca6048a3/main.mp4?fastly_token=NmIwZjI3MzdfMGYzYzJkMjcxMDFhZmMyMDZmNzU0NTQ1MzllNWQ2ZjU1MjBlMWY1N2U2MGU4MTRlMWZhMDdmNDQ3ZjM2MDdhOF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8zN2RhNWI1ZC1lMTU2LTQ0NjgtYWQ1Yy00NDkwOWJhMjYyNjEvODk2MGViNzQtMTNiOS00MWVlLThhOTgtZTNlNWNhNjA0OGEzL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -713,6 +651,14 @@
    }
   ],
   "colombia": [
+   {
+    "title": "Las horas de terror tras nuevo ataque con drones que cobró la vida de un cabo primero en Montecristo y tiene sitiado al sur de Bolívar",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/las-horas-de-terror-tras-nuevo-ataque-con-drones-que-cobro-la-vida-de-un-cabo-primero-en-montecristo-y-tiene-sitiado-al-sur-de-bolivar-3605829",
+    "published": "2026-12-01T08:39:22-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/01/6b0ec681efa49.jpeg",
+    "media_type": "image"
+   },
    {
     "title": "Asesinato de comerciante en atraco en el norte de Barranquilla pone de nuevo en entredicho la restricción de parrilleros en moto",
     "url": "https://www.eltiempo.com/colombia/barranquilla/asesinato-de-comerciante-en-atraco-en-el-norte-de-barranquilla-pone-de-nuevo-en-entredicho-la-restriccion-de-parrilleros-en-moto-3605811",
@@ -767,14 +713,6 @@
     "published": "2026-12-01T07:22:44-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/27/6b09d638ca9bf.r_d.128-185-0.png",
-    "media_type": "image"
-   },
-   {
-    "title": "¿Quién era María Virginia Jiménez, reconocida influencer y empresaria venezolana asesinada a disparos en Medellín? Vínculos con spa y negocios",
-    "url": "https://www.eltiempo.com/colombia/medellin/quien-es-maria-jimenez-reconocida-influencer-y-empresaria-venezolana-asesinada-a-disparos-en-medellin-vinculos-con-spa-y-negocios-que-tenia-3605736",
-    "published": "2026-11-30T20:10:41-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/30/6b0e1debc37fc.png",
     "media_type": "image"
    }
   ],
@@ -848,7 +786,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-01T08:45:57-05:00",
+  "fetched_at": "2026-12-01T09:01:25-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -856,7 +794,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (172) + USGS (13)",
-  "fetched_at": "2026-12-01T08:45:59-05:00",
+  "fetched_at": "2026-12-01T09:01:28-05:00",
   "events": [
    {
     "lat": 7.036,
@@ -2324,7 +2262,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-01T08:45:59-05:00",
+  "fetched_at": "2026-12-01T09:01:28-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2347,15 +2285,9 @@
       "url": "https://www.eltiempo.com/colombia/medellin/ultimo-video-que-maria-virginia-jimenez-influencer-y-empresaria-venezolana-publico-horas-antes-de-ser-asesinada-en-medellin-has-llegado-al-final-3605779",
       "published": "2026-12-01T07:25:34-05:00",
       "section": "colombia"
-     },
-     {
-      "title": "¿Quién era María Virginia Jiménez, reconocida influencer y empresaria venezolana asesinada a disparos en Medellín? Vínculos con spa y negocios",
-      "url": "https://www.eltiempo.com/colombia/medellin/quien-es-maria-jimenez-reconocida-influencer-y-empresaria-venezolana-asesinada-a-disparos-en-medellin-vinculos-con-spa-y-negocios-que-tenia-3605736",
-      "published": "2026-11-30T20:10:41-05:00",
-      "section": "colombia"
      }
     ],
-    "count": 4,
+    "count": 3,
     "issue": "No valieron los llamados: masiva quema de pólvora en alboradas de Medellín y Cali durante la madrugada de este martes 1.º de diciembre"
    },
    {
