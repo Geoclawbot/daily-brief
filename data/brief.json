@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-01T10:30:52-05:00",
- "generated_at_utc": "2026-12-01T15:30:52+00:00",
+ "generated_at": "2026-12-01T10:46:00-05:00",
+ "generated_at_utc": "2026-12-01T15:46:00+00:00",
  "weekday": "Tuesday",
  "date_label": "Tuesday, December 1",
  "is_weekend": false,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-01T10:31:17-05:00",
-  "error": "HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=25)"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-01T10:46:00-05:00",
+  "curve": [
+   {
+    "time": "2026-12-01T05:00",
+    "hour": 5,
+    "temp": 76.7,
+    "feels": 87.6,
+    "humidity": 97,
+    "pop": 11
+   },
+   {
+    "time": "2026-12-01T06:00",
+    "hour": 6,
+    "temp": 77.1,
+    "feels": 88.1,
+    "humidity": 96,
+    "pop": 18
+   },
+   {
+    "time": "2026-12-01T07:00",
+    "hour": 7,
+    "temp": 76.4,
+    "feels": 86.0,
+    "humidity": 96,
+    "pop": 6
+   },
+   {
+    "time": "2026-12-01T08:00",
+    "hour": 8,
+    "temp": 78.0,
+    "feels": 89.8,
+    "humidity": 97,
+    "pop": 5
+   },
+   {
+    "time": "2026-12-01T09:00",
+    "hour": 9,
+    "temp": 78.9,
+    "feels": 90.4,
+    "humidity": 93,
+    "pop": 11
+   },
+   {
+    "time": "2026-12-01T10:00",
+    "hour": 10,
+    "temp": 79.6,
+    "feels": 89.3,
+    "humidity": 85,
+    "pop": 12
+   },
+   {
+    "time": "2026-12-01T11:00",
+    "hour": 11,
+    "temp": 81.3,
+    "feels": 90.2,
+    "humidity": 80,
+    "pop": 11
+   },
+   {
+    "time": "2026-12-01T12:00",
+    "hour": 12,
+    "temp": 81.4,
+    "feels": 89.6,
+    "humidity": 80,
+    "pop": 16
+   },
+   {
+    "time": "2026-12-01T13:00",
+    "hour": 13,
+    "temp": 81.9,
+    "feels": 89.8,
+    "humidity": 78,
+    "pop": 32
+   },
+   {
+    "time": "2026-12-01T14:00",
+    "hour": 14,
+    "temp": 80.9,
+    "feels": 87.8,
+    "humidity": 75,
+    "pop": 31
+   },
+   {
+    "time": "2026-12-01T15:00",
+    "hour": 15,
+    "temp": 80.1,
+    "feels": 86.4,
+    "humidity": 77,
+    "pop": 33
+   },
+   {
+    "time": "2026-12-01T16:00",
+    "hour": 16,
+    "temp": 78.6,
+    "feels": 85.8,
+    "humidity": 82,
+    "pop": 22
+   },
+   {
+    "time": "2026-12-01T17:00",
+    "hour": 17,
+    "temp": 77.8,
+    "feels": 87.1,
+    "humidity": 96,
+    "pop": 30
+   },
+   {
+    "time": "2026-12-01T18:00",
+    "hour": 18,
+    "temp": 73.4,
+    "feels": 79.0,
+    "humidity": 94,
+    "pop": 27
+   },
+   {
+    "time": "2026-12-01T19:00",
+    "hour": 19,
+    "temp": 70.3,
+    "feels": 73.1,
+    "humidity": 94,
+    "pop": 22
+   },
+   {
+    "time": "2026-12-01T20:00",
+    "hour": 20,
+    "temp": 70.7,
+    "feels": 73.5,
+    "humidity": 95,
+    "pop": 16
+   },
+   {
+    "time": "2026-12-01T21:00",
+    "hour": 21,
+    "temp": 71.3,
+    "feels": 74.4,
+    "humidity": 96,
+    "pop": 8
+   }
+  ],
+  "current": {
+   "temp": 80.7,
+   "feels": 90.1,
+   "humidity": 81,
+   "wind_mph": 2.6,
+   "wind_dir": 132,
+   "observed_at": "2026-12-01T10:45"
+  },
+  "today": {
+   "high": 82.2,
+   "low": 70.2,
+   "feels_max": 90.4,
+   "pop_max": 33
+  },
+  "peak_feels": 90.4,
+  "peak_hour": 9
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-01T10:31:17-05:00",
+  "fetched_at": "2026-12-01T10:46:01-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-01T10:31:18-05:00",
+  "fetched_at": "2026-12-01T10:46:02-05:00",
   "aqi": 58,
   "category": "Moderate",
   "pm25": 13.3,
@@ -32,11 +185,21 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-01T10:31:18-05:00",
+  "fetched_at": "2026-12-01T10:46:02-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
   "incidents": [
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-907"
+    ],
+    "delay_s": 922,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T14:56:45Z"
+   },
    {
     "county": "Broward",
     "roads": [
@@ -65,7 +228,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:06:35Z"
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -75,7 +238,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-01-12T19:06:35Z"
    },
    {
     "county": "Broward",
@@ -132,117 +295,31 @@
     "roads": [
      "I-95 S"
     ],
-    "delay_s": 842,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T11:32:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 S",
-     "US-41 N"
-    ],
-    "delay_s": 805,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T14:46:45Z"
+    "delay_s": 697,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-01T15:38:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "I-95 S"
     ],
-    "delay_s": 704,
-    "magnitude": 3,
-    "description": "Stationary traffic",
+    "delay_s": 463,
+    "magnitude": 2,
+    "description": "Queuing traffic",
     "start": "2026-12-01T14:42:15Z"
    },
    {
-    "county": "Broward",
-    "roads": [
-     "FL-736"
-    ],
-    "delay_s": 701,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T15:23:15Z"
-   },
-   {
     "county": "Miami-Dade",
     "roads": [
      "FL-91 S",
      "Florida's Tpke S"
     ],
-    "delay_s": 436,
+    "delay_s": 456,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T10:37:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-842"
-    ],
-    "delay_s": 419,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-01T15:25:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-907"
-    ],
-    "delay_s": 398,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T14:56:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-860"
-    ],
-    "delay_s": 332,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T14:38:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-826",
-     "FL-826 E",
-     "FL-91 S",
-     "Florida's Tpke S"
-    ],
-    "delay_s": 297,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-01T11:27:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 S",
-     "US-41 N"
-    ],
-    "delay_s": 288,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T15:13:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-27 S",
-     "FL-25"
-    ],
-    "delay_s": 286,
-    "magnitude": 3,
-    "description": "Stationary traffic; Lane closed",
-    "start": "2026-12-01T11:23:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -250,7 +327,7 @@
      "US-1 N",
      "FL-5"
     ],
-    "delay_s": 279,
+    "delay_s": 412,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-01T15:18:15Z"
@@ -258,54 +335,55 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-823"
+     "FL-932"
     ],
-    "delay_s": 266,
+    "delay_s": 372,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T14:37:45Z"
+    "start": "2026-12-01T15:16:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-972"
+     "FL-860"
     ],
-    "delay_s": 264,
+    "delay_s": 327,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T13:23:15Z"
+    "start": "2026-12-01T14:38:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-91 S",
+     "Florida's Tpke S"
+    ],
+    "delay_s": 273,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T15:19:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "US-1 N",
+     "US-1 S",
      "FL-5"
     ],
-    "delay_s": 264,
+    "delay_s": 266,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T15:08:15Z"
+    "start": "2026-12-01T15:27:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-441 N",
-     "US-441 S"
+     "FL-934"
     ],
-    "delay_s": 261,
+    "delay_s": 250,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-01T15:14:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-976"
-    ],
-    "delay_s": 260,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T12:50:15Z"
+    "start": "2026-12-01T15:27:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -313,7 +391,7 @@
      "US-41 W",
      "US-41 E"
     ],
-    "delay_s": 259,
+    "delay_s": 248,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2026-12-01T14:54:15Z"
@@ -321,44 +399,116 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 S",
-     "FL-5"
-    ],
-    "delay_s": 253,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-01T15:15:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-836 E"
+     "FL-968"
     ],
     "delay_s": 245,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-01T13:42:15Z"
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T15:26:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-932"
+     "FL-922"
     ],
-    "delay_s": 242,
+    "delay_s": 241,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2026-12-01T15:16:15Z"
+    "start": "2026-12-01T15:34:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-112 W"
+    ],
+    "delay_s": 230,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T14:45:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-823"
+    ],
+    "delay_s": 229,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T14:37:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S",
+     "US-41 N"
+    ],
+    "delay_s": 224,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T15:30:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-84"
+    ],
+    "delay_s": 223,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T15:40:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 222,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T15:33:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S"
+    ],
+    "delay_s": 222,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T14:46:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-441 N",
+     "US-441 S"
+    ],
+    "delay_s": 221,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-01T15:14:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-27 S",
+     "FL-25"
+    ],
+    "delay_s": 216,
+    "magnitude": 3,
+    "description": "Stationary traffic; Lane closed",
+    "start": "2026-12-01T11:23:45Z"
    }
   ],
   "incident_count": 333,
   "named_count": 89,
-  "major_count": 13,
+  "major_count": 11,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-01T10:31:19-05:00",
+  "fetched_at": "2026-12-01T10:46:02-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -395,14 +545,15 @@
   ],
   "fl511_all": [
    "Northeast | Alachua | Gainesville: There is lane blocking construction on SR-26/W Newberry Rd between Fort Clarke Rd and NW 76th Blvd. Also, there is lane blocking construction on SR-121 between SW 35th Place and Archer RD. Use caution in areas. | Dec 1 2026, 9:00 AM",
-   "Panhandle | Santa Rosa | SR-87: A major incident has closed all southbound lanes near Ashton Lane in Santa Rosa County. Motorists are advised to seek alternate route and use caution in the area. | Dec 1 2026, 10:27 AM"
+   "Panhandle | Santa Rosa | SR-87: A major incident has closed all southbound lanes near Ashton Lane in Santa Rosa County. Motorists are advised to seek alternate route and use caution in the area. | Dec 1 2026, 10:27 AM",
+   "Northeast | Putnam | Rodman: There is lane blocking construction on SR-19 at CR-310. Use caution in the area. | Dec 1 2026, 10:40 AM"
   ],
   "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-01T10:31:19-05:00",
+  "fetched_at": "2026-12-01T10:46:03-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -410,7 +561,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-01T10:31:19-05:00",
+  "fetched_at": "2026-12-01T10:46:03-05:00",
   "florida": "$3.3054",
   "national": "$3.4889",
   "diesel": "$5.4420",
@@ -419,7 +570,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-01T10:31:21-05:00",
+  "fetched_at": "2026-12-01T10:46:04-05:00",
   "streams": {
    "local": [
     {
@@ -604,7 +755,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/miami-dade-turnpike-utility-rollover/",
     "published": "Mon, 30 Nov 2026 16:40:04 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/707cc224-a7d0-46d1-aad2-1905b6527eee/40ff091d-02a7-4b9d-9e28-eb1a986493b1/main.mp4?fastly_token=NmIwZWY3NTJfYTU5MzA3YTIxYzZkY2IxZDU5MWFhMjUwN2U1ZWVkNDA4ZDU5NDBlNWRmZDgzNjk1OGFiOTNiMDI2OTViMGI0NV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS83MDdjYzIyNC1hN2QwLTQ2ZDEtYWFkMi0xOTA1YjY1MjdlZWUvNDBmZjA5MWQtMDJhNy00YjlkLTllMjgtZWIxYTk4NjQ5M2IxL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/707cc224-a7d0-46d1-aad2-1905b6527eee/40ff091d-02a7-4b9d-9e28-eb1a986493b1/main.mp4?fastly_token=NmIwZjQwYzZfNDlhMWNiNWRjMDAxZmRhYWM0MGFhYjBmOTk4OGY2YTQ3Njk4MjViNjg0ODA5YmU0Nzg5OGNmZmI0MjFkZjIzNl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS83MDdjYzIyNC1hN2QwLTQ2ZDEtYWFkMi0xOTA1YjY1MjdlZWUvNDBmZjA5MWQtMDJhNy00YjlkLTllMjgtZWIxYTk4NjQ5M2IxL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -622,6 +773,14 @@
     "feed": "https://wsvn.com/news/local/feed/",
     "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/4d446387-8954-4119-85e5-77eb404abe01/99dd974d-a8bb-4f3a-bc2b-4037c6cd3c3c/main.mp4?fastly_token=NmIwZjBhYzhfYTIwOTQ4NDQwMDdiMTdjZDhlNDhjY2NlMmI2MDBkNTczMTI1YTA0ZjA2NjFhODMwNGM1OWJjN2UwODJkMTBkM18vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS80ZDQ0NjM4Ny04OTU0LTQxMTktODVlNS03N2ViNDA0YWJlMDEvOTlkZDk3NGQtYThiYi00ZjNhLWJjMmItNDAzN2M2Y2QzYzNjL21haW4ubXA0",
     "media_type": "video"
+   },
+   {
+    "title": "Heat center Bam Adebayo launches scholarship program for single moms and achieving students",
+    "url": "https://wsvn.com/news/us-world/bam-adebayo-scholarship-programs/",
+    "published": "Tue, 01 Dec 2026 15:41:26 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": null,
+    "media_type": null
    },
    {
     "title": "30-foot Christmas tree lights up to welcome holiday season in North Bay Village",
@@ -644,19 +803,19 @@
     "url": "https://wsvn.com/news/local/miami-dade/zoo-miami-welcomes-red-wolves/",
     "published": "Mon, 30 Nov 2026 23:39:05 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/6a6d9f8e-c655-46ab-8f00-0615c99bf06f/b6558a23-5477-442a-a9b6-2c2bf4f27990/main.mp4?fastly_token=NmIwZWY1NThfYTE5OWI3NTc0ZTI0NjE0NzNjYjkzYWFiMDFjMTZjNjE4MmIxNjM1MTk4ZTZhMTU5MzVhNDgxMjJkYmM1MjJkY18vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS82YTZkOWY4ZS1jNjU1LTQ2YWItOGYwMC0wNjE1Yzk5YmYwNmYvYjY1NThhMjMtNTQ3Ny00NDJhLWE5YjYtMmMyYmY0ZjI3OTkwL21haW4ubXA0",
-    "media_type": "video"
-   },
-   {
-    "title": "‘110% every day’: 7News Chief Meteorologist Phil Ferro signs off after years of keeping South Florida weather-ready",
-    "url": "https://wsvn.com/news/special-reports/110-every-day-7news-chief-meteorologist-phil-ferro-signs-off-after-years-of-keeping-south-florida-weather-ready/",
-    "published": "Mon, 30 Nov 2026 21:38:14 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/f2422800-09df-443c-af84-1da614b464bd/87de0778-1d22-4c30-9131-951fbff4b421/main.mp4?fastly_token=NmIwZjNjYmFfMzAyYzhiMTdjOTNjMjczMDJhYzc4MzQ2ZGFlOGE5MGE5MzQ4Nzk3NzRhM2FlNTVkOGU0Yjk3YzliNWZhYTFiMF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9mMjQyMjgwMC0wOWRmLTQ0M2MtYWY4NC0xZGE2MTRiNDY0YmQvODdkZTA3NzgtMWQyMi00YzMwLTkxMzEtOTUxZmJmZjRiNDIxL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/6a6d9f8e-c655-46ab-8f00-0615c99bf06f/b6558a23-5477-442a-a9b6-2c2bf4f27990/main.mp4?fastly_token=NmIwZjNmNjNfYjJjYzkzYjY2MTk1NDlmZGFkOWU4ODQ1ZmE2MjljMWY3NWQ0NzkyYjNlMzMxMTI3YjJiZTk4Yzc1MWM0NjhlMl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS82YTZkOWY4ZS1jNjU1LTQ2YWItOGYwMC0wNjE1Yzk5YmYwNmYvYjY1NThhMjMtNTQ3Ny00NDJhLWE5YjYtMmMyYmY0ZjI3OTkwL21haW4ubXA0",
     "media_type": "video"
    }
   ],
   "colombia": [
+   {
+    "title": "Fuerte temblor hoy en Colombia | Reportan sismo de magnitud mayor a 4 durante la mañana de este martes 1.º de diciembre: se sintió en varias ciudades",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/fuerte-temblor-hoy-en-colombia-reportan-sismo-de-magnitud-mayor-a-4-durante-la-manana-de-este-martes-1-de-diciembre-epicentro-y-profundidad-3605896",
+    "published": "2026-12-01T10:37:03-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/06/6a9cf711c5418.r_d.262-104-0.jpeg",
+    "media_type": "image"
+   },
    {
     "title": "'Nosotros venimos en racionamiento hace rato': Amylkar Acosta dice que el Caribe ya vive cortes y prevé uno generalizado en enero y febrero",
     "url": "https://www.eltiempo.com/colombia/barranquilla/nosotros-venimos-en-racionamiento-hace-rato-amylkar-acosta-dice-que-el-caribe-ya-vive-cortes-y-preve-uno-generalizado-en-enero-y-febrero-3605851",
@@ -712,14 +871,6 @@
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/09/08/6aa02565b0e67.jpeg",
     "media_type": "image"
-   },
-   {
-    "title": "Las horas de terror tras un nuevo ataque con drones que cobró la vida de un cabo primero en Montecristo y tiene sitiado al sur de Bolívar",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/las-horas-de-terror-tras-nuevo-ataque-con-drones-que-cobro-la-vida-de-un-cabo-primero-en-montecristo-y-tiene-sitiado-al-sur-de-bolivar-3605829",
-    "published": "2026-12-01T08:47:28-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/01/6b0ec681efa49.jpeg",
-    "media_type": "image"
    }
   ],
   "world": [
@@ -732,7 +883,7 @@
     "media_type": null
    },
    {
-    "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+    "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
     "published": "Tue, 01 Dec 2026 05:38:36 -0500",
     "feed": "https://feeds.npr.org/1004/rss.xml",
@@ -792,15 +943,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-01T10:31:21-05:00",
+  "fetched_at": "2026-12-01T10:46:04-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (172) + USGS (12)",
-  "fetched_at": "2026-12-01T10:31:24-05:00",
+  "source": "GDACS (172) + USGS (11)",
+  "fetched_at": "2026-12-01T10:46:07-05:00",
   "events": [
    {
     "lat": 7.036,
@@ -955,19 +1106,6 @@
     "mag": 4.5,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7",
     "when": 1796112233420,
-    "source": "USGS"
-   },
-   {
-    "lat": 51.5997,
-    "lon": 176.8794,
-    "kind": "earthquake",
-    "level": "green",
-    "title": "M4.5 — 287 km ESE of Attu Station, Alaska",
-    "place": "287 km ESE of Attu Station, Alaska",
-    "severity": "M4.5",
-    "mag": 4.5,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueix",
-    "when": 1796052643915,
     "source": "USGS"
    },
    {
@@ -2253,13 +2391,25 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033985",
     "when": "Fri, 20 Nov 2026 20:03:46 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": -2.247197735208955,
+    "lon": -46.487903038936224,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Brazil",
+    "place": "Brazil",
+    "severity": "Green impact for forestfire in 6058 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034108",
+    "when": "Fri, 27 Nov 2026 08:28:06 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 184,
+  "event_count": 183,
   "counts": {
    "red": 0,
    "orange": 1,
-   "green": 183
+   "green": 182
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2267,12 +2417,18 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-01T10:31:24-05:00",
+  "fetched_at": "2026-12-01T10:46:07-05:00",
   "countries": [
    {
     "iso": "COL",
     "name": "Colombia",
     "stories": [
+     {
+      "title": "Fuerte temblor hoy en Colombia | Reportan sismo de magnitud mayor a 4 durante la mañana de este martes 1.º de diciembre: se sintió en varias ciudades",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/fuerte-temblor-hoy-en-colombia-reportan-sismo-de-magnitud-mayor-a-4-durante-la-manana-de-este-martes-1-de-diciembre-epicentro-y-profundidad-3605896",
+      "published": "2026-12-01T10:37:03-05:00",
+      "section": "colombia"
+     },
      {
       "title": "Revelan chats de María Virginia Jiménez con su hija horas antes de ser asesinada en Medellín: ‘Vente hoy’",
       "url": "https://www.eltiempo.com/colombia/medellin/revelan-chats-de-maria-virginia-jimenez-con-su-hija-horas-antes-de-ser-asesinada-en-medellin-vente-hoy-3605862",
@@ -2292,15 +2448,15 @@
       "section": "colombia"
      }
     ],
-    "count": 3,
-    "issue": "Revelan chats de María Virginia Jiménez con su hija horas antes de ser asesinada en Medellín: ‘Vente hoy’"
+    "count": 4,
+    "issue": "Fuerte temblor hoy en Colombia | Reportan sismo de magnitud mayor a 4 durante la mañana de este martes 1.º de diciembre: se sintió en varias ciudades"
    },
    {
     "iso": "LBN",
     "name": "Lebanon",
     "stories": [
      {
-      "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
       "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
       "published": "Tue, 01 Dec 2026 05:38:36 -0500",
       "section": "world"
@@ -2313,7 +2469,7 @@
      }
     ],
     "count": 2,
-    "issue": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon"
+    "issue": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon"
    },
    {
     "iso": "CAN",
@@ -2362,14 +2518,14 @@
     "name": "Israel",
     "stories": [
      {
-      "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
       "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
       "published": "Tue, 01 Dec 2026 05:38:36 -0500",
       "section": "world"
      }
     ],
     "count": 1,
-    "issue": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon"
+    "issue": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon"
    },
    {
     "iso": "ITA",
@@ -2474,8 +2630,6 @@
   "countries_matched": 13,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
