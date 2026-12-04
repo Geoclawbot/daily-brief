@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-03T20:45:38-05:00",
- "generated_at_utc": "2026-12-04T01:45:38+00:00",
+ "generated_at": "2026-12-03T21:00:38-05:00",
+ "generated_at_utc": "2026-12-04T02:00:38+00:00",
  "weekday": "Thursday",
  "date_label": "Thursday, December 3",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-03T20:45:38-05:00",
+  "fetched_at": "2026-12-03T21:00:38-05:00",
   "curve": [
    {
     "time": "2026-12-03T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 78.4,
-   "feels": 87.9,
+   "temp": 78.3,
+   "feels": 87.8,
    "humidity": 92,
-   "wind_mph": 4.5,
-   "wind_dir": 106,
-   "observed_at": "2026-12-03T20:45"
+   "wind_mph": 4.3,
+   "wind_dir": 113,
+   "observed_at": "2026-12-03T21:00"
   },
   "today": {
    "high": 84.9,
@@ -164,28 +164,27 @@
   "peak_hour": 13
  },
  "alerts": {
-  "ok": true,
-  "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-03T20:45:38-05:00",
-  "alerts": [],
-  "count": 0
+  "ok": false,
+  "source": "NWS alerts",
+  "fetched_at": "2026-12-03T21:00:38-05:00",
+  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-03T20:45:39-05:00",
+  "fetched_at": "2026-12-03T21:00:39-05:00",
   "aqi": 42,
   "category": "Good",
-  "pm25": 8.8,
-  "pm10": 11.3,
-  "observed": "2026-12-03T20:00",
+  "pm25": 8.5,
+  "pm10": 11.0,
+  "observed": "2026-12-03T21:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-03T20:45:39-05:00",
+  "fetched_at": "2026-12-03T21:00:39-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -193,22 +192,14 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
+     "US-1 N",
+     "US-41 N",
+     "FL-5"
     ],
-    "delay_s": 1120,
+    "delay_s": 1192,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-03T20:12:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-827"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-11-30T15:55:15Z"
+    "start": "2026-12-03T23:44:15Z"
    },
    {
     "county": "Broward",
@@ -219,6 +210,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-11-30T13:43:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-11-30T15:55:15Z"
    },
    {
     "county": "Broward",
@@ -323,25 +324,12 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "US-41 N",
-     "FL-5"
+     "FL-A1A"
     ],
-    "delay_s": 872,
+    "delay_s": 629,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-03T23:44:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-91 S",
-     "Florida's Tpke S"
-    ],
-    "delay_s": 720,
-    "magnitude": 3,
-    "description": "Stationary traffic; Lane closed",
-    "start": "2026-12-04T01:01:45Z"
+    "start": "2026-12-03T20:12:45Z"
    },
    {
     "county": "Broward",
@@ -349,27 +337,28 @@
      "FL-91 N",
      "Florida's Tpke N"
     ],
-    "delay_s": 515,
+    "delay_s": 573,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-04T01:05:45Z"
    },
    {
-    "county": "Miami-Dade",
+    "county": "Broward",
     "roads": [
-     "I-95 N"
+     "FL-91 S",
+     "Florida's Tpke S"
     ],
-    "delay_s": 500,
-    "magnitude": 2,
-    "description": "Queuing traffic; Roadworks",
-    "start": "2026-12-03T16:16:15Z"
+    "delay_s": 455,
+    "magnitude": 3,
+    "description": "Stationary traffic; Lane closed",
+    "start": "2026-12-04T01:01:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 483,
+    "delay_s": 406,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-03T23:56:15Z"
@@ -377,19 +366,19 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-94"
+     "I-95 N"
     ],
-    "delay_s": 416,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-04T00:42:15Z"
+    "delay_s": 317,
+    "magnitude": 1,
+    "description": "Slow traffic; Roadworks",
+    "start": "2026-12-03T16:16:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-948"
     ],
-    "delay_s": 358,
+    "delay_s": 277,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-04T00:30:45Z"
@@ -399,7 +388,7 @@
     "roads": [
      "FL-932"
     ],
-    "delay_s": 325,
+    "delay_s": 265,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-04T00:37:45Z"
@@ -407,112 +396,123 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-27 S",
-     "US-27 N"
+     "US-1 N",
+     "US-1 S",
+     "FL-5"
     ],
-    "delay_s": 251,
+    "delay_s": 236,
     "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-04T01:08:45Z"
+    "description": "Stationary traffic; Roadworks",
+    "start": "2026-12-04T01:46:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 217,
+    "magnitude": 3,
+    "description": "Stationary traffic; Roadworks",
+    "start": "2026-12-04T01:52:45Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-814"
+     "FL-816"
     ],
-    "delay_s": 230,
+    "delay_s": 176,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-03T20:25:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "US-1 S",
-     "US-41 S",
-     "FL-5"
-    ],
-    "delay_s": 224,
-    "magnitude": 1,
-    "description": "Slow traffic",
-    "start": "2026-12-04T00:05:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "US-1 S",
-     "FL-5"
-    ],
-    "delay_s": 223,
-    "magnitude": 3,
-    "description": "Stationary traffic; Roadworks",
-    "start": "2026-12-03T22:19:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 W",
-     "FL-A1A S"
-    ],
-    "delay_s": 191,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-03T18:48:15Z"
+    "start": "2026-12-04T01:53:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-934"
     ],
-    "delay_s": 173,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-04T01:12:45Z"
+    "delay_s": 169,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2026-12-04T01:51:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-441 N",
-     "US-441 S"
+     "US-1 N",
+     "FL-970"
     ],
-    "delay_s": 162,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-04T01:36:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-25",
-     "US-27 N"
-    ],
-    "delay_s": 145,
-    "magnitude": 3,
-    "description": "Stationary traffic; Lane closed",
-    "start": "2026-12-04T00:43:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-9"
-    ],
-    "delay_s": 143,
+    "delay_s": 166,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-04T01:42:15Z"
+    "start": "2026-12-04T01:59:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "US-41 S",
+     "FL-5"
+    ],
+    "delay_s": 143,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-04T01:59:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 136,
+    "magnitude": 2,
+    "description": "Queuing traffic; Roadworks",
+    "start": "2026-12-03T22:19:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 N",
+     "FL-5"
+    ],
+    "delay_s": 132,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-04T01:58:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-814"
+    ],
+    "delay_s": 123,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-03T20:25:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-27 S",
+     "US-27 N"
+    ],
+    "delay_s": 121,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2026-12-04T01:08:45Z"
    }
   ],
-  "incident_count": 326,
-  "named_count": 70,
-  "major_count": 15,
+  "incident_count": 310,
+  "named_count": 61,
+  "major_count": 14,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-03T20:45:40-05:00",
+  "fetched_at": "2026-12-03T21:00:40-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -549,19 +549,16 @@
   ],
   "fl511_all": [
    "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | Dec 3 2026, 4:43 PM",
-   "Southeast | Palm Beach | There is scheduled road work on the Florida's Turnpike Southbound at exit 99, Okeechobee Boulevard. All lanes are scheduled to be closed from 8pm to 6am. Motorists should follow posted detour signs to re-enter the Turnpike at exit 98, Jog Road. | Dec 3 2026, 6:33 PM",
-   "Northeast | Suwannee | Live Oak: Due to a special event, E Howard St/US-90 will be closed between Mussey Ave NE and Houston Ave NW from 5:30PM until 8PM. Use caution in the area and seek an alternate route. | Dec 3 2026, 4:44 PM",
-   "Central | Lake | Crash on SR-429 North in Lake County at MM 48 with Right Lane (of 2 Lanes) Blocked, Left Shoulder Blocked, Right Shoulder Blocked. Motorists should seek an alternate route and expect significant delays approaching the area. Due to an incident on SR-429 NB AT MM 48, all lanes are closed. Motorists are advised to use caution in the area and seek alternate routes | Dec 3 2026, 8:44 PM"
+   "Northeast | Suwannee | Live Oak: Due to a special event, E Howard St/US-90 will be closed between Mussey Ave NE and Houston Ave NW from 5:30PM until 8PM. Use caution in the area and seek an alternate route. | Dec 3 2026, 4:44 PM"
   ],
   "fl511_local": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | Dec 3 2026, 4:43 PM",
-   "Southeast | Palm Beach | There is scheduled road work on the Florida's Turnpike Southbound at exit 99, Okeechobee Boulevard. All lanes are scheduled to be closed from 8pm to 6am. Motorists should follow posted detour signs to re-enter the Turnpike at exit 98, Jog Road. | Dec 3 2026, 6:33 PM"
+   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | Dec 3 2026, 4:43 PM"
   ]
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-03T20:45:40-05:00",
+  "fetched_at": "2026-12-03T21:00:40-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -569,7 +566,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-03T20:45:40-05:00",
+  "fetched_at": "2026-12-03T21:00:40-05:00",
   "florida": "$3.4536",
   "national": "$3.5028",
   "diesel": "$5.3981",
@@ -578,7 +575,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-03T20:45:41-05:00",
+  "fetched_at": "2026-12-03T21:00:41-05:00",
   "streams": {
    "local": [
     {
@@ -951,7 +948,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-03T20:45:42-05:00",
+  "fetched_at": "2026-12-03T21:00:42-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -959,7 +956,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (141) + USGS (12)",
-  "fetched_at": "2026-12-03T20:45:44-05:00",
+  "fetched_at": "2026-12-03T21:00:45-05:00",
   "events": [
    {
     "lat": 51.1625,
@@ -2426,7 +2423,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-03T20:45:44-05:00",
+  "fetched_at": "2026-12-03T21:00:45-05:00",
   "countries": [
    {
     "iso": "IND",
@@ -2495,6 +2492,8 @@
   "countries_matched": 4,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [],
- "health": "11/11 sources ok"
+ "failures": [
+  "alerts"
+ ],
+ "health": "10/11 sources ok"
 }
