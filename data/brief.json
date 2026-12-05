@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T05:00:54-05:00",
- "generated_at_utc": "2026-12-05T10:00:54+00:00",
+ "generated_at": "2026-12-05T05:16:00-05:00",
+ "generated_at_utc": "2026-12-05T10:16:00+00:00",
  "weekday": "Saturday",
  "date_label": "Saturday, December 5",
  "is_weekend": true,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-05T05:00:54-05:00",
+  "fetched_at": "2026-12-05T05:16:00-05:00",
   "curve": [
    {
     "time": "2026-12-05T05:00",
@@ -23,7 +23,7 @@
     "temp": 76.1,
     "feels": 84.0,
     "humidity": 91,
-    "pop": 1
+    "pop": 0
    },
    {
     "time": "2026-12-05T07:00",
@@ -147,18 +147,18 @@
    }
   ],
   "current": {
-   "temp": 76.4,
-   "feels": 83.9,
+   "temp": 76.3,
+   "feels": 84.0,
    "humidity": 89,
-   "wind_mph": 5.1,
-   "wind_dir": 116,
-   "observed_at": "2026-12-05T05:00"
+   "wind_mph": 4.5,
+   "wind_dir": 118,
+   "observed_at": "2026-12-05T05:15"
   },
   "today": {
    "high": 84.0,
    "low": 74.1,
    "feels_max": 89.6,
-   "pop_max": 1
+   "pop_max": 2
   },
   "peak_feels": 89.6,
   "peak_hour": 13
@@ -166,18 +166,18 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-05T05:00:55-05:00",
+  "fetched_at": "2026-12-05T05:16:00-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-05T05:00:56-05:00",
-  "aqi": 34,
+  "fetched_at": "2026-12-05T05:16:01-05:00",
+  "aqi": 35,
   "category": "Good",
-  "pm25": 4.9,
-  "pm10": 6.5,
+  "pm25": 5.5,
+  "pm10": 7.3,
   "observed": "2026-12-05T05:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
@@ -185,21 +185,11 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-05T05:00:57-05:00",
+  "fetched_at": "2026-12-05T05:16:01-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
   "incidents": [
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-827"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-11-30T15:55:15Z"
-   },
    {
     "county": "Broward",
     "roads": [
@@ -218,7 +208,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-11-30T15:55:15Z"
    },
    {
     "county": "Broward",
@@ -229,6 +219,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-01-12T19:06:35Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -309,18 +309,8 @@
     ],
     "delay_s": null,
     "magnitude": 4,
-    "description": "Closed; Roadworks",
+    "description": "Closed",
     "start": "2026-12-05T07:55:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-441 S"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2026-12-05T09:36:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -428,17 +418,6 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-7",
-     "US-441 N"
-    ],
-    "delay_s": null,
-    "magnitude": 0,
-    "description": "Roadworks; New roadworks layout",
-    "start": "2026-11-21T07:27:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
      "I-95 S"
     ],
     "delay_s": null,
@@ -489,18 +468,34 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed",
+    "start": "2026-11-18T15:48:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed",
     "start": "2026-11-18T16:19:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed",
+    "start": "2026-07-21T11:29:00Z"
    }
   ],
-  "incident_count": 256,
-  "named_count": 27,
-  "major_count": 16,
+  "incident_count": 254,
+  "named_count": 25,
+  "major_count": 15,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-05T05:00:58-05:00",
+  "fetched_at": "2026-12-05T05:16:02-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -536,7 +531,8 @@
    }
   ],
   "fl511_all": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM"
+   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM",
+   "Northeast | Baker | Macclenny: Due to a special event, US-90 will be closed between N Lowder Street and East Blvd from 6am to 9:30pm. Use caution in the area and seek an alternate route. | Dec 5 2026, 5:09 AM"
   ],
   "fl511_local": [
    "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM"
@@ -545,7 +541,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-05T05:00:58-05:00",
+  "fetched_at": "2026-12-05T05:16:02-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -553,13 +549,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-05T05:00:58-05:00",
+  "fetched_at": "2026-12-05T05:16:02-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-05T05:00:59-05:00",
+  "fetched_at": "2026-12-05T05:16:03-05:00",
   "streams": {
    "local": [
     {
@@ -932,15 +928,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-05T05:00:59-05:00",
+  "fetched_at": "2026-12-05T05:16:03-05:00",
   "items": [],
   "scanned": 1,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (148) + USGS (9)",
-  "fetched_at": "2026-12-05T05:01:01-05:00",
+  "source": "GDACS (148) + USGS (10)",
+  "fetched_at": "2026-12-05T05:16:05-05:00",
   "events": [
    {
     "lat": -21.8333,
@@ -1030,6 +1026,19 @@
     "mag": 4.9,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
     "when": 1796444142745,
+    "source": "USGS"
+   },
+   {
+    "lat": -58.0161,
+    "lon": -26.1258,
+    "kind": "earthquake",
+    "level": "green",
+    "title": "M4.7 — South Sandwich Islands region",
+    "place": "South Sandwich Islands region",
+    "severity": "M4.7",
+    "mag": 4.7,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
+    "when": 1796462260229,
     "source": "USGS"
    },
    {
@@ -2378,25 +2387,13 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034093",
     "when": "Fri, 27 Nov 2026 08:11:22 GMT",
     "source": "GDACS"
-   },
-   {
-    "lat": -3.37913159818217,
-    "lon": -53.95903102790337,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Brazil",
-    "place": "Brazil",
-    "severity": "Green impact for forestfire in 7780 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034127",
-    "when": "Sat, 28 Nov 2026 20:20:08 GMT",
-    "source": "GDACS"
    }
   ],
-  "event_count": 157,
+  "event_count": 158,
   "counts": {
    "red": 0,
    "orange": 3,
-   "green": 154
+   "green": 155
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2404,7 +2401,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-05T05:01:01-05:00",
+  "fetched_at": "2026-12-05T05:16:05-05:00",
   "countries": [
    {
     "iso": "CUB",
