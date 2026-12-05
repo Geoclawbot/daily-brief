@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T15:00:46-05:00",
- "generated_at_utc": "2026-12-05T20:00:46+00:00",
+ "generated_at": "2026-12-05T15:15:45-05:00",
+ "generated_at_utc": "2026-12-05T20:15:45+00:00",
  "weekday": "Saturday",
  "date_label": "Saturday, December 5",
  "is_weekend": true,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-05T15:00:47-05:00",
+  "fetched_at": "2026-12-05T15:15:46-05:00",
   "curve": [
    {
     "time": "2026-12-05T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 85.1,
-   "feels": 91.8,
+   "temp": 84.5,
+   "feels": 90.6,
    "humidity": 69,
-   "wind_mph": 8.1,
-   "wind_dir": 85,
-   "observed_at": "2026-12-05T15:00"
+   "wind_mph": 8.6,
+   "wind_dir": 84,
+   "observed_at": "2026-12-05T15:15"
   },
   "today": {
    "high": 85.8,
@@ -166,14 +166,14 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-05T15:00:50-05:00",
+  "fetched_at": "2026-12-05T15:15:46-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-05T15:00:51-05:00",
+  "fetched_at": "2026-12-05T15:15:47-05:00",
   "aqi": 39,
   "category": "Good",
   "pm25": 7.3,
@@ -185,21 +185,11 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-05T15:00:51-05:00",
+  "fetched_at": "2026-12-05T15:15:47-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
   "incidents": [
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-827"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-11-30T13:43:45Z"
-   },
    {
     "county": "Broward",
     "roads": [
@@ -218,7 +208,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-11-30T13:43:45Z"
    },
    {
     "county": "Broward",
@@ -229,6 +219,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-01-12T19:06:35Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -313,12 +313,44 @@
    {
     "county": "Miami-Dade",
     "roads": [
+     "US-41 S",
+     "FL-5"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Bridge closed",
+    "start": "2026-12-05T19:21:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "I-195 E"
     ],
-    "delay_s": 867,
+    "delay_s": 726,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-05T14:32:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-836 E",
+     "I-395 E"
+    ],
+    "delay_s": 693,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T19:48:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 633,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T14:38:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -328,7 +360,7 @@
      "US-41 N",
      "FL-5"
     ],
-    "delay_s": 473,
+    "delay_s": 452,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2026-12-05T18:26:45Z"
@@ -336,9 +368,21 @@
    {
     "county": "Miami-Dade",
     "roads": [
+     "US-1 N",
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 408,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T19:12:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "FL-823"
     ],
-    "delay_s": 469,
+    "delay_s": 393,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-05T16:05:15Z"
@@ -346,12 +390,14 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-94"
+     "US-1 N",
+     "US-1 S",
+     "FL-5"
     ],
-    "delay_s": 468,
+    "delay_s": 383,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-05T16:19:45Z"
+    "start": "2026-12-05T19:38:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -359,7 +405,7 @@
      "FL-91 S",
      "Florida's Tpke S"
     ],
-    "delay_s": 465,
+    "delay_s": 360,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-05T13:19:45Z"
@@ -367,35 +413,22 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-932"
+     "FL-94"
     ],
-    "delay_s": 428,
+    "delay_s": 346,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-05T19:45:15Z"
+    "start": "2026-12-05T16:19:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-932"
+     "FL-907"
     ],
-    "delay_s": 359,
+    "delay_s": 308,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-05T18:12:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 E",
-     "FL-A1A N",
-     "US-41 S",
-     "FL-A1A"
-    ],
-    "delay_s": 340,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-05T19:16:45Z"
+    "start": "2026-12-05T20:04:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -403,66 +436,30 @@
      "US-27 S",
      "FL-25"
     ],
-    "delay_s": 302,
+    "delay_s": 292,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-05T19:15:45Z"
    },
    {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "US-1 S",
-     "US-41 S",
-     "FL-5"
-    ],
-    "delay_s": 288,
-    "magnitude": 1,
-    "description": "Slow traffic",
-    "start": "2026-12-05T19:38:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-826",
-     "FL-826 E",
-     "FL-91 S",
-     "Florida's Tpke S"
-    ],
-    "delay_s": 269,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-05T19:33:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "I-95 S"
-    ],
-    "delay_s": 267,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-05T14:38:45Z"
-   },
-   {
-    "county": "Miami-Dade",
+    "county": "Broward",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 256,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-05T18:57:15Z"
+    "delay_s": 287,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T20:10:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-953"
     ],
-    "delay_s": 255,
+    "delay_s": 269,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-05T19:41:15Z"
+    "start": "2026-12-05T19:23:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -477,43 +474,44 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-934"
+     "FL-932"
     ],
-    "delay_s": 240,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-05T16:07:15Z"
+    "delay_s": 243,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T20:00:15Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "I-95 S"
+     "FL-854"
     ],
-    "delay_s": 237,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-05T16:04:45Z"
+    "delay_s": 238,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T19:53:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "I-395 E"
+     "US-41 S",
+     "FL-A1A"
     ],
-    "delay_s": 236,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-05T19:30:45Z"
+    "delay_s": 227,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-05T19:16:45Z"
    }
   ],
-  "incident_count": 398,
-  "named_count": 98,
-  "major_count": 13,
+  "incident_count": 388,
+  "named_count": 87,
+  "major_count": 16,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-05T15:00:52-05:00",
+  "fetched_at": "2026-12-05T15:15:48-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -554,17 +552,19 @@
    "Northeast | Alachua | Gainesville: Due to a special event, SR-26 (W University Ave) will be closed between NW 7th St and NE 9th St from 11:00AM to 3:30PM. | Dec 5 2026, 10:39 AM",
    "Northeast | Madison | Madison: Due to a special event, US-90 (W Base St) will be closed between SW Washington Ave and SW Hancock Ave from 2PM to 8PM. | Dec 5 2026, 12:43 PM",
    "Northeast | Gilchrist | Bell: Due to a special event US-129 will be closed between NW CR-236 and NW 5th St from 2pm to 3:30pm. Use caution in the area and seek an alternate route. | Dec 5 2026, 12:44 PM",
-   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Purple Alert has been issued for Maria Rosser out of Homestead. Look for a 2027 Gray Kia Motors Corporation Carnival FL Tag EC26AR. CALL *347 | Dec 5 2026, 1:18 PM"
+   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Purple Alert has been issued for Maria Rosser out of Homestead. Look for a 2027 Gray Kia Motors Corporation Carnival FL Tag EC26AR. CALL *347 | Dec 5 2026, 1:18 PM",
+   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Purple Alert has been issued for Omar Mithavayani out of Miami. Look for a 2007 Silver Toyota Tundra Fl Tag SMAL16. CALL *347. | Dec 5 2026, 3:07 PM"
   ],
   "fl511_local": [
    "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM",
-   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Purple Alert has been issued for Maria Rosser out of Homestead. Look for a 2027 Gray Kia Motors Corporation Carnival FL Tag EC26AR. CALL *347 | Dec 5 2026, 1:18 PM"
+   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Purple Alert has been issued for Maria Rosser out of Homestead. Look for a 2027 Gray Kia Motors Corporation Carnival FL Tag EC26AR. CALL *347 | Dec 5 2026, 1:18 PM",
+   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Purple Alert has been issued for Omar Mithavayani out of Miami. Look for a 2007 Silver Toyota Tundra Fl Tag SMAL16. CALL *347. | Dec 5 2026, 3:07 PM"
   ]
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-05T15:00:52-05:00",
+  "fetched_at": "2026-12-05T15:15:48-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -572,13 +572,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-05T15:00:53-05:00",
+  "fetched_at": "2026-12-05T15:15:48-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-05T15:00:53-05:00",
+  "fetched_at": "2026-12-05T15:15:49-05:00",
   "streams": {
    "local": [
     {
@@ -779,7 +779,7 @@
     "url": "https://wsvn.com/news/local/broward/woman-charged-grand-theft-dating/",
     "published": "Fri, 04 Dec 2026 22:35:37 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/d4ec2aba-06cc-4756-9f19-ce5a2983c86f/fceb11a4-6a1e-4a32-bd2e-0cc4e63f6b80/main.mp4?fastly_token=NmIxNDc2NzBfNjYzMWJjYzY4YTMwMzI5ZmYyZjRhYmI5ZjdiNGY1ODMzNGExMGIyODNkOWE4ODYyYjQzM2Y5NjMxYWExMTJlOF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9kNGVjMmFiYS0wNmNjLTQ3NTYtOWYxOS1jZTVhMjk4M2M4NmYvZmNlYjExYTQtNmExZS00YTMyLWJkMmUtMGNjNGU2M2Y2YjgwL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/d4ec2aba-06cc-4756-9f19-ce5a2983c86f/fceb11a4-6a1e-4a32-bd2e-0cc4e63f6b80/main.mp4?fastly_token=NmIxNGMwNzJfYjIyMmJjZTkxMGFlNmIyYTVkOThkNTc4YWM0NDNjYTE1ZjkxZDY0OTc3ZDViMTBlZGZkNTk1YjhlNGU0OWEzNl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9kNGVjMmFiYS0wNmNjLTQ3NTYtOWYxOS1jZTVhMjk4M2M4NmYvZmNlYjExYTQtNmExZS00YTMyLWJkMmUtMGNjNGU2M2Y2YjgwL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -951,15 +951,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-05T15:00:54-05:00",
+  "fetched_at": "2026-12-05T15:15:50-05:00",
   "items": [],
   "scanned": 1,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (152) + USGS (15)",
-  "fetched_at": "2026-12-05T15:00:56-05:00",
+  "source": "GDACS (154) + USGS (15)",
+  "fetched_at": "2026-12-05T15:15:52-05:00",
   "events": [
    {
     "lat": -21.8333,
@@ -1205,25 +1205,25 @@
     "source": "GDACS"
    },
    {
-    "lat": 9.28621660487987,
-    "lon": 32.72497714540825,
+    "lat": 9.286079634279348,
+    "lon": 32.725545175695956,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in South Sudan",
     "place": "South Sudan",
-    "severity": "Green impact for forestfire in 9086 ha",
+    "severity": "Green impact for forestfire in 9163 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034237",
     "when": "Fri, 04 Dec 2026 16:02:10 GMT",
     "source": "GDACS"
    },
    {
-    "lat": 9.181454451356169,
-    "lon": 32.66945988137125,
+    "lat": 9.180510993489243,
+    "lon": 32.663935170097616,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in South Sudan",
     "place": "South Sudan",
-    "severity": "Green impact for forestfire in 10231 ha",
+    "severity": "Green impact for forestfire in 11571 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034238",
     "when": "Fri, 04 Dec 2026 16:02:44 GMT",
     "source": "GDACS"
@@ -1238,6 +1238,30 @@
     "severity": "Green impact for forestfire in 19556 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034241",
     "when": "Sat, 05 Dec 2026 08:03:19 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 9.81679484485855,
+    "lon": 19.715857995571962,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Chad",
+    "place": "Chad",
+    "severity": "Green impact for forestfire in 5143 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034250",
+    "when": "Sat, 05 Dec 2026 20:03:27 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -21.631066550813372,
+    "lon": 139.3296842948079,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 5101 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034251",
+    "when": "Sat, 05 Dec 2026 20:03:34 GMT",
     "source": "GDACS"
    },
    {
@@ -1289,18 +1313,6 @@
     "source": "GDACS"
    },
    {
-    "lat": -17.735929940302874,
-    "lon": 127.48292644336196,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 5415 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034246",
-    "when": "Sat, 05 Dec 2026 16:05:43 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -18.770903347750803,
     "lon": 145.70130696101532,
     "kind": "wildfire",
@@ -1313,6 +1325,18 @@
     "source": "GDACS"
    },
    {
+    "lat": -17.735929940302874,
+    "lon": 127.48292644336196,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 5415 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034246",
+    "when": "Sat, 05 Dec 2026 20:04:26 GMT",
+    "source": "GDACS"
+   },
+   {
     "lat": 35.4719308,
     "lon": 44.3953896,
     "kind": "flood",
@@ -1322,6 +1346,42 @@
     "severity": "Magnitude 0",
     "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314",
     "when": "Sat, 05 Dec 2026 08:25:12 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -18.23430659508101,
+    "lon": 133.16570681648335,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 5096 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034247",
+    "when": "Sat, 05 Dec 2026 20:04:59 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -16.470845185220355,
+    "lon": 124.8971291846286,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 6022 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034248",
+    "when": "Sat, 05 Dec 2026 16:07:39 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -20.41605502978376,
+    "lon": 134.82503631290416,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 8747 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034218",
+    "when": "Thu, 03 Dec 2026 20:01:56 GMT",
     "source": "GDACS"
    },
    {
@@ -1361,42 +1421,6 @@
     "source": "GDACS"
    },
    {
-    "lat": -18.23430659508101,
-    "lon": 133.16570681648335,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 5096 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034247",
-    "when": "Sat, 05 Dec 2026 16:06:17 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": -16.470845185220355,
-    "lon": 124.8971291846286,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 6022 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034248",
-    "when": "Sat, 05 Dec 2026 16:07:39 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": -20.41605502978376,
-    "lon": 134.82503631290416,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 8747 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034218",
-    "when": "Thu, 03 Dec 2026 20:01:56 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": 11.811700408805539,
     "lon": 4.979552707831171,
     "kind": "wildfire",
@@ -1433,42 +1457,6 @@
     "source": "GDACS"
    },
    {
-    "lat": -17.393140619783956,
-    "lon": 126.1641135491403,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 6929 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034234",
-    "when": "Fri, 04 Dec 2026 20:04:24 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": -16.210630684185915,
-    "lon": 142.36529870419932,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 5971 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034235",
-    "when": "Fri, 04 Dec 2026 16:04:30 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 9.189519137111215,
-    "lon": 22.530507198757046,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Central African Republic",
-    "place": "Central African Republic",
-    "severity": "Green impact for forestfire in 5535 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034240",
-    "when": "Sat, 05 Dec 2026 04:06:22 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -14.442760636891366,
     "lon": 133.8835881400081,
     "kind": "wildfire",
@@ -1502,6 +1490,42 @@
     "severity": "Green impact for forestfire in 6517 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034229",
     "when": "Fri, 04 Dec 2026 08:05:00 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -17.393140619783956,
+    "lon": 126.1641135491403,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 6929 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034234",
+    "when": "Fri, 04 Dec 2026 20:04:24 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -16.210630684185915,
+    "lon": 142.36529870419932,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 5971 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034235",
+    "when": "Fri, 04 Dec 2026 16:04:30 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 9.189519137111215,
+    "lon": 22.530507198757046,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Central African Republic",
+    "place": "Central African Republic",
+    "severity": "Green impact for forestfire in 5535 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034240",
+    "when": "Sat, 05 Dec 2026 04:06:22 GMT",
     "source": "GDACS"
    },
    {
@@ -1601,18 +1625,6 @@
     "source": "GDACS"
    },
    {
-    "lat": -15.436721528209844,
-    "lon": 129.69565511516265,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 5761 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034230",
-    "when": "Fri, 04 Dec 2026 08:07:57 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -14.778091719710488,
     "lon": 127.48617392282141,
     "kind": "wildfire",
@@ -1622,6 +1634,18 @@
     "severity": "Green impact for forestfire in 6005 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034249",
     "when": "Sat, 05 Dec 2026 16:11:48 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -15.436721528209844,
+    "lon": 129.69565511516265,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 5761 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034230",
+    "when": "Fri, 04 Dec 2026 08:07:57 GMT",
     "source": "GDACS"
    },
    {
@@ -1793,42 +1817,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 8.741727803877334,
-    "lon": 24.031199079366665,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
-    "place": "Central African Republic, South Sudan, Sudan",
-    "severity": "Green impact for forestfire in 5558 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034243",
-    "when": "Sat, 05 Dec 2026 12:13:18 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 9.175814705790138,
-    "lon": 22.071744342817,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Central African Republic",
-    "place": "Central African Republic",
-    "severity": "Green impact for forestfire in 8533 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034244",
-    "when": "Sat, 05 Dec 2026 16:12:47 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": -15.969725156597239,
-    "lon": 130.97428055246215,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 10592 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034220",
-    "when": "Thu, 03 Dec 2026 20:27:07 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -15.356716558773055,
     "lon": 127.85822657770237,
     "kind": "wildfire",
@@ -1901,27 +1889,39 @@
     "source": "GDACS"
    },
    {
-    "lat": -24.42621710736343,
-    "lon": 135.74504705609627,
+    "lat": 8.741727803877334,
+    "lon": 24.031199079366665,
     "kind": "wildfire",
     "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 6414 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034207",
-    "when": "Wed, 02 Dec 2026 20:14:38 GMT",
+    "title": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
+    "place": "Central African Republic, South Sudan, Sudan",
+    "severity": "Green impact for forestfire in 5558 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034243",
+    "when": "Sat, 05 Dec 2026 12:13:18 GMT",
     "source": "GDACS"
    },
    {
-    "lat": -15.40606218471787,
-    "lon": 133.34205655582477,
+    "lat": 9.175814705790138,
+    "lon": 22.071744342817,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Central African Republic",
+    "place": "Central African Republic",
+    "severity": "Green impact for forestfire in 8533 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034244",
+    "when": "Sat, 05 Dec 2026 16:12:47 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -15.969725156597239,
+    "lon": 130.97428055246215,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Australia",
     "place": "Australia",
-    "severity": "Green impact for forestfire in 9751 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034208",
-    "when": "Wed, 02 Dec 2026 20:15:41 GMT",
+    "severity": "Green impact for forestfire in 10592 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034220",
+    "when": "Thu, 03 Dec 2026 20:27:07 GMT",
     "source": "GDACS"
    },
    {
@@ -1958,6 +1958,30 @@
     "severity": "Green impact for forestfire in 5277 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034242",
     "when": "Sat, 05 Dec 2026 04:23:40 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -24.42621710736343,
+    "lon": 135.74504705609627,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 6414 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034207",
+    "when": "Wed, 02 Dec 2026 20:14:38 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -15.40606218471787,
+    "lon": 133.34205655582477,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 9751 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034208",
+    "when": "Wed, 02 Dec 2026 20:15:41 GMT",
     "source": "GDACS"
    },
    {
@@ -2391,37 +2415,13 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034119",
     "when": "Sat, 28 Nov 2026 12:02:57 GMT",
     "source": "GDACS"
-   },
-   {
-    "lat": -20.31451740991793,
-    "lon": 134.91943768055287,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 10247 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034145",
-    "when": "Sun, 29 Nov 2026 16:05:43 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 4.85164555410287,
-    "lon": 32.30586194343486,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 5302 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034165",
-    "when": "Mon, 30 Nov 2026 16:10:49 GMT",
-    "source": "GDACS"
    }
   ],
-  "event_count": 167,
+  "event_count": 169,
   "counts": {
    "red": 0,
    "orange": 3,
-   "green": 164
+   "green": 166
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2429,7 +2429,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-05T15:00:56-05:00",
+  "fetched_at": "2026-12-05T15:15:52-05:00",
   "countries": [
    {
     "iso": "RUS",
