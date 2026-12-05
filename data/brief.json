@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05T06:01:00-05:00",
- "generated_at_utc": "2026-12-05T11:01:00+00:00",
+ "generated_at": "2026-12-05T06:15:56-05:00",
+ "generated_at_utc": "2026-12-05T11:15:56+00:00",
  "weekday": "Saturday",
  "date_label": "Saturday, December 5",
  "is_weekend": true,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-05T06:01:00-05:00",
+  "fetched_at": "2026-12-05T06:15:56-05:00",
   "curve": [
    {
     "time": "2026-12-05T05:00",
@@ -31,7 +31,7 @@
     "temp": 76.0,
     "feels": 83.8,
     "humidity": 90,
-    "pop": 1
+    "pop": 0
    },
    {
     "time": "2026-12-05T08:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 76.7,
-   "feels": 84.7,
+   "temp": 76.6,
+   "feels": 84.6,
    "humidity": 90,
-   "wind_mph": 4.6,
-   "wind_dir": 112,
-   "observed_at": "2026-12-05T06:00"
+   "wind_mph": 4.5,
+   "wind_dir": 104,
+   "observed_at": "2026-12-05T06:15"
   },
   "today": {
    "high": 84.0,
@@ -166,14 +166,14 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-05T06:01:01-05:00",
+  "fetched_at": "2026-12-05T06:15:56-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-05T06:01:02-05:00",
+  "fetched_at": "2026-12-05T06:15:57-05:00",
   "aqi": 36,
   "category": "Good",
   "pm25": 5.5,
@@ -185,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-05T06:01:02-05:00",
+  "fetched_at": "2026-12-05T06:15:57-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -348,10 +348,62 @@
      "Florida's Tpke N",
      "FL-821 N"
     ],
-    "delay_s": 211,
+    "delay_s": 503,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-05T10:58:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "I-195 E"
+    ],
+    "delay_s": 150,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T11:01:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-27 S",
+     "FL-25"
+    ],
+    "delay_s": 149,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T11:10:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-112 E"
+    ],
+    "delay_s": 100,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-05T11:03:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "Florida's Tpke N",
+     "FL-821 N"
+    ],
+    "delay_s": 84,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-05T11:08:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-817"
+    ],
+    "delay_s": null,
+    "magnitude": 0,
+    "description": "Accident; Left lane closed",
+    "start": "2026-12-05T11:08:45Z"
    },
    {
     "county": "Broward",
@@ -446,57 +498,17 @@
     "magnitude": 0,
     "description": "Roadworks",
     "start": "2026-12-03T16:05:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-06-18T20:48:14Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-02-18T17:07:36Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-18T15:48:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-18T16:19:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-07-21T11:29:00Z"
    }
   ],
-  "incident_count": 256,
-  "named_count": 25,
+  "incident_count": 261,
+  "named_count": 30,
   "major_count": 15,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-05T06:01:03-05:00",
+  "fetched_at": "2026-12-05T06:15:58-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -544,7 +556,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-05T06:01:03-05:00",
+  "fetched_at": "2026-12-05T06:15:58-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -552,13 +564,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-05T06:01:04-05:00",
+  "fetched_at": "2026-12-05T06:15:58-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-05T06:01:05-05:00",
+  "fetched_at": "2026-12-05T06:16:00-05:00",
   "streams": {
    "local": [
     {
@@ -931,15 +943,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-05T06:01:05-05:00",
+  "fetched_at": "2026-12-05T06:16:01-05:00",
   "items": [],
   "scanned": 1,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (148) + USGS (12)",
-  "fetched_at": "2026-12-05T06:01:08-05:00",
+  "source": "GDACS (148) + USGS (11)",
+  "fetched_at": "2026-12-05T06:16:04-05:00",
   "events": [
    {
     "lat": -21.8333,
@@ -990,19 +1002,6 @@
     "mag": 5.3,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
     "when": 1796388444141,
-    "source": "USGS"
-   },
-   {
-    "lat": -54.2123,
-    "lon": 144.0112,
-    "kind": "earthquake",
-    "level": "green",
-    "title": "M5.1 — west of Macquarie Island",
-    "place": "west of Macquarie Island",
-    "severity": "M5.1",
-    "mag": 5.1,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
-    "when": 1796382427348,
     "source": "USGS"
    },
    {
@@ -2392,13 +2391,25 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034099",
     "when": "Fri, 27 Nov 2026 16:03:41 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": 8.5311839,
+    "lon": 98.864936,
+    "kind": "flood",
+    "level": "green",
+    "title": "Green flood alert in Thailand",
+    "place": "Thailand",
+    "severity": "Magnitude 0",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104297",
+    "when": "Mon, 23 Nov 2026 13:55:00 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 160,
+  "event_count": 159,
   "counts": {
    "red": 0,
    "orange": 3,
-   "green": 157
+   "green": 156
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2406,7 +2417,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-05T06:01:08-05:00",
+  "fetched_at": "2026-12-05T06:16:04-05:00",
   "countries": [
    {
     "iso": "CUB",
