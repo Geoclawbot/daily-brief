@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-06T14:15:52-05:00",
- "generated_at_utc": "2026-12-06T19:15:52+00:00",
+ "generated_at": "2026-12-06T14:30:55-05:00",
+ "generated_at_utc": "2026-12-06T19:30:55+00:00",
  "weekday": "Sunday",
  "date_label": "Sunday, December 6",
  "is_weekend": true,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-06T14:15:52-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-06T14:30:55-05:00",
+  "curve": [
+   {
+    "time": "2026-12-06T05:00",
+    "hour": 5,
+    "temp": 74.0,
+    "feels": 81.5,
+    "humidity": 90,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T06:00",
+    "hour": 6,
+    "temp": 73.1,
+    "feels": 80.9,
+    "humidity": 93,
+    "pop": 7
+   },
+   {
+    "time": "2026-12-06T07:00",
+    "hour": 7,
+    "temp": 72.8,
+    "feels": 80.3,
+    "humidity": 93,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-06T08:00",
+    "hour": 8,
+    "temp": 76.7,
+    "feels": 84.8,
+    "humidity": 88,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T09:00",
+    "hour": 9,
+    "temp": 79.9,
+    "feels": 87.1,
+    "humidity": 83,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T10:00",
+    "hour": 10,
+    "temp": 81.9,
+    "feels": 88.0,
+    "humidity": 77,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T11:00",
+    "hour": 11,
+    "temp": 83.8,
+    "feels": 89.6,
+    "humidity": 72,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T12:00",
+    "hour": 12,
+    "temp": 83.8,
+    "feels": 90.1,
+    "humidity": 72,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T13:00",
+    "hour": 13,
+    "temp": 85.3,
+    "feels": 90.5,
+    "humidity": 65,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T14:00",
+    "hour": 14,
+    "temp": 85.1,
+    "feels": 89.7,
+    "humidity": 59,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T15:00",
+    "hour": 15,
+    "temp": 84.5,
+    "feels": 88.5,
+    "humidity": 61,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T16:00",
+    "hour": 16,
+    "temp": 82.8,
+    "feels": 87.2,
+    "humidity": 65,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T17:00",
+    "hour": 17,
+    "temp": 81.1,
+    "feels": 86.5,
+    "humidity": 70,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T18:00",
+    "hour": 18,
+    "temp": 78.4,
+    "feels": 84.3,
+    "humidity": 76,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T19:00",
+    "hour": 19,
+    "temp": 76.9,
+    "feels": 83.6,
+    "humidity": 82,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T20:00",
+    "hour": 20,
+    "temp": 76.0,
+    "feels": 84.1,
+    "humidity": 88,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-06T21:00",
+    "hour": 21,
+    "temp": 75.4,
+    "feels": 83.7,
+    "humidity": 90,
+    "pop": 0
+   }
+  ],
+  "current": {
+   "temp": 85.0,
+   "feels": 88.6,
+   "humidity": 59,
+   "wind_mph": 9.1,
+   "wind_dir": 139,
+   "observed_at": "2026-12-06T14:30"
+  },
+  "today": {
+   "high": 85.3,
+   "low": 72.6,
+   "feels_max": 90.5,
+   "pop_max": 7
+  },
+  "peak_feels": 90.5,
+  "peak_hour": 13
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-06T14:15:53-05:00",
+  "fetched_at": "2026-12-06T14:30:57-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-06T14:15:53-05:00",
+  "fetched_at": "2026-12-06T14:30:58-05:00",
   "aqi": 44,
   "category": "Good",
   "pm25": 6.5,
@@ -32,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-06T14:15:53-05:00",
+  "fetched_at": "2026-12-06T14:30:58-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -40,21 +193,10 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "FL-970"
-    ],
-    "delay_s": 942,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-06T19:08:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
      "US-1 S",
      "FL-5"
     ],
-    "delay_s": 932,
+    "delay_s": 911,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-06T18:52:45Z"
@@ -225,7 +367,7 @@
     "roads": [
      "I-195 E"
     ],
-    "delay_s": 436,
+    "delay_s": 695,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-06T16:30:45Z"
@@ -233,22 +375,12 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-922"
-    ],
-    "delay_s": 338,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-06T18:36:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
      "US-41 S",
      "FL-A1A"
     ],
-    "delay_s": 304,
-    "magnitude": 2,
-    "description": "Queuing traffic",
+    "delay_s": 412,
+    "magnitude": 3,
+    "description": "Stationary traffic",
     "start": "2026-12-06T18:43:45Z"
    },
    {
@@ -257,7 +389,7 @@
      "US-27 S",
      "FL-25"
     ],
-    "delay_s": 293,
+    "delay_s": 392,
     "magnitude": 3,
     "description": "Stationary traffic; Lane closed",
     "start": "2026-12-06T14:36:45Z"
@@ -265,43 +397,11 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "FL-5"
-    ],
-    "delay_s": 258,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-06T18:56:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "FL-5"
-    ],
-    "delay_s": 248,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-06T18:50:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
      "FL-A1A"
     ],
-    "delay_s": 236,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-06T19:13:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 235,
-    "magnitude": 1,
-    "description": "Slow traffic",
+    "delay_s": 358,
+    "magnitude": 2,
+    "description": "Queuing traffic",
     "start": "2026-12-06T19:05:15Z"
    },
    {
@@ -310,20 +410,30 @@
      "FL-91 S",
      "Florida's Tpke S"
     ],
-    "delay_s": 227,
-    "magnitude": 2,
-    "description": "Queuing traffic",
+    "delay_s": 324,
+    "magnitude": 3,
+    "description": "Stationary traffic",
     "start": "2026-12-06T14:39:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 297,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-06T19:24:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-907"
+     "FL-A1A"
     ],
-    "delay_s": 222,
+    "delay_s": 297,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2026-12-06T19:10:15Z"
+    "start": "2026-12-06T19:13:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -331,7 +441,7 @@
      "FL-25",
      "US-27 N"
     ],
-    "delay_s": 220,
+    "delay_s": 275,
     "magnitude": 3,
     "description": "Stationary traffic; Lane closed",
     "start": "2026-12-06T16:50:45Z"
@@ -339,23 +449,67 @@
    {
     "county": "Miami-Dade",
     "roads": [
+     "FL-907"
+    ],
+    "delay_s": 247,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-06T19:16:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "FL-5"
+    ],
+    "delay_s": 216,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-06T18:50:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-822",
+     "FL-A1A"
+    ],
+    "delay_s": 211,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-06T19:27:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "FL-823"
     ],
-    "delay_s": 217,
+    "delay_s": 208,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2026-12-06T18:30:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 201,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-06T19:18:45Z"
    }
   ],
-  "incident_count": 353,
-  "named_count": 66,
+  "incident_count": 360,
+  "named_count": 70,
   "major_count": 18,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-06T14:15:54-05:00",
+  "fetched_at": "2026-12-06T14:30:58-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -400,7 +554,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-06T14:15:54-05:00",
+  "fetched_at": "2026-12-06T14:30:59-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -408,13 +562,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-06T14:15:54-05:00",
+  "fetched_at": "2026-12-06T14:30:59-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-06T14:15:55-05:00",
+  "fetched_at": "2026-12-06T14:31:00-05:00",
   "streams": {
    "local": [
     {
@@ -607,7 +761,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/loandepot-park-hosts-thousands-for-annual-305-teddy-toy-donation-movement/",
     "published": "Sun, 06 Dec 2026 01:00:32 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/296ecdb3-1090-4d11-9f80-3ef0fcc3eda1/1192e987-d08f-4d0e-9e0f-bdc802acee20/main.mp4?fastly_token=NmIxNjA5ZGNfNTA1ZjRjYzQ5M2U1NDkzNjFmNWViOWMzN2JiOTQ5NzdmMmE5NWZkZWJiMTRlNzIwYjhjODc5MDcyYjVhYzI5M18vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8yOTZlY2RiMy0xMDkwLTRkMTEtOWY4MC0zZWYwZmNjM2VkYTEvMTE5MmU5ODctZDA4Zi00ZDBlLTllMGYtYmRjODAyYWNlZTIwL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/296ecdb3-1090-4d11-9f80-3ef0fcc3eda1/1192e987-d08f-4d0e-9e0f-bdc802acee20/main.mp4?fastly_token=NmIxNWJmYmFfMGJlODE0MmY4OWQ1M2IyZGFjNjkyYTNhYzFjZWZiMGNmMWJkY2QxNGRkNjY2ODhmMzkxOGI2NjhkZjU0MjIyYl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8yOTZlY2RiMy0xMDkwLTRkMTEtOWY4MC0zZWYwZmNjM2VkYTEvMTE5MmU5ODctZDA4Zi00ZDBlLTllMGYtYmRjODAyYWNlZTIwL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -623,7 +777,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/jackson-health-pediatric-holiday-boat/",
     "published": "Sun, 06 Dec 2026 13:36:20 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/09c3c956-fb32-4340-bb93-e828bce0a399/ac3441b1-dc09-4ab4-85f8-fea86ecc520e/main.mp4?fastly_token=NmIxNjA2ZDlfY2M0MGIxYTQ0MzEwNjBkZGEzZWUyODQ4MGM2MzQ2NTUwZjU5YTNlODNhMTZhMTc1NjBkOGIxMDIwZTQxNmRkNV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8wOWMzYzk1Ni1mYjMyLTQzNDAtYmI5My1lODI4YmNlMGEzOTkvYWMzNDQxYjEtZGMwOS00YWI0LTg1ZjgtZmVhODZlY2M1MjBlL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/09c3c956-fb32-4340-bb93-e828bce0a399/ac3441b1-dc09-4ab4-85f8-fea86ecc520e/main.mp4?fastly_token=NmIxNWJjZTVfMDgyN2Y4N2ZjMWM0Y2EzZTcwM2Q2ZDQyZjE0YzU3YjUyMjhhMDhhYWZmYjU3ZDU2NjBlNjIwNTFkNGQyNWI3Ml8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8wOWMzYzk1Ni1mYjMyLTQzNDAtYmI5My1lODI4YmNlMGEzOTkvYWMzNDQxYjEtZGMwOS00YWI0LTg1ZjgtZmVhODZlY2M1MjBlL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -652,6 +806,22 @@
    }
   ],
   "colombia": [
+   {
+    "title": "Video mostró el momento exacto en el que un rayo impactó un árbol de Navidad en medio de una fuerte tormenta eléctrica en el Valle del Cauca",
+    "url": "https://www.eltiempo.com/colombia/cali/video-mostro-el-momento-exacto-en-el-que-un-rayo-impacto-un-arbol-de-navidad-en-medio-de-una-fuerte-tormenta-electrica-en-el-valle-del-cauca-3607425",
+    "published": "2026-12-06T14:12:25-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b1598d92d08b.r_d.332-170-0.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "Barranquilla | Así es ‘Isaland’, el parque carnavalero inspirado en Isabella Daes que ya abrió sus puertas frente a la Ventana al Mundo",
+    "url": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-asi-es-isaland-el-parque-carnavalero-inspirado-en-isabella-daes-que-ya-abrio-sus-puertas-frente-a-la-ventana-al-mundo-3607433",
+    "published": "2026-12-06T14:10:00-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b15b39eaf296.png",
+    "media_type": "image"
+   },
    {
     "title": "Histórica condena en Colombia: 25 meses de prisión a hombre que abusó sexualmente de perrita en Santander",
     "url": "https://www.eltiempo.com/colombia/santander/historica-condena-en-colombia-25-meses-de-prision-a-hombre-que-abuso-sexualmente-de-perrita-en-santander-3607418",
@@ -698,22 +868,6 @@
     "published": "2026-12-06T09:30:00-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/06/6b1574b63180f.png",
-    "media_type": "image"
-   },
-   {
-    "title": "Habló mamá de Daniel Arce, joven hallado sin vida en la represa de Betania, y cuestionó versión de testigos: 'Muerte de mi hijo no puede quedarse así'",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/madre-de-daniel-arce-joven-hallado-sin-vida-en-la-represa-de-betania-exige-avances-en-la-investigacion-la-muerte-de-mi-hijo-no-puede-quedarse-asi-3607373",
-    "published": "2026-12-06T04:18:46-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b15222f51a92.r_d.1205-109-0.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Dragoneante del Inpec fue atacado a disparos en Barranquilla: hallaron panfleto con amenazas contra funcionarios y sus familias",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/dragoneante-del-inpec-fue-atacado-a-disparos-en-barranquilla-hallaron-panfleto-con-amenazas-contra-funcionarios-y-sus-familias-3607371",
-    "published": "2026-12-06T01:00:19-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b14f6dccf693.r_d.1160-104-0.jpeg",
     "media_type": "image"
    }
   ],
@@ -787,15 +941,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-06T14:15:55-05:00",
+  "fetched_at": "2026-12-06T14:31:01-05:00",
   "items": [],
   "scanned": 1,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (152) + USGS (16)",
-  "fetched_at": "2026-12-06T14:15:57-05:00",
+  "source": "GDACS (152) + USGS (15)",
+  "fetched_at": "2026-12-06T14:31:04-05:00",
   "events": [
    {
     "lat": -9.8918,
@@ -911,19 +1065,6 @@
     "mag": 4.8,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a",
     "when": 1796551206288,
-    "source": "USGS"
-   },
-   {
-    "lat": -32.3153,
-    "lon": -178.2411,
-    "kind": "earthquake",
-    "level": "green",
-    "title": "M4.8 — south of the Kermadec Islands",
-    "place": "south of the Kermadec Islands",
-    "severity": "M4.8",
-    "mag": 4.8,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
-    "when": 1796498557150,
     "source": "USGS"
    },
    {
@@ -2252,13 +2393,25 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034258",
     "when": "Sun, 06 Dec 2026 16:47:58 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": -17.431040054190866,
+    "lon": 122.75842711599296,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 13480 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034162",
+    "when": "Tue, 01 Dec 2026 08:04:20 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 168,
+  "event_count": 167,
   "counts": {
    "red": 0,
    "orange": 3,
-   "green": 165
+   "green": 164
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2266,7 +2419,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-06T14:15:57-05:00",
+  "fetched_at": "2026-12-06T14:31:04-05:00",
   "countries": [
    {
     "iso": "CUB",
@@ -2458,8 +2611,7 @@
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
  "failures": [
-  "weather",
   "fuel"
  ],
- "health": "9/11 sources ok"
+ "health": "10/11 sources ok"
 }
