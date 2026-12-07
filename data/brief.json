@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06T21:00:46-05:00",
- "generated_at_utc": "2026-12-07T02:00:46+00:00",
+ "generated_at": "2026-12-06T21:15:45-05:00",
+ "generated_at_utc": "2026-12-07T02:15:45+00:00",
  "weekday": "Sunday",
  "date_label": "Sunday, December 6",
  "is_weekend": true,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-06T21:00:46-05:00",
+  "fetched_at": "2026-12-06T21:15:46-05:00",
   "curve": [
    {
     "time": "2026-12-06T05:00",
@@ -141,18 +141,18 @@
     "time": "2026-12-06T21:00",
     "hour": 21,
     "temp": 77.4,
-    "feels": 84.9,
-    "humidity": 86,
+    "feels": 85.3,
+    "humidity": 88,
     "pop": 0
    }
   ],
   "current": {
-   "temp": 77.4,
-   "feels": 84.9,
-   "humidity": 86,
-   "wind_mph": 4.8,
-   "wind_dir": 122,
-   "observed_at": "2026-12-06T21:00"
+   "temp": 77.3,
+   "feels": 85.3,
+   "humidity": 89,
+   "wind_mph": 5.2,
+   "wind_dir": 118,
+   "observed_at": "2026-12-06T21:15"
   },
   "today": {
    "high": 85.6,
@@ -166,20 +166,26 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-06T21:00:48-05:00",
+  "fetched_at": "2026-12-06T21:15:46-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
-  "ok": false,
-  "source": "Air quality",
-  "fetched_at": "2026-12-06T21:01:14-05:00",
-  "error": "HTTPSConnectionPool(host='air-quality-api.open-meteo.com', port=443): Read timed out. (read timeout=25)"
+  "ok": true,
+  "source": "Open-Meteo air quality (no key)",
+  "fetched_at": "2026-12-06T21:15:46-05:00",
+  "aqi": 43,
+  "category": "Good",
+  "pm25": 11.0,
+  "pm10": 12.7,
+  "observed": "2026-12-06T21:00",
+  "forecast": [],
+  "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-06T21:01:14-05:00",
+  "fetched_at": "2026-12-06T21:15:47-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -279,7 +285,7 @@
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 680,
+    "delay_s": 556,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-06T23:10:45Z"
@@ -290,7 +296,18 @@
      "FL-91 N",
      "Florida's Tpke N"
     ],
-    "delay_s": 496,
+    "delay_s": 532,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-07T02:03:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-91 N",
+     "Florida's Tpke N"
+    ],
+    "delay_s": 431,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-07T01:01:45Z"
@@ -298,74 +315,82 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 386,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-07T01:14:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
      "I-95 S"
     ],
-    "delay_s": 253,
+    "delay_s": 264,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-07T02:03:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 218,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2026-12-07T00:29:15Z"
+    "start": "2026-12-07T01:14:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-817"
     ],
-    "delay_s": 203,
+    "delay_s": 193,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-07T01:54:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 192,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2026-12-07T00:29:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 184,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-07T01:57:45Z"
+    "delay_s": 144,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-07T02:09:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "US-41 N",
-     "FL-5"
+     "FL-A1A"
     ],
-    "delay_s": 177,
+    "delay_s": 128,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2026-12-07T01:56:15Z"
+    "start": "2026-12-07T02:08:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 118,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-07T02:01:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-814"
     ],
-    "delay_s": 69,
+    "delay_s": 65,
     "magnitude": 1,
     "description": "Slow traffic",
     "start": "2026-12-07T01:51:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-816"
-    ],
-    "delay_s": 62,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-07T01:41:45Z"
    },
    {
     "county": "Broward",
@@ -467,33 +492,17 @@
     "magnitude": 4,
     "description": "Closed",
     "start": "2026-02-18T17:07:36Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-18T15:48:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-18T16:19:15Z"
    }
   ],
-  "incident_count": 257,
-  "named_count": 26,
-  "major_count": 10,
+  "incident_count": 264,
+  "named_count": 28,
+  "major_count": 9,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-06T21:01:15-05:00",
+  "fetched_at": "2026-12-06T21:15:47-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -534,7 +543,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-06T21:01:15-05:00",
+  "fetched_at": "2026-12-06T21:15:47-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -542,13 +551,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-06T21:01:15-05:00",
+  "fetched_at": "2026-12-06T21:15:47-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-06T21:01:16-05:00",
+  "fetched_at": "2026-12-06T21:15:48-05:00",
   "streams": {
    "local": [
     {
@@ -921,7 +930,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-06T21:01:17-05:00",
+  "fetched_at": "2026-12-06T21:15:49-05:00",
   "items": [],
   "scanned": 1,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -929,7 +938,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (136) + USGS (17)",
-  "fetched_at": "2026-12-06T21:01:19-05:00",
+  "fetched_at": "2026-12-06T21:15:51-05:00",
   "events": [
    {
     "lat": -9.8918,
@@ -2401,7 +2410,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-06T21:01:19-05:00",
+  "fetched_at": "2026-12-06T21:15:51-05:00",
   "countries": [
    {
     "iso": "ISR",
@@ -2587,8 +2596,7 @@
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
  "failures": [
-  "air",
   "fuel"
  ],
- "health": "9/11 sources ok"
+ "health": "10/11 sources ok"
 }
