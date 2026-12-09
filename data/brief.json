@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09T17:45:14-05:00",
- "generated_at_utc": "2026-12-09T22:45:14+00:00",
+ "generated_at": "2026-12-09T18:00:24-05:00",
+ "generated_at_utc": "2026-12-09T23:00:24+00:00",
  "weekday": "Wednesday",
  "date_label": "Wednesday, December 9",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-09T17:45:14-05:00",
+  "fetched_at": "2026-12-09T18:00:24-05:00",
   "curve": [
    {
     "time": "2026-12-09T05:00",
@@ -101,32 +101,32 @@
     "time": "2026-12-09T16:00",
     "hour": 16,
     "temp": 83.1,
-    "feels": 85.3,
-    "humidity": 56,
+    "feels": 87.2,
+    "humidity": 64,
     "pop": 1
    },
    {
     "time": "2026-12-09T17:00",
     "hour": 17,
     "temp": 81.5,
-    "feels": 85.1,
-    "humidity": 62,
+    "feels": 85.5,
+    "humidity": 64,
     "pop": 1
    },
    {
     "time": "2026-12-09T18:00",
     "hour": 18,
     "temp": 78.7,
-    "feels": 83.0,
-    "humidity": 70,
+    "feels": 82.8,
+    "humidity": 69,
     "pop": 0
    },
    {
     "time": "2026-12-09T19:00",
     "hour": 19,
     "temp": 76.8,
-    "feels": 82.6,
-    "humidity": 78,
+    "feels": 82.2,
+    "humidity": 76,
     "pop": 0
    },
    {
@@ -141,18 +141,18 @@
     "time": "2026-12-09T21:00",
     "hour": 21,
     "temp": 75.1,
-    "feels": 81.6,
-    "humidity": 86,
+    "feels": 81.8,
+    "humidity": 87,
     "pop": 0
    }
   ],
   "current": {
-   "temp": 79.4,
-   "feels": 83.7,
-   "humidity": 68,
-   "wind_mph": 6.1,
-   "wind_dir": 162,
-   "observed_at": "2026-12-09T17:45"
+   "temp": 78.7,
+   "feels": 82.8,
+   "humidity": 69,
+   "wind_mph": 6.2,
+   "wind_dir": 160,
+   "observed_at": "2026-12-09T18:00"
   },
   "today": {
    "high": 86.3,
@@ -166,99 +166,48 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-09T17:45:15-05:00",
+  "fetched_at": "2026-12-09T18:00:27-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-09T17:45:16-05:00",
-  "aqi": 58,
+  "fetched_at": "2026-12-09T18:00:29-05:00",
+  "aqi": 57,
   "category": "Moderate",
-  "pm25": 9.1,
-  "pm10": 12.0,
-  "observed": "2026-12-09T17:00",
+  "pm25": 9.6,
+  "pm10": 12.3,
+  "observed": "2026-12-09T18:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
-  "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-09T17:45:18-05:00",
-  "route_shown": true,
-  "leg": "Jackson Memorial → Home",
-  "direction": "return",
-  "depart_clock": "3:30 PM",
-  "depart_at": "now",
-  "miles": 20.9,
-  "minutes": 63,
-  "delay_minutes": 3,
-  "toll_free": true,
-  "alternates": [
-   {
-    "miles": 22.6,
-    "minutes": 57,
-    "toll": true,
-    "saves": 6
-   },
-   {
-    "miles": 26.4,
-    "minutes": 59,
-    "toll": true,
-    "saves": 4
-   },
-   {
-    "miles": 22.9,
-    "minutes": 60,
-    "toll": true,
-    "saves": 3
-   },
-   {
-    "miles": 28.6,
-    "minutes": 62,
-    "toll": true,
-    "saves": 1
-   }
-  ],
-  "alternates_worth_taking": [],
-  "free_alternates": [
-   {
-    "miles": 20.9,
-    "minutes": 63,
-    "delay_minutes": 3,
-    "saves": 0
-   },
-   {
-    "miles": 23.4,
-    "minutes": 67,
-    "delay_minutes": 2
-   },
-   {
-    "miles": 23.9,
-    "minutes": 68,
-    "delay_minutes": 5
-   },
-   {
-    "miles": 23.3,
-    "minutes": 75,
-    "delay_minutes": 0
-   }
-  ],
-  "best_free": {
-   "miles": 20.9,
-   "minutes": 63,
-   "delay_minutes": 3,
-   "saves": 0
-  },
+  "source": "TomTom Traffic",
+  "fetched_at": "2026-12-09T18:00:29-05:00",
+  "route_shown": false,
+  "leg": null,
+  "direction": null,
   "incidents": [
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "I-95 N"
+    ],
+    "delay_s": 3179,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:15:15Z"
+   },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-821 S",
      "Florida's Tpke S"
     ],
-    "delay_s": 2847,
+    "delay_s": 2734,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-09T20:07:45Z"
@@ -266,9 +215,29 @@
    {
     "county": "Miami-Dade",
     "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 1792,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T21:29:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-915"
+    ],
+    "delay_s": 1710,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T21:23:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "FL-860"
     ],
-    "delay_s": 2310,
+    "delay_s": 1706,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-09T19:29:15Z"
@@ -276,12 +245,13 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "I-95 N"
+     "US-41 S",
+     "US-41 N"
     ],
-    "delay_s": 2210,
+    "delay_s": 1626,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-09T19:15:15Z"
+    "start": "2026-12-09T19:27:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -290,7 +260,7 @@
      "FL-874 S",
      "S Dade Expy S"
     ],
-    "delay_s": 1570,
+    "delay_s": 1396,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-09T21:10:15Z"
@@ -303,159 +273,17 @@
      "FL-A1A S",
      "FL-A1A"
     ],
-    "delay_s": 1501,
+    "delay_s": 1334,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-09T19:24:15Z"
    },
    {
-    "county": "Broward",
-    "roads": [
-     "I-95 S"
-    ],
-    "delay_s": 1447,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T19:39:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 1442,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T21:29:15Z"
-   },
-   {
     "county": "Miami-Dade",
     "roads": [
      "FL-976"
     ],
-    "delay_s": 1412,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T20:11:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-915"
-    ],
-    "delay_s": 1402,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T21:23:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "I-95 S"
-    ],
-    "delay_s": 1267,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T21:02:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-825"
-    ],
-    "delay_s": 1228,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T20:31:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-826 S"
-    ],
-    "delay_s": 1216,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T18:42:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 S",
-     "FL-5"
-    ],
-    "delay_s": 1198,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T19:22:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-823"
-    ],
-    "delay_s": 1159,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T19:34:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-907"
-    ],
-    "delay_s": 1133,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T19:42:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "I-95 N"
-    ],
-    "delay_s": 1090,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T19:15:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "I-95 N"
-    ],
-    "delay_s": 1089,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T21:12:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-814"
-    ],
-    "delay_s": 1080,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T19:49:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-972"
-    ],
-    "delay_s": 1071,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T18:58:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-976"
-    ],
-    "delay_s": 1038,
+    "delay_s": 1221,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-09T21:56:15Z"
@@ -463,43 +291,159 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-953"
+     "FL-826 S"
     ],
-    "delay_s": 978,
+    "delay_s": 1212,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-09T22:00:45Z"
+    "start": "2026-12-09T18:42:45Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-869"
+     "FL-854"
     ],
-    "delay_s": 950,
+    "delay_s": 1195,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-09T21:30:15Z"
+    "start": "2026-12-09T21:36:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-41 S",
-     "US-41 N"
+     "FL-826",
+     "FL-91 N",
+     "Florida's Tpke N",
+     "FL-826 W"
     ],
-    "delay_s": 949,
+    "delay_s": 1110,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-09T19:27:15Z"
+    "start": "2026-12-09T19:11:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 1083,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:25:45Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-827"
+     "I-95 S"
     ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-12-06T16:07:45Z"
+    "delay_s": 1072,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:39:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-823"
+    ],
+    "delay_s": 1044,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:34:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 N"
+    ],
+    "delay_s": 1042,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T21:12:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-972"
+    ],
+    "delay_s": 1026,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T18:58:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-814"
+    ],
+    "delay_s": 988,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:49:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "I-95 S",
+     "US-1 S"
+    ],
+    "delay_s": 967,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T20:08:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-907"
+    ],
+    "delay_s": 967,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:42:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 953,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:22:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 950,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-09T21:02:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-821 S"
+    ],
+    "delay_s": 915,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T19:48:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-834"
+    ],
+    "delay_s": 906,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T22:00:45Z"
    },
    {
     "county": "Broward",
@@ -519,7 +463,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-12-06T16:07:45Z"
    },
    {
     "county": "Broward",
@@ -530,6 +474,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-01-12T19:06:35Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -550,27 +504,17 @@
     "magnitude": 4,
     "description": "Closed",
     "start": "2026-12-07T09:35:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-934"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-02-23T10:56:30Z"
    }
   ],
-  "incident_count": 914,
-  "named_count": 415,
-  "major_count": 52,
+  "incident_count": 895,
+  "named_count": 393,
+  "major_count": 51,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-09T17:45:19-05:00",
+  "fetched_at": "2026-12-09T18:00:29-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -611,7 +555,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-09T17:45:19-05:00",
+  "fetched_at": "2026-12-09T18:00:30-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -619,13 +563,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-09T17:45:19-05:00",
+  "fetched_at": "2026-12-09T18:00:30-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-09T17:45:20-05:00",
+  "fetched_at": "2026-12-09T18:00:31-05:00",
   "streams": {
    "local": [
     {
@@ -864,6 +808,14 @@
   ],
   "colombia": [
    {
+    "title": "Temblor hoy en Colombia | Reportan nuevo sismo de magnitud 4,1 la tarde de este miércoles 9 de diciembre: epicentro, profundidad y detalles",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-nuevo-sismo-de-magnitud-4-1-la-tarde-de-este-miercoles-9-de-diciembre-epicentro-profundidad-y-detalles-3608242",
+    "published": "2026-12-09T17:46:42-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19d9e846b9b.png",
+    "media_type": "image"
+   },
+   {
     "title": "'Escuchamos una explosión durísima y pensamos que el mundo se nos caía encima': el explosivo por atentado en Pasto cayó en la casa de familia Riascos",
     "url": "https://www.eltiempo.com/colombia/cali/escuchamos-una-explosion-durisima-y-pensamos-que-el-mundo-se-nos-caia-encima-el-explosivo-por-atentado-en-pasto-cayo-en-la-casa-de-familia-riascos-3608236",
     "published": "2026-12-09T17:33:14-05:00",
@@ -917,14 +869,6 @@
     "published": "2026-12-09T16:47:45-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/12/25/694dfdf758714.r_d.1302-685-0.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Dos caras de la pólvora en el Valle: mientras el departamento logra un fuerte descenso, Cali enciende alertas con 19 lesionados",
-    "url": "https://www.eltiempo.com/colombia/cali/dos-caras-de-la-polvora-en-el-valle-mientras-el-departamento-logra-un-fuerte-descenso-cali-enciende-alertas-con-19-lesionados-3608182",
-    "published": "2026-12-09T16:06:10-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/01/6b0ed610e3dc1.r_d.581-976-0.jpeg",
     "media_type": "image"
    }
   ],
@@ -998,15 +942,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-09T17:45:20-05:00",
+  "fetched_at": "2026-12-09T18:00:32-05:00",
   "items": [],
-  "scanned": 2,
+  "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
   "source": "GDACS (176) + USGS (15)",
-  "fetched_at": "2026-12-09T17:45:25-05:00",
+  "fetched_at": "2026-12-09T18:00:37-05:00",
   "events": [
    {
     "lat": -48.8764,
@@ -2476,12 +2420,18 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-09T17:45:25-05:00",
+  "fetched_at": "2026-12-09T18:00:37-05:00",
   "countries": [
    {
     "iso": "COL",
     "name": "Colombia",
     "stories": [
+     {
+      "title": "Temblor hoy en Colombia | Reportan nuevo sismo de magnitud 4,1 la tarde de este miércoles 9 de diciembre: epicentro, profundidad y detalles",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-nuevo-sismo-de-magnitud-4-1-la-tarde-de-este-miercoles-9-de-diciembre-epicentro-profundidad-y-detalles-3608242",
+      "published": "2026-12-09T17:46:42-05:00",
+      "section": "colombia"
+     },
      {
       "title": "El camino de 3.221 jóvenes de Medellín que cambiaron el riesgo de las estructuras ilegales por nuevas oportunidades",
       "url": "https://www.eltiempo.com/colombia/medellin/el-camino-de-3-221-jovenes-de-medellin-que-cambiaron-el-riesgo-de-las-estructuras-ilegales-por-nuevas-oportunidades-3608233",
@@ -2499,16 +2449,10 @@
       "url": "https://www.eltiempo.com/colombia/cali/cultura-equidad-y-tradicion-la-69-feria-de-cali-descentraliza-su-agenda-con-mas-de-50-eventos-gratuitos-en-toda-la-ciudad-3608202",
       "published": "2026-12-09T16:47:45-05:00",
       "section": "colombia"
-     },
-     {
-      "title": "Dos caras de la pólvora en el Valle: mientras el departamento logra un fuerte descenso, Cali enciende alertas con 19 lesionados",
-      "url": "https://www.eltiempo.com/colombia/cali/dos-caras-de-la-polvora-en-el-valle-mientras-el-departamento-logra-un-fuerte-descenso-cali-enciende-alertas-con-19-lesionados-3608182",
-      "published": "2026-12-09T16:06:10-05:00",
-      "section": "colombia"
      }
     ],
     "count": 4,
-    "issue": "El camino de 3.221 jóvenes de Medellín que cambiaron el riesgo de las estructuras ilegales por nuevas oportunidades"
+    "issue": "Temblor hoy en Colombia | Reportan nuevo sismo de magnitud 4,1 la tarde de este miércoles 9 de diciembre: epicentro, profundidad y detalles"
    },
    {
     "iso": "CUB",
