@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T23:00:18-05:00",
- "generated_at_utc": "2026-12-09T04:00:18+00:00",
+ "generated_at": "2026-12-08T23:15:17-05:00",
+ "generated_at_utc": "2026-12-09T04:15:17+00:00",
  "weekday": "Tuesday",
  "date_label": "Tuesday, December 8",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-08T23:00:18-05:00",
+  "fetched_at": "2026-12-08T23:15:18-05:00",
   "curve": [
    {
     "time": "2026-12-08T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 78.1,
-   "feels": 86.4,
+   "temp": 78.2,
+   "feels": 86.3,
    "humidity": 82,
-   "wind_mph": 2.0,
+   "wind_mph": 2.7,
    "wind_dir": 191,
-   "observed_at": "2026-12-08T23:00"
+   "observed_at": "2026-12-08T23:15"
   },
   "today": {
    "high": 86.2,
@@ -166,14 +166,14 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-08T23:00:22-05:00",
+  "fetched_at": "2026-12-08T23:15:18-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-08T23:00:23-05:00",
+  "fetched_at": "2026-12-08T23:15:18-05:00",
   "aqi": 53,
   "category": "Moderate",
   "pm25": 14.6,
@@ -185,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-08T23:00:23-05:00",
+  "fetched_at": "2026-12-08T23:15:19-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -276,7 +276,7 @@
      "FL-91 N",
      "Florida's Tpke N"
     ],
-    "delay_s": 579,
+    "delay_s": 370,
     "magnitude": 3,
     "description": "Stationary traffic; Lane closed",
     "start": "2026-12-09T01:04:15Z"
@@ -284,23 +284,33 @@
    {
     "county": "Broward",
     "roads": [
+     "FL-816"
+    ],
+    "delay_s": 145,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-09T04:14:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
      "FL-91 N",
      "Florida's Tpke N"
     ],
-    "delay_s": 141,
-    "magnitude": 2,
-    "description": "Queuing traffic",
+    "delay_s": 63,
+    "magnitude": 1,
+    "description": "Slow traffic",
     "start": "2026-12-09T03:09:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
+     "FL-932"
     ],
-    "delay_s": 138,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-09T03:58:45Z"
+    "delay_s": 61,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2026-12-09T04:02:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -308,7 +318,7 @@
      "US-1 N",
      "FL-5"
     ],
-    "delay_s": 95,
+    "delay_s": 61,
     "magnitude": 1,
     "description": "Slow traffic",
     "start": "2026-12-09T03:58:45Z"
@@ -316,22 +326,12 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-112 W"
+     "I-95 N"
     ],
-    "delay_s": 73,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-09T03:47:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-112 E"
-    ],
-    "delay_s": 47,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-09T02:25:45Z"
+    "delay_s": 37,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2026-12-09T04:14:15Z"
    },
    {
     "county": "Broward",
@@ -363,6 +363,17 @@
     "magnitude": 0,
     "description": "Roadworks; New roadworks layout",
     "start": "2026-11-15T03:53:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-821 S",
+     "Florida's Tpke S"
+    ],
+    "delay_s": null,
+    "magnitude": 0,
+    "description": "Accident; Right lane closed",
+    "start": "2026-12-09T04:04:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -476,25 +487,17 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-12-09T03:01:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-02-18T17:07:36Z"
    }
   ],
-  "incident_count": 242,
-  "named_count": 24,
+  "incident_count": 243,
+  "named_count": 25,
   "major_count": 8,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-08T23:00:24-05:00",
+  "fetched_at": "2026-12-08T23:15:19-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -535,7 +538,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-08T23:00:24-05:00",
+  "fetched_at": "2026-12-08T23:15:19-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -543,13 +546,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-08T23:00:24-05:00",
+  "fetched_at": "2026-12-08T23:15:20-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-08T23:00:25-05:00",
+  "fetched_at": "2026-12-08T23:15:20-05:00",
   "streams": {
    "local": [
     {
@@ -754,6 +757,14 @@
     "media_type": "video"
    },
    {
+    "title": "Miami Beach Commissioner David Suarez sues Mayor Steven Meiner, accusing city of forcing aide to resign",
+    "url": "https://wsvn.com/news/local/miami-dade/suarez-sues-meiner-aide/",
+    "published": "Wed, 09 Dec 2026 03:51:46 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/4b10d5dd-96bd-4bce-89ce-7b6ce9211dfb/79ee603e-1ccf-42e7-b520-cc60fe887020/main.mp4?fastly_token=NmIxOTI5MDBfOTYyZDVlMjY0M2ZkOWJlZGQwZThiN2JhYjQ5ODk0NjIxNGZjZjIxNjBhYjFmYjBkZjgwNjExMTJiMThjYWU5YV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS80YjEwZDVkZC05NmJkLTRiY2UtODljZS03YjZjZTkyMTFkZmIvNzllZTYwM2UtMWNjZi00MmU3LWI1MjAtY2M2MGZlODg3MDIwL21haW4ubXA0",
+    "media_type": "video"
+   },
+   {
     "title": "Gov. DeSantis announces completion of Tamiami Trail Phase 2 project",
     "url": "https://wsvn.com/news/local/miami-dade/desantis-completes-tamiami-trail/",
     "published": "Wed, 09 Dec 2026 00:49:39 +0000",
@@ -776,14 +787,6 @@
     "feed": "https://wsvn.com/news/local/feed/",
     "media": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-184544.png",
     "media_type": "image"
-   },
-   {
-    "title": "Miami-Dade County commissioners approve proposal to redevelop land where shuttered Seaquarium stands",
-    "url": "https://wsvn.com/news/local/miami-dade/miami-dade-county-commissioners-approve-proposal-to-redevelop-land-where-shuttered-seaquarium-stands/",
-    "published": "Tue, 08 Dec 2026 23:26:28 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/24513c9d-926e-43bd-abac-027dd0676d9d/6902c016-0d33-44d0-91d7-d16e86b27018/main.mp4?fastly_token=NmIxOGYyNmNfOGY4ZmFmODZjNmVhODc2NDRkYzYwYTVjNDEzOWFjN2I4MzdmY2Q4Y2Y2Y2Q0NWFiZGQ0MGU2M2NmOTNmNjdhNF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8yNDUxM2M5ZC05MjZlLTQzYmQtYWJhYy0wMjdkZDA2NzZkOWQvNjkwMmMwMTYtMGQzMy00NGQwLTkxZDctZDE2ZTg2YjI3MDE4L21haW4ubXA0",
-    "media_type": "video"
    }
   ],
   "colombia": [
@@ -922,7 +925,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-08T23:00:26-05:00",
+  "fetched_at": "2026-12-08T23:15:21-05:00",
   "items": [],
   "scanned": 2,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -930,7 +933,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (160) + USGS (10)",
-  "fetched_at": "2026-12-08T23:00:29-05:00",
+  "fetched_at": "2026-12-08T23:15:24-05:00",
   "events": [
    {
     "lat": 7.036,
@@ -2395,7 +2398,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-08T23:00:29-05:00",
+  "fetched_at": "2026-12-08T23:15:24-05:00",
   "countries": [
    {
     "iso": "COL",
