@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T15:30:16-05:00",
- "generated_at_utc": "2026-12-10T20:30:16+00:00",
+ "generated_at": "2026-12-10T15:45:14-05:00",
+ "generated_at_utc": "2026-12-10T20:45:14+00:00",
  "weekday": "Thursday",
  "date_label": "Thursday, December 10",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-10T15:30:16-05:00",
+  "fetched_at": "2026-12-10T15:45:14-05:00",
   "curve": [
    {
     "time": "2026-12-10T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 85.0,
-   "feels": 86.2,
-   "humidity": 55,
-   "wind_mph": 12.3,
+   "temp": 84.1,
+   "feels": 85.4,
+   "humidity": 58,
+   "wind_mph": 13.2,
    "wind_dir": 266,
-   "observed_at": "2026-12-10T15:30"
+   "observed_at": "2026-12-10T15:45"
   },
   "today": {
    "high": 86.5,
@@ -166,14 +166,14 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-10T15:30:17-05:00",
+  "fetched_at": "2026-12-10T15:45:14-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-10T15:30:18-05:00",
+  "fetched_at": "2026-12-10T15:45:15-05:00",
   "aqi": 40,
   "category": "Good",
   "pm25": 5.1,
@@ -185,80 +185,97 @@
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-10T15:30:20-05:00",
+  "fetched_at": "2026-12-10T15:45:18-05:00",
   "route_shown": true,
   "leg": "Jackson Memorial → Home",
   "direction": "return",
   "depart_clock": "3:30 PM",
   "depart_at": "now",
-  "miles": 21.0,
-  "minutes": 66,
-  "delay_minutes": 6,
+  "miles": 26.6,
+  "minutes": 69,
+  "delay_minutes": 2,
   "toll_free": true,
   "alternates": [
    {
-    "miles": 23.1,
-    "minutes": 57,
-    "toll": true,
-    "saves": 9
-   },
-   {
     "miles": 25.5,
-    "minutes": 56,
+    "minutes": 58,
     "toll": true,
-    "saves": 10
+    "saves": 11
    },
    {
-    "miles": 28.6,
-    "minutes": 60,
+    "miles": 22.6,
+    "minutes": 62,
     "toll": true,
-    "saves": 6
+    "saves": 7
    },
    {
-    "miles": 21.8,
-    "minutes": 63,
+    "miles": 21.5,
+    "minutes": 65,
     "toll": true,
-    "saves": 3
+    "saves": 4
+   },
+   {
+    "miles": 29.2,
+    "minutes": 68,
+    "toll": true,
+    "saves": 1
    }
   ],
-  "alternates_worth_taking": [],
+  "alternates_worth_taking": [
+   {
+    "miles": 25.5,
+    "minutes": 58,
+    "toll": true,
+    "saves": 11
+   }
+  ],
   "free_alternates": [
    {
-    "miles": 21.0,
-    "minutes": 66,
-    "delay_minutes": 6,
+    "miles": 26.6,
+    "minutes": 69,
+    "delay_minutes": 2,
     "saves": 0
    },
    {
-    "miles": 27.2,
-    "minutes": 68,
+    "miles": 21.2,
+    "minutes": 70,
+    "delay_minutes": 7
+   },
+   {
+    "miles": 23.6,
+    "minutes": 83,
     "delay_minutes": 0
    },
    {
-    "miles": 23.7,
-    "minutes": 81,
-    "delay_minutes": 0
-   },
-   {
-    "miles": 22.1,
-    "minutes": 73,
-    "delay_minutes": 0
+    "miles": 21.6,
+    "minutes": 82,
+    "delay_minutes": 3
    }
   ],
   "best_free": {
-   "miles": 21.0,
-   "minutes": 66,
-   "delay_minutes": 6,
+   "miles": 26.6,
+   "minutes": 69,
+   "delay_minutes": 2,
    "saves": 0
   },
   "incidents": [
    {
     "county": "Miami-Dade",
     "roads": [
+     "FL-907"
+    ],
+    "delay_s": 2261,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:16:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "US-1 N",
      "I-95 N"
     ],
-    "delay_s": 1782,
+    "delay_s": 2012,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2026-12-10T18:11:45Z"
@@ -269,10 +286,21 @@
      "US-1 S",
      "FL-5"
     ],
-    "delay_s": 1230,
+    "delay_s": 1730,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T19:14:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 1227,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:18:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -282,51 +310,53 @@
      "FL-A1A S",
      "FL-A1A"
     ],
-    "delay_s": 1217,
+    "delay_s": 1218,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T19:13:45Z"
    },
    {
-    "county": "Miami-Dade",
+    "county": "Broward",
     "roads": [
-     "US-1 S",
-     "FL-5"
+     "FL-91 S",
+     "Florida's Tpke S"
     ],
-    "delay_s": 1143,
+    "delay_s": 1040,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T19:18:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-932"
-    ],
-    "delay_s": 943,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:46:15Z"
+    "start": "2026-12-10T19:44:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-826 N"
     ],
-    "delay_s": 901,
+    "delay_s": 1039,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T19:09:45Z"
    },
    {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 991,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:17:45Z"
+   },
+   {
     "county": "Broward",
     "roads": [
-     "FL-827"
+     "I-95 S"
     ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-12-06T16:17:45Z"
+    "delay_s": 952,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-10T19:47:45Z"
    },
    {
     "county": "Broward",
@@ -346,7 +376,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-12-06T16:17:45Z"
    },
    {
     "county": "Broward",
@@ -357,6 +387,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-01-12T19:06:35Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -411,10 +451,21 @@
    {
     "county": "Miami-Dade",
     "roads": [
+     "US-41 S",
+     "US-41 N"
+    ],
+    "delay_s": 789,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T17:15:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "FL-821 S",
      "Florida's Tpke S"
     ],
-    "delay_s": 891,
+    "delay_s": 761,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T19:36:45Z"
@@ -422,72 +473,29 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-907"
+     "FL-932"
     ],
-    "delay_s": 818,
+    "delay_s": 760,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T19:16:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-7",
-     "FL-9",
-     "US-441 N"
-    ],
-    "delay_s": 786,
-    "magnitude": 3,
-    "description": "Stationary traffic; Roadworks",
-    "start": "2026-12-10T20:10:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-972"
-    ],
-    "delay_s": 709,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:02:15Z"
+    "start": "2026-12-10T19:46:15Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-91 S",
-     "Florida's Tpke S"
+     "FL-858"
     ],
-    "delay_s": 707,
+    "delay_s": 730,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T19:44:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "I-95 S"
-    ],
-    "delay_s": 693,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-10T19:47:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-836 W"
-    ],
-    "delay_s": 652,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-10T17:49:15Z"
+    "start": "2026-12-10T20:31:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-821 S"
     ],
-    "delay_s": 641,
+    "delay_s": 660,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T19:53:15Z"
@@ -495,67 +503,32 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "US-1 S",
-     "FL-5"
+     "FL-953"
     ],
-    "delay_s": 633,
+    "delay_s": 660,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T19:17:45Z"
+    "start": "2026-12-10T20:34:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "I-395 W",
+     "FL-A1A"
+    ],
+    "delay_s": 596,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:45:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "FL-836 W"
     ],
-    "delay_s": 570,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:50:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-986"
-    ],
-    "delay_s": 553,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:08:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-976"
-    ],
-    "delay_s": 544,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:27:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 S",
-     "FL-5"
-    ],
-    "delay_s": 534,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T20:16:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 S",
-     "FL-5"
-    ],
-    "delay_s": 513,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T17:03:45Z"
+    "delay_s": 594,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-10T17:49:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -563,21 +536,51 @@
      "US-41 S",
      "US-41 N"
     ],
-    "delay_s": 499,
+    "delay_s": 593,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T17:15:45Z"
+    "start": "2026-12-10T19:16:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 589,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-10T18:06:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-976"
+    ],
+    "delay_s": 585,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:27:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-836 W"
+    ],
+    "delay_s": 543,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:23:15Z"
    }
   ],
-  "incident_count": 738,
-  "named_count": 299,
+  "incident_count": 720,
+  "named_count": 285,
   "major_count": 24,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-10T15:30:21-05:00",
+  "fetched_at": "2026-12-10T15:45:18-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -618,7 +621,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-10T15:30:21-05:00",
+  "fetched_at": "2026-12-10T15:45:19-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -626,13 +629,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-10T15:30:21-05:00",
+  "fetched_at": "2026-12-10T15:45:19-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-10T15:30:23-05:00",
+  "fetched_at": "2026-12-10T15:45:20-05:00",
   "streams": {
    "local": [
     {
@@ -871,6 +874,30 @@
   ],
   "colombia": [
    {
+    "title": "Video: Agresión contra un maestro dentro de la Universidad de Cartagena, en medio de una jornada de protestas, desata rechazo e indignación",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/video-agresion-contra-un-maestro-dentro-de-la-universidad-de-cartagena-en-medio-de-una-jornada-de-protestas-desata-rechazo-e-indignacion-3608453",
+    "published": "2026-12-10T15:31:03-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2023/08/24/64e7e9871193f.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "Más de 2.500 policías reforzarán la seguridad en Santander durante las festividades de fin de año: así será el dispositivo para Navidad y Año Nuevo",
+    "url": "https://www.eltiempo.com/colombia/santander/mas-de-2-500-policias-reforzaran-la-seguridad-en-santander-durante-las-festividades-de-fin-de-ano-asi-sera-el-dispositivo-para-navidad-y-ano-nuevo-3608452",
+    "published": "2026-12-10T15:27:22-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1b0712c9710.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "Hospital San Pedro confirma que Hugo Riascos sigue en UCI en condición crítica tras ataque con dron en su casa de Pasto: este es el parte médico",
+    "url": "https://www.eltiempo.com/colombia/cali/hospital-san-pedro-confirma-que-hugo-riascos-sigue-en-uci-en-condicion-critica-tras-ataque-con-dron-en-su-casa-de-pasto-este-es-el-parte-medico-3608451",
+    "published": "2026-12-10T15:20:04-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1b05d689f19.r_d.173-429-0.png",
+    "media_type": "image"
+   },
+   {
     "title": "Horas de angustia en el Cauca: interceptan, agreden y roban camioneta y armas al esquema de seguridad de la personera de Argelia",
     "url": "https://www.eltiempo.com/colombia/cali/horas-de-angustia-en-el-cauca-interceptan-agreden-y-roban-camioneta-y-armas-al-esquema-de-seguridad-de-la-personera-de-argelia-3608443",
     "published": "2026-12-10T14:51:33-05:00",
@@ -908,30 +935,6 @@
     "published": "2026-12-10T13:41:01-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1af0d486a56.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Tras 10 días de miedo, más de 300 campesinos regresan a sus hogares en el Norte de Antioquia bajo custodia del Ejército",
-    "url": "https://www.eltiempo.com/colombia/medellin/tras-10-dias-de-miedo-mas-de-300-campesinos-regresan-a-sus-hogares-en-el-norte-de-antioquia-bajo-custodia-del-ejercito-3608419",
-    "published": "2026-12-10T13:10:43-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/10/6b1ae183b5e39.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Alcaldes de Bucaramanga y Bogotá se ponen de acuerdo en temas de seguridad para la final del fútbol: estas fueron las decisiones sobre las tribunas",
-    "url": "https://www.eltiempo.com/colombia/santander/alcaldes-de-bucaramanga-y-bogota-se-ponen-de-acuerdo-en-temas-de-seguridad-para-la-final-del-futbol-estas-fueron-las-decisiones-sobre-las-tribunas-3608396",
-    "published": "2026-12-10T11:21:26-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19dacc5ed57.r_d.555-545-0.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Madre de niño de 10 años hallado sin vida en Santander en febrero pide ayuda al presidente Abelardo De La Espriella: denuncia falta de respuestas",
-    "url": "https://www.eltiempo.com/colombia/santander/madre-de-nino-de-10-anos-hallado-sin-vida-en-santander-en-febrero-pide-ayuda-al-presidente-abelardo-de-la-espriella-denuncia-falta-de-respuestas-3608395",
-    "published": "2026-12-10T11:13:57-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1acf66e0b7c.r_d.314-264-0.png",
     "media_type": "image"
    }
   ],
@@ -1005,7 +1008,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-10T15:30:24-05:00",
+  "fetched_at": "2026-12-10T15:45:20-05:00",
   "items": [],
   "scanned": 6,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -1013,7 +1016,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (153) + USGS (12)",
-  "fetched_at": "2026-12-10T15:30:29-05:00",
+  "fetched_at": "2026-12-10T15:45:22-05:00",
   "events": [
    {
     "lat": 8.791,
@@ -2480,7 +2483,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-10T15:30:29-05:00",
+  "fetched_at": "2026-12-10T15:45:22-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2497,15 +2500,9 @@
       "url": "https://www.eltiempo.com/colombia/medellin/la-plaza-de-wein-regresa-a-medellin-con-mas-de-400-marcas-clases-abiertas-de-yoga-o-pilates-y-un-programa-de-formacion-para-emprendedores-3608427",
       "published": "2026-12-10T13:41:01-05:00",
       "section": "colombia"
-     },
-     {
-      "title": "Alcaldes de Bucaramanga y Bogotá se ponen de acuerdo en temas de seguridad para la final del fútbol: estas fueron las decisiones sobre las tribunas",
-      "url": "https://www.eltiempo.com/colombia/santander/alcaldes-de-bucaramanga-y-bogota-se-ponen-de-acuerdo-en-temas-de-seguridad-para-la-final-del-futbol-estas-fueron-las-decisiones-sobre-las-tribunas-3608396",
-      "published": "2026-12-10T11:21:26-05:00",
-      "section": "colombia"
      }
     ],
-    "count": 3,
+    "count": 2,
     "issue": "Cuatro meses del terremoto en Cali | Entregan ayudas, pero hay damnificados que dicen no estar en el RUD: 'Aún vivo con las grietas y riesgos'"
    },
    {
