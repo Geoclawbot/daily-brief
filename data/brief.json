@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-09T23:00:23-05:00",
- "generated_at_utc": "2026-12-10T04:00:23+00:00",
+ "generated_at": "2026-12-09T23:15:16-05:00",
+ "generated_at_utc": "2026-12-10T04:15:16+00:00",
  "weekday": "Wednesday",
  "date_label": "Wednesday, December 9",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-09T23:00:23-05:00",
+  "fetched_at": "2026-12-09T23:15:16-05:00",
   "curve": [
    {
     "time": "2026-12-09T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 75.8,
-   "feels": 82.5,
+   "temp": 75.5,
+   "feels": 82.0,
    "humidity": 84,
-   "wind_mph": 3.8,
-   "wind_dir": 163,
-   "observed_at": "2026-12-09T23:00"
+   "wind_mph": 4.0,
+   "wind_dir": 157,
+   "observed_at": "2026-12-09T23:15"
   },
   "today": {
    "high": 86.3,
@@ -166,14 +166,14 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-09T23:00:25-05:00",
+  "fetched_at": "2026-12-09T23:15:17-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-09T23:00:26-05:00",
+  "fetched_at": "2026-12-09T23:15:17-05:00",
   "aqi": 56,
   "category": "Moderate",
   "pm25": 9.6,
@@ -185,21 +185,11 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-09T23:00:26-05:00",
+  "fetched_at": "2026-12-09T23:15:18-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
   "incidents": [
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-834"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-12-09T23:13:45Z"
-   },
    {
     "county": "Broward",
     "roads": [
@@ -213,12 +203,12 @@
    {
     "county": "Broward",
     "roads": [
-     "FL-827"
+     "FL-834"
     ],
     "delay_s": null,
     "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-12-06T16:17:45Z"
+    "description": "Closed",
+    "start": "2026-12-09T23:13:45Z"
    },
    {
     "county": "Broward",
@@ -229,6 +219,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-12-06T16:07:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-12-06T16:17:45Z"
    },
    {
     "county": "Broward",
@@ -306,40 +306,19 @@
     "roads": [
      "US-41 S"
     ],
-    "delay_s": 272,
+    "delay_s": 196,
     "magnitude": 3,
-    "description": "Stationary traffic",
+    "description": "Stationary traffic; Lane closed",
     "start": "2026-12-10T02:20:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "FL-5"
-    ],
-    "delay_s": 65,
-    "magnitude": 1,
-    "description": "Slow traffic",
-    "start": "2026-12-10T03:58:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "I-95 S"
-    ],
-    "delay_s": 60,
-    "magnitude": 1,
-    "description": "Slow traffic",
-    "start": "2026-12-10T03:28:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-112 W"
     ],
-    "delay_s": 32,
-    "magnitude": 1,
-    "description": "Slow traffic",
+    "delay_s": 77,
+    "magnitude": 2,
+    "description": "Queuing traffic",
     "start": "2026-12-10T03:54:15Z"
    },
    {
@@ -361,6 +340,16 @@
     "magnitude": 0,
     "description": "Roadworks; New roadworks layout",
     "start": "2026-11-15T03:53:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S"
+    ],
+    "delay_s": null,
+    "magnitude": 0,
+    "description": "Lane closed; Roadworks",
+    "start": "2026-12-10T04:04:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -491,17 +480,25 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-12-10T02:15:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-12-10T02:16:45Z"
    }
   ],
-  "incident_count": 250,
-  "named_count": 27,
+  "incident_count": 245,
+  "named_count": 26,
   "major_count": 11,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-09T23:00:27-05:00",
+  "fetched_at": "2026-12-09T23:15:18-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -536,21 +533,13 @@
     "text": "826/Palmetto Expressway off-ramp will be reduced from two to one lane."
    }
   ],
-  "fl511_all": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM",
-   "Northeast | Duval | Jacksonville: Due to scheduled construction on Lane Ave/SR-103 the railroad crossing near W Beaver St/US-90 will be closed until December 11th. Motorists are advised to seek alternative routes in the area. | Dec 9 2026, 6:20 PM",
-   "Southeast | Palm Beach | There is scheduled road work on the Florida's Turnpike Southbound at exit 99, Okeechobee Boulevard. All lanes are scheduled to be closed from 8pm to 6am. Motorists should follow posted detour signs to re-enter the Turnpike at exit 98, Jog Road. | Dec 9 2026, 6:04 PM",
-   "Tampa Bay | Polk | There is scheduled road work on the Polk Parkway westbound at exit 14, State Road 540. All lanes are scheduled to be closed from 9pm to 5am. Motorists should follow posted detour signs to re-enter the Polk Parkway at exit 14, State Road 540 | Dec 9 2026, 10:01 PM"
-  ],
-  "fl511_local": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM",
-   "Southeast | Palm Beach | There is scheduled road work on the Florida's Turnpike Southbound at exit 99, Okeechobee Boulevard. All lanes are scheduled to be closed from 8pm to 6am. Motorists should follow posted detour signs to re-enter the Turnpike at exit 98, Jog Road. | Dec 9 2026, 6:04 PM"
-  ]
+  "fl511_all": [],
+  "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-09T23:00:27-05:00",
+  "fetched_at": "2026-12-09T23:15:19-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -558,13 +547,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-09T23:00:27-05:00",
+  "fetched_at": "2026-12-09T23:15:19-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-09T23:00:27-05:00",
+  "fetched_at": "2026-12-09T23:15:20-05:00",
   "streams": {
    "local": [
     {
@@ -839,7 +828,7 @@
     "url": "https://www.eltiempo.com/colombia/cali/el-terrorismo-no-nos-va-a-intimidar-dilian-francisca-toro-cierra-filas-con-el-presidente-abelardo-de-la-espriella-tras-ataque-en-pasto-3608262",
     "published": "2026-12-09T19:19:19-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b19e98c60447.jpeg",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/09/6b19e98c60447.r_d.1376-768-0.jpeg",
     "media_type": "image"
    },
    {
@@ -937,15 +926,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-09T23:00:28-05:00",
+  "fetched_at": "2026-12-09T23:15:20-05:00",
   "items": [],
   "scanned": 4,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (146) + USGS (19)",
-  "fetched_at": "2026-12-09T23:00:33-05:00",
+  "source": "GDACS (146) + USGS (18)",
+  "fetched_at": "2026-12-09T23:15:24-05:00",
   "events": [
    {
     "lat": -48.8764,
@@ -1100,19 +1089,6 @@
     "mag": 4.6,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70",
     "when": 1796810095331,
-    "source": "USGS"
-   },
-   {
-    "lat": 10.954,
-    "lon": -62.3746,
-    "kind": "earthquake",
-    "level": "green",
-    "title": "M4.6 — 42 km NNW of Güiria, Venezuela",
-    "place": "42 km NNW of Güiria, Venezuela",
-    "severity": "M4.6",
-    "mag": 4.6,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
-    "when": 1796789040801,
     "source": "USGS"
    },
    {
@@ -2405,13 +2381,25 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034328",
     "when": "Wed, 09 Dec 2026 00:46:06 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": -19.801734293979088,
+    "lon": 139.00759067010583,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 7584 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034343",
+    "when": "Wed, 09 Dec 2026 12:25:29 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 165,
+  "event_count": 164,
   "counts": {
    "red": 0,
    "orange": 2,
-   "green": 163
+   "green": 162
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2419,7 +2407,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-09T23:00:33-05:00",
+  "fetched_at": "2026-12-09T23:15:24-05:00",
   "countries": [
    {
     "iso": "CUB",
