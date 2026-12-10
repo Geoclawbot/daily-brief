@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T17:45:20-05:00",
- "generated_at_utc": "2026-12-10T22:45:20+00:00",
+ "generated_at": "2026-12-10T18:00:16-05:00",
+ "generated_at_utc": "2026-12-10T23:00:16+00:00",
  "weekday": "Thursday",
  "date_label": "Thursday, December 10",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-10T17:45:20-05:00",
+  "fetched_at": "2026-12-10T18:00:17-05:00",
   "curve": [
    {
     "time": "2026-12-10T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 79.6,
-   "feels": 82.5,
-   "humidity": 67,
-   "wind_mph": 9.1,
-   "wind_dir": 271,
-   "observed_at": "2026-12-10T17:45"
+   "temp": 78.8,
+   "feels": 82.4,
+   "humidity": 70,
+   "wind_mph": 8.2,
+   "wind_dir": 270,
+   "observed_at": "2026-12-10T18:00"
   },
   "today": {
    "high": 86.5,
@@ -166,101 +166,40 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-10T17:45:20-05:00",
+  "fetched_at": "2026-12-10T18:00:21-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-10T17:45:21-05:00",
-  "aqi": 36,
+  "fetched_at": "2026-12-10T18:00:22-05:00",
+  "aqi": 35,
   "category": "Good",
-  "pm25": 4.4,
-  "pm10": 6.2,
-  "observed": "2026-12-10T17:00",
+  "pm25": 5.0,
+  "pm10": 6.9,
+  "observed": "2026-12-10T18:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
-  "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-10T17:45:23-05:00",
-  "route_shown": true,
-  "leg": "Jackson Memorial → Home",
-  "direction": "return",
-  "depart_clock": "3:30 PM",
-  "depart_at": "now",
-  "miles": 21.6,
-  "minutes": 64,
-  "delay_minutes": 2,
-  "toll_free": true,
-  "alternates": [
-   {
-    "miles": 22.6,
-    "minutes": 58,
-    "toll": true,
-    "saves": 6
-   },
-   {
-    "miles": 23.0,
-    "minutes": 61,
-    "toll": true,
-    "saves": 3
-   },
-   {
-    "miles": 27.0,
-    "minutes": 62,
-    "toll": true,
-    "saves": 2
-   },
-   {
-    "miles": 27.3,
-    "minutes": 66,
-    "toll": true,
-    "saves": -2
-   }
-  ],
-  "alternates_worth_taking": [],
-  "free_alternates": [
-   {
-    "miles": 21.6,
-    "minutes": 64,
-    "delay_minutes": 2,
-    "saves": 0
-   },
-   {
-    "miles": 23.3,
-    "minutes": 70,
-    "delay_minutes": 2
-   },
-   {
-    "miles": 23.7,
-    "minutes": 70,
-    "delay_minutes": 0
-   },
-   {
-    "miles": 22.7,
-    "minutes": 68,
-    "delay_minutes": 16
-   }
-  ],
-  "best_free": {
-   "miles": 21.6,
-   "minutes": 64,
-   "delay_minutes": 2,
-   "saves": 0
-  },
+  "source": "TomTom Traffic",
+  "fetched_at": "2026-12-10T18:00:22-05:00",
+  "route_shown": false,
+  "leg": null,
+  "direction": null,
   "incidents": [
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-907"
+     "FL-821 S",
+     "Florida's Tpke S"
     ],
-    "delay_s": 1936,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:16:15Z"
+    "delay_s": 2194,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-10T22:18:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -270,7 +209,7 @@
      "FL-A1A S",
      "FL-A1A"
     ],
-    "delay_s": 1831,
+    "delay_s": 2161,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T19:13:45Z"
@@ -278,9 +217,19 @@
    {
     "county": "Miami-Dade",
     "roads": [
+     "FL-907"
+    ],
+    "delay_s": 1750,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:16:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "I-95 N"
     ],
-    "delay_s": 1763,
+    "delay_s": 1717,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T18:11:45Z"
@@ -288,44 +237,12 @@
    {
     "county": "Broward",
     "roads": [
-     "FL-854"
-    ],
-    "delay_s": 1527,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T21:16:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
      "I-95 S"
     ],
-    "delay_s": 1501,
+    "delay_s": 1500,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T21:47:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 S",
-     "US-41 N"
-    ],
-    "delay_s": 1471,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:16:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "US-1 S",
-     "FL-5"
-    ],
-    "delay_s": 1469,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:14:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -334,10 +251,71 @@
      "FL-874 S",
      "S Dade Expy S"
     ],
-    "delay_s": 1355,
+    "delay_s": 1466,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T21:14:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 1204,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:18:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-972"
+    ],
+    "delay_s": 1134,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:02:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-860"
+    ],
+    "delay_s": 1129,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T20:32:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-854"
+    ],
+    "delay_s": 1119,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T21:16:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-826 S"
+    ],
+    "delay_s": 1092,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T18:29:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-836 W"
+    ],
+    "delay_s": 1010,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-10T19:23:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -347,7 +325,7 @@
      "Florida's Tpke N",
      "FL-826 W"
     ],
-    "delay_s": 1176,
+    "delay_s": 958,
     "magnitude": 3,
     "description": "Stationary traffic; Roadworks",
     "start": "2026-12-10T19:30:15Z"
@@ -355,85 +333,42 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "US-1 S",
-     "FL-5"
+     "FL-A1A"
     ],
-    "delay_s": 1134,
+    "delay_s": 955,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T19:17:45Z"
+    "start": "2026-12-10T19:45:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 932,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T22:30:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-826 N"
     ],
-    "delay_s": 1096,
-    "magnitude": 3,
-    "description": "Stationary traffic",
+    "delay_s": 915,
+    "magnitude": 2,
+    "description": "Queuing traffic",
     "start": "2026-12-10T19:09:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "I-95 N"
+     "FL-823"
     ],
-    "delay_s": 1064,
+    "delay_s": 902,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T18:11:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-836 W"
-    ],
-    "delay_s": 1055,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-10T19:23:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 1034,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-10T22:27:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-976"
-    ],
-    "delay_s": 1030,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:27:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-860"
-    ],
-    "delay_s": 1001,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T20:32:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-826 S"
-    ],
-    "delay_s": 997,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-10T18:29:45Z"
+    "start": "2026-12-10T19:33:15Z"
    },
    {
     "county": "Broward",
@@ -528,53 +463,54 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
+     "US-1 N",
+     "I-95 N"
     ],
-    "delay_s": 896,
+    "delay_s": 868,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-10T21:04:15Z"
+    "start": "2026-12-10T18:11:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-821 S"
+    ],
+    "delay_s": 840,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T19:53:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 838,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-10T22:27:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-922"
     ],
-    "delay_s": 845,
+    "delay_s": 808,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-10T21:36:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-972"
-    ],
-    "delay_s": 826,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T19:02:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-94"
-    ],
-    "delay_s": 797,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-10T21:04:45Z"
    }
   ],
-  "incident_count": 875,
-  "named_count": 391,
-  "major_count": 44,
+  "incident_count": 853,
+  "named_count": 353,
+  "major_count": 43,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-10T17:45:24-05:00",
+  "fetched_at": "2026-12-10T18:00:23-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -609,19 +545,13 @@
     "text": "826/Palmetto Expressway off-ramp will be reduced from two to one lane."
    }
   ],
-  "fl511_all": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM",
-   "Northeast | Duval | Jacksonville: Due to scheduled construction on Lane Ave/SR-103 the railroad crossing near W Beaver St/US-90 will be closed until December 11th. Motorists are advised to seek alternative routes in the area. | Dec 10 2026, 10:44 AM",
-   "Northeast | Alachua | Gainesville: There is lane blocking construction on SR-26/Newberry Rd between 115th St and 125th St. Use caution in the area. | Dec 10 2026, 8:34 AM"
-  ],
-  "fl511_local": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM"
-  ]
+  "fl511_all": [],
+  "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-10T17:45:24-05:00",
+  "fetched_at": "2026-12-10T18:00:23-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -629,13 +559,13 @@
  "fuel": {
   "ok": false,
   "source": "AAA",
-  "fetched_at": "2026-12-10T17:45:24-05:00",
+  "fetched_at": "2026-12-10T18:00:23-05:00",
   "error": "403 Client Error: Forbidden for url: https://gasprices.aaa.com/state-gas-price-averages/"
  },
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-10T17:45:24-05:00",
+  "fetched_at": "2026-12-10T18:00:24-05:00",
   "streams": {
    "local": [
     {
@@ -916,7 +846,7 @@
    {
     "title": "El 10 de agosto Pereira tenía apenas 30 bomberos de turno y 43 días antes dejó vencer convenio con otros 60: dudas sobre su capacidad de respuesta",
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-10-de-agosto-pereira-tenia-apenas-30-bomberos-de-turno-y-43-dias-antes-dejo-vencer-convenio-con-otros-60-dudas-sobre-su-capacidad-de-respuesta-3608438",
-    "published": "2026-12-10T16:16:48-05:00",
+    "published": "2026-12-10T17:42:51-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/01/6abedd78b522f.jpeg",
     "media_type": "image"
@@ -1008,7 +938,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-10T17:45:25-05:00",
+  "fetched_at": "2026-12-10T18:00:25-05:00",
   "items": [],
   "scanned": 7,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -1016,7 +946,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (153) + USGS (11)",
-  "fetched_at": "2026-12-10T17:45:28-05:00",
+  "fetched_at": "2026-12-10T18:00:27-05:00",
   "events": [
    {
     "lat": 8.791,
@@ -2482,7 +2412,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-10T17:45:28-05:00",
+  "fetched_at": "2026-12-10T18:00:27-05:00",
   "countries": [
    {
     "iso": "COL",
