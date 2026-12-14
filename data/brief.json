@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T11:45:17-05:00",
- "generated_at_utc": "2026-12-14T16:45:17+00:00",
+ "generated_at": "2026-12-14T12:00:36-05:00",
+ "generated_at_utc": "2026-12-14T17:00:36+00:00",
  "weekday": "Monday",
  "date_label": "Monday, December 14",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-14T11:45:17-05:00",
+  "fetched_at": "2026-12-14T12:00:36-05:00",
   "curve": [
    {
     "time": "2026-12-14T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 82.5,
-   "feels": 88.6,
-   "humidity": 82,
-   "wind_mph": 14.4,
-   "wind_dir": 167,
-   "observed_at": "2026-12-14T11:45"
+   "temp": 82.4,
+   "feels": 87.4,
+   "humidity": 81,
+   "wind_mph": 15.4,
+   "wind_dir": 171,
+   "observed_at": "2026-12-14T12:00"
   },
   "today": {
    "high": 84.3,
@@ -166,29 +166,91 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-14T11:45:18-05:00",
+  "fetched_at": "2026-12-14T12:00:40-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-14T11:45:19-05:00",
+  "fetched_at": "2026-12-14T12:00:41-05:00",
   "aqi": 34,
   "category": "Good",
-  "pm25": 8.4,
-  "pm10": 12.3,
-  "observed": "2026-12-14T11:00",
+  "pm25": 8.1,
+  "pm10": 11.7,
+  "observed": "2026-12-14T12:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
-  "source": "TomTom Traffic",
-  "fetched_at": "2026-12-14T11:45:19-05:00",
-  "route_shown": false,
-  "leg": null,
-  "direction": null,
+  "source": "TomTom Routing + Traffic",
+  "fetched_at": "2026-12-14T12:00:43-05:00",
+  "route_shown": true,
+  "leg": "Jackson Memorial → Home",
+  "direction": "return",
+  "depart_clock": "3:30 PM",
+  "depart_at": "2026-12-14T15:30:00-05:00",
+  "miles": 20.6,
+  "minutes": 55,
+  "delay_minutes": 0,
+  "toll_free": true,
+  "alternates": [
+   {
+    "miles": 22.6,
+    "minutes": 50,
+    "toll": true,
+    "saves": 5
+   },
+   {
+    "miles": 25.5,
+    "minutes": 52,
+    "toll": true,
+    "saves": 3
+   },
+   {
+    "miles": 24.0,
+    "minutes": 54,
+    "toll": true,
+    "saves": 1
+   },
+   {
+    "miles": 25.5,
+    "minutes": 58,
+    "toll": true,
+    "saves": -3
+   }
+  ],
+  "alternates_worth_taking": [],
+  "free_alternates": [
+   {
+    "miles": 20.6,
+    "minutes": 55,
+    "delay_minutes": 0,
+    "saves": 0
+   },
+   {
+    "miles": 23.4,
+    "minutes": 64,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 22.1,
+    "minutes": 64,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 23.4,
+    "minutes": 69,
+    "delay_minutes": 0
+   }
+  ],
+  "best_free": {
+   "miles": 20.6,
+   "minutes": 55,
+   "delay_minutes": 0,
+   "saves": 0
+  },
   "incidents": [
    {
     "county": "Broward",
@@ -231,16 +293,6 @@
     "start": "2026-01-12T19:06:35Z"
    },
    {
-    "county": "Broward",
-    "roads": [
-     "FL-870"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2026-12-14T16:04:15Z"
-   },
-   {
     "county": "Miami-Dade",
     "roads": [
      "FL-997"
@@ -281,129 +333,34 @@
     "start": "2026-08-02T04:33:30Z"
    },
    {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 S",
-     "FL-5"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2026-12-14T15:31:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 N",
-     "FL-5"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2026-12-14T15:31:45Z"
-   },
-   {
     "county": "Broward",
     "roads": [
      "I-595 E"
     ],
-    "delay_s": 387,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T16:25:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "I-595 E"
-    ],
-    "delay_s": 386,
+    "delay_s": 515,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-14T16:02:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 S",
-     "FL-5"
-    ],
-    "delay_s": 372,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T15:38:15Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-858"
     ],
-    "delay_s": 287,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-14T16:23:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "FL-5"
-    ],
-    "delay_s": 202,
+    "delay_s": 449,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T16:32:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-932"
-    ],
-    "delay_s": 201,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-14T16:32:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "FL-5"
-    ],
-    "delay_s": 191,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T16:01:45Z"
+    "start": "2026-12-14T16:44:15Z"
    },
    {
     "county": "Broward",
     "roads": [
      "I-595 E"
     ],
-    "delay_s": 163,
+    "delay_s": 367,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T16:21:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-886"
-    ],
-    "delay_s": 163,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T16:43:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-826"
-    ],
-    "delay_s": 158,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T16:43:15Z"
+    "start": "2026-12-14T16:25:15Z"
    },
    {
     "county": "Broward",
@@ -412,102 +369,210 @@
      "FL-A1A",
      "FL-5"
     ],
-    "delay_s": 155,
+    "delay_s": 271,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T16:43:45Z"
+    "start": "2026-12-14T16:49:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
+     "US-1 N",
+     "FL-970"
     ],
-    "delay_s": 148,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2026-12-14T16:32:45Z"
+    "delay_s": 192,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:48:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-823"
+     "US-1 N",
+     "FL-5"
     ],
-    "delay_s": 141,
+    "delay_s": 182,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T16:00:15Z"
+    "start": "2026-12-14T16:56:15Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-854"
+     "FL-84"
     ],
-    "delay_s": 136,
+    "delay_s": 179,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T16:38:15Z"
+    "start": "2026-12-14T16:51:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-9"
+     "US-1 S",
+     "FL-5"
     ],
-    "delay_s": 135,
+    "delay_s": 176,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T15:38:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S",
+     "US-41 N"
+    ],
+    "delay_s": 171,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:51:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "FL-5"
+    ],
+    "delay_s": 167,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-14T16:37:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S",
+     "US-41 N"
+    ],
+    "delay_s": 160,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:48:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-932"
+    ],
+    "delay_s": 152,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-14T16:32:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S",
+     "US-41 N"
+    ],
+    "delay_s": 141,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:56:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-886"
+    ],
+    "delay_s": 141,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2026-12-14T16:43:15Z"
    },
    {
-    "county": "Miami-Dade",
+    "county": "Broward",
     "roads": [
-     "US-27 S",
-     "FL-25"
+     "FL-A1A"
     ],
-    "delay_s": 126,
-    "magnitude": 2,
-    "description": "Queuing traffic; Roadworks",
-    "start": "2026-12-14T16:43:45Z"
+    "delay_s": 140,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:53:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-825"
+     "FL-948"
     ],
-    "delay_s": 101,
+    "delay_s": 140,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-14T16:44:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S",
+     "US-41 N"
+    ],
+    "delay_s": 134,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T16:28:45Z"
+    "start": "2026-12-14T16:53:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 132,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:48:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "I-95 S"
     ],
-    "delay_s": 86,
+    "delay_s": 116,
     "magnitude": 1,
     "description": "Slow traffic",
-    "start": "2026-12-14T16:43:15Z"
+    "start": "2026-12-14T16:49:15Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "I-95 N"
+     "FL-869"
     ],
-    "delay_s": 69,
+    "delay_s": 91,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:46:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-974"
+    ],
+    "delay_s": 91,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T16:56:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-84"
+    ],
+    "delay_s": 76,
     "magnitude": 1,
     "description": "Slow traffic",
-    "start": "2026-12-14T16:39:45Z"
+    "start": "2026-12-14T16:43:15Z"
    }
   ],
-  "incident_count": 306,
-  "named_count": 47,
-  "major_count": 11,
+  "incident_count": 313,
+  "named_count": 48,
+  "major_count": 8,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-14T11:45:19-05:00",
+  "fetched_at": "2026-12-14T12:00:43-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -548,7 +613,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-14T11:45:20-05:00",
+  "fetched_at": "2026-12-14T12:00:43-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -556,7 +621,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-14T11:45:20-05:00",
+  "fetched_at": "2026-12-14T12:00:44-05:00",
   "florida": "$3.3041",
   "national": "$3.4171",
   "diesel": "$5.1631",
@@ -565,7 +630,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-14T11:45:21-05:00",
+  "fetched_at": "2026-12-14T12:00:45-05:00",
   "streams": {
    "local": [
     {
@@ -674,70 +739,6 @@
   ],
   "local": [
    {
-    "title": "Canadian pilot who dropped pro-democracy leaflets over Havana arrested in Central Florida",
-    "url": "https://www.local10.com/news/local/2026/12/14/canadian-pilot-who-dropped-pro-democracy-leaflets-over-havana-arrested-in-central-florida/",
-    "published": "Mon, 14 Dec 2026 16:14:51 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
-   },
-   {
-    "title": "Broward man accused of molesting 11-year-old girl during gathering at friend’s home",
-    "url": "https://www.local10.com/news/local/2026/12/14/broward-man-accused-of-molesting-11-year-old-girl-during-gathering-at-friends-home/",
-    "published": "Mon, 14 Dec 2026 15:42:51 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": "https://www.local10.com/resizer/v2/2DCJMVPAOBHJRN6ZYQO37TAN7M.jpg?auth=0596eac27272a9c974487aedfece16c0492d22e432b1fb89637e311ba73ac7d5&smart=true&width=1200&height=900",
-    "media_type": "image"
-   },
-   {
-    "title": "Murder suspect Daisy Link, known for TGK pregnancy, now accused of spitting in jailer’s face",
-    "url": "https://www.local10.com/news/local/2026/12/14/murder-suspect-daisy-link-known-for-tgk-pregnancy-now-accused-of-spitting-in-jailers-face/",
-    "published": "Mon, 14 Dec 2026 15:31:29 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": "https://www.local10.com/resizer/v2/ZNHJG22ISNFCLPVDS5RLGOVTM4.jpg?auth=a8e4a34b3c2189b17f7316b4031dd47c234303590951b6e712783d3126814d8f&smart=true&width=1200&height=900",
-    "media_type": "image"
-   },
-   {
-    "title": "Frustrating but understandable: Miami residents react to G20 summit security measures",
-    "url": "https://www.local10.com/news/local/2026/12/14/frustrating-but-understandable-miami-residents-react-to-g20-summit-security-measures/",
-    "published": "Mon, 14 Dec 2026 11:41:04 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
-   },
-   {
-    "title": "Hialeah man, 19, accused of armed carjacking after victim stabbed, Mercedes found submerged in Miami Beach",
-    "url": "https://www.local10.com/news/local/2026/12/14/hialeah-man-19-accused-of-armed-carjacking-after-victim-stabbed-mercedes-found-submerged-in-miami-beach/",
-    "published": "Mon, 14 Dec 2026 15:04:35 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": "https://www.local10.com/resizer/v2/CAA2RW2X4NAMDBK54WBZGM3KQM.jpg?auth=c68ece383f7c089b5ecaa0619bbfb1e578ae612711c669c06552f652386b9fda&smart=true&width=1200&height=900",
-    "media_type": "image"
-   },
-   {
-    "title": "Caregiver accused of exploiting disabled man, using his personal information to buy iPhone in Broward",
-    "url": "https://www.local10.com/news/local/2026/12/14/caregiver-accused-of-exploiting-disabled-man-using-his-personal-information-to-buy-iphone-in-broward/",
-    "published": "Mon, 14 Dec 2026 13:52:37 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": "https://www.local10.com/resizer/v2/NATQOFI76REA5AA3AOCK3JO4M4.jpg?auth=f4a70917b4e2a2acb718d9f1f200960916d942c33f442c03c0f586d9437c795b&smart=true&width=1200&height=900",
-    "media_type": "image"
-   },
-   {
-    "title": "79-year-old man accused of punching woman over parking space at Davie Costco",
-    "url": "https://www.local10.com/news/local/2026/12/14/79-year-old-man-accused-of-punching-woman-over-parking-space-at-davie-costco/",
-    "published": "Mon, 14 Dec 2026 14:39:43 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": "https://www.local10.com/resizer/v2/Z3J565N245B3DMUBC44SSNVHME.jpg?auth=8672bd45e7814e99df882cb2c608b2852857ef562c444b08d2fc9431e5cf1d3a&smart=true&width=1200&height=900",
-    "media_type": "image"
-   },
-   {
-    "title": "South Florida pharmacy uses AI to catch shoplifters, alert employees in real time",
-    "url": "https://www.local10.com/news/local/2026/12/13/south-florida-pharmacy-uses-ai-to-catch-shoplifters-alert-employees-in-real-time/",
-    "published": "Sun, 13 Dec 2026 23:15:38 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
-   },
-   {
     "title": "Demonstrators in Key Biscayne, Doral protest tech billionaires, world leaders at G20 summit",
     "url": "https://wsvn.com/news/politics/demonstrators-in-key-biscayne-doral-protest-tech-billionaires-world-leaders-at-g20-summit/",
     "published": "Sun, 13 Dec 2026 16:15:49 +0000",
@@ -770,6 +771,22 @@
     "media_type": "video"
    },
    {
+    "title": "Man taken into custody after reporting bomb inside his own car in Hialeah, police say",
+    "url": "https://wsvn.com/news/local/hialeah-man-pipe-bomb-hoax/",
+    "published": "Mon, 14 Dec 2026 16:51:04 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/Ismael-Allendes.png",
+    "media_type": "image"
+   },
+   {
+    "title": "G20 Summit 2026: Full list of road closures, traffic restrictions and detours across Miami-Dade County",
+    "url": "https://wsvn.com/news/local/miami-dade/g20-summit-traffic-restrictions/",
+    "published": "Mon, 14 Dec 2026 16:49:34 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/121426-G20-Leaders-Summit-2026-Full-List-of-Road-Closures-Traffic-Restrictions-and-Detours-across-Miami-Dade-County-1.png",
+    "media_type": "image"
+   },
+   {
     "title": "G20 supporters and opponents gather at First Amendment zone in Doral as summit kicks off",
     "url": "https://wsvn.com/news/local/miami-dade/g20-summit-protestors-doral/",
     "published": "Mon, 14 Dec 2026 16:05:59 +0000",
@@ -784,31 +801,15 @@
     "feed": "https://wsvn.com/news/local/feed/",
     "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/2f857f86-e1ae-4886-9772-611fca21f1f8/439bb004-70f2-4ebd-a589-281dfb19974e/main.mp4?fastly_token=NmIyMDY1MGRfZTI5YWQ0ZDI4NDVkYzJhMjY4M2I5YWMwNzhjMmNkZTU5YjE4NTUyNjI5MjA0ODUzZTlhYzI5OGJhMDVkODhjN18vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8yZjg1N2Y4Ni1lMWFlLTQ4ODYtOTc3Mi02MTFmY2EyMWYxZjgvNDM5YmIwMDQtNzBmMi00ZWJkLWE1ODktMjgxZGZiMTk5NzRlL21haW4ubXA0",
     "media_type": "video"
-   },
-   {
-    "title": "Downtown Miami commuters face roadblocks, security checkpoints due to G20 summit",
-    "url": "https://wsvn.com/news/local/miami-dade/miami-commuters-g20-security/",
-    "published": "Mon, 14 Dec 2026 13:28:51 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/19ec2619-c67b-4856-8d71-9cd39438cd1d/784898d5-764d-42f8-9f9e-25b7d8180bbf/main.mp4?fastly_token=NmIyMDY0ODBfZjQxOTViZDA3NDhhZTI3MzQxZDViMTNiZGNjMmYwZTRhODRkZjA3OGMxNGI0NWMwZjM5NjNjM2QwOGEwMWM3MV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8xOWVjMjYxOS1jNjdiLTQ4NTYtOGQ3MS05Y2QzOTQzOGNkMWQvNzg0ODk4ZDUtNzY0ZC00MmY4LTlmOWUtMjViN2Q4MTgwYmJmL21haW4ubXA0",
-    "media_type": "video"
-   },
-   {
-    "title": "Miami families receive hundreds of toys and bikes from Amigos For Kids drive",
-    "url": "https://wsvn.com/news/local/miami-dade/miami-families-receive-hundreds-of-toys-and-bikes-from-amigos-for-kids-drive/",
-    "published": "Mon, 14 Dec 2026 04:05:25 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/ccc8372c-372d-42f1-9fe2-aa76609f93e8/09dff34e-e759-485d-816f-2fe5d445f5d2/main.mp4?fastly_token=NmIyMDU4MzdfZDY1YTc5YTdlOTczMjY0MjI1YjRkOGE3NWYxNDEyMjgyNDViOWYxNGMwYTFhNGNmOTg1OTYzZDdmYzU0ZjlhYl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9jY2M4MzcyYy0zNzJkLTQyZjEtOWZlMi1hYTc2NjA5ZjkzZTgvMDlkZmYzNGUtZTc1OS00ODVkLTgxNmYtMmZlNWQ0NDVmNWQyL21haW4ubXA0",
-    "media_type": "video"
    }
   ],
   "colombia": [
    {
     "title": "La hipótesis preliminar sobre masacre en Padilla, Cauca, que dejó 13 personas muertas y varias heridas: hombres armados habrían llegado en vehículos",
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/la-hipotesis-preliminar-sobre-masacre-en-padilla-cauca-que-dejo-13-personas-muertas-y-varias-heridas-hombres-armados-habrian-llegado-en-vehiculos-3609212",
-    "published": "2026-12-14T11:18:47-05:00",
+    "published": "2026-12-14T11:42:29-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/03/25/69c40c86283dc.jpeg",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/14/6b20193f8112a.png",
     "media_type": "image"
    },
    {
@@ -938,15 +939,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-14T11:45:21-05:00",
+  "fetched_at": "2026-12-14T12:00:45-05:00",
   "items": [],
-  "scanned": 5,
+  "scanned": 0,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
   "source": "GDACS (201) + USGS (18)",
-  "fetched_at": "2026-12-14T11:45:23-05:00",
+  "fetched_at": "2026-12-14T12:00:51-05:00",
   "events": [
    {
     "lat": 59.4069,
@@ -1166,16 +1167,16 @@
     "source": "USGS"
    },
    {
-    "lat": 39.4607,
-    "lon": 141.7133,
+    "lat": 19.6776,
+    "lon": 146.1037,
     "kind": "earthquake",
     "level": "green",
-    "title": "M4.7 — 19 km WNW of Ōtsuchi, Japan",
-    "place": "19 km WNW of Ōtsuchi, Japan",
-    "severity": "M4.7",
-    "mag": 4.7,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611",
-    "when": 1797180835190,
+    "title": "M4.6 — Mariana Islands region",
+    "place": "Mariana Islands region",
+    "severity": "M4.6",
+    "mag": 4.6,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m",
+    "when": 1797265251525,
     "source": "USGS"
    },
    {
@@ -1255,6 +1256,30 @@
     "source": "GDACS"
    },
    {
+    "lat": -28.521409127537037,
+    "lon": 139.69356723652697,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 5670 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
+    "when": "Mon, 14 Dec 2026 00:02:17 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -28.3069601841478,
+    "lon": 139.86760693408974,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 5884 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
+    "when": "Mon, 14 Dec 2026 16:03:00 GMT",
+    "source": "GDACS"
+   },
+   {
     "lat": 6.856217956603335,
     "lon": 26.581772394903027,
     "kind": "wildfire",
@@ -1303,30 +1328,6 @@
     "source": "GDACS"
    },
    {
-    "lat": -28.3069601841478,
-    "lon": 139.86760693408974,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 5884 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034435",
-    "when": "Mon, 14 Dec 2026 16:03:00 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": -28.521409127537037,
-    "lon": 139.69356723652697,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 5670 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034455",
-    "when": "Mon, 14 Dec 2026 00:02:17 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -10.5,
     "lon": -165.4,
     "kind": "cyclone",
@@ -1339,18 +1340,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 6.610418211413143,
-    "lon": 26.667731107042272,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan, Central African Republic",
-    "place": "South Sudan, Central African Republic",
-    "severity": "Green impact for forestfire in 6780 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
-    "when": "Mon, 14 Dec 2026 16:05:58 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -20.072699529820937,
     "lon": 143.51017297214273,
     "kind": "wildfire",
@@ -1360,6 +1349,18 @@
     "severity": "Green impact for forestfire in 15574 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
     "when": "Sun, 13 Dec 2026 16:02:09 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 6.610418211413143,
+    "lon": 26.667731107042272,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan, Central African Republic",
+    "place": "South Sudan, Central African Republic",
+    "severity": "Green impact for forestfire in 6780 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034461",
+    "when": "Mon, 14 Dec 2026 16:05:58 GMT",
     "source": "GDACS"
    },
    {
@@ -1423,18 +1424,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 8.46524675336789,
-    "lon": 14.838704785105499,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Cameroon, Chad",
-    "place": "Cameroon, Chad",
-    "severity": "Green impact for forestfire in 5797 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034448",
-    "when": "Mon, 14 Dec 2026 12:09:40 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": 8.826244138309665,
     "lon": 23.5045126884517,
     "kind": "wildfire",
@@ -1444,6 +1433,18 @@
     "severity": "Green impact for forestfire in 5347 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439",
     "when": "Mon, 14 Dec 2026 12:11:06 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 8.46524675336789,
+    "lon": 14.838704785105499,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Cameroon, Chad",
+    "place": "Cameroon, Chad",
+    "severity": "Green impact for forestfire in 5797 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034448",
+    "when": "Mon, 14 Dec 2026 12:09:40 GMT",
     "source": "GDACS"
    },
    {
@@ -1507,6 +1508,30 @@
     "source": "GDACS"
    },
    {
+    "lat": 8.895763513692636,
+    "lon": 23.57775473665746,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan, Central African Republic",
+    "place": "Central African Republic, Sudan",
+    "severity": "Green impact for forestfire in 5448 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462",
+    "when": "Mon, 14 Dec 2026 16:12:20 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 7.609836595044856,
+    "lon": 25.30639882198738,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan, Central African Republic",
+    "place": "South Sudan, Central African Republic",
+    "severity": "Green impact for forestfire in 6463 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
+    "when": "Mon, 14 Dec 2026 16:22:50 GMT",
+    "source": "GDACS"
+   },
+   {
     "lat": 5.734620158287423,
     "lon": 28.873010032508233,
     "kind": "wildfire",
@@ -1543,30 +1568,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 8.895763513692636,
-    "lon": 23.57775473665746,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan, Central African Republic",
-    "place": "Central African Republic, Sudan",
-    "severity": "Green impact for forestfire in 5448 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462",
-    "when": "Mon, 14 Dec 2026 16:12:20 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 7.609836595044856,
-    "lon": 25.30639882198738,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan, Central African Republic",
-    "place": "South Sudan, Central African Republic",
-    "severity": "Green impact for forestfire in 6463 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
-    "when": "Mon, 14 Dec 2026 16:22:50 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -24.6078543897091,
     "lon": 138.15668626098773,
     "kind": "wildfire",
@@ -1591,18 +1592,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 7.31005533371943,
-    "lon": 33.83053249545678,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Ethiopia, South Sudan",
-    "place": "Ethiopia, South Sudan",
-    "severity": "Green impact for forestfire in 6402 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034440",
-    "when": "Mon, 14 Dec 2026 16:13:16 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -18.73535989334737,
     "lon": 139.6869057587843,
     "kind": "wildfire",
@@ -1612,6 +1601,18 @@
     "severity": "Green impact for forestfire in 5019 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034456",
     "when": "Mon, 14 Dec 2026 16:22:20 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 7.31005533371943,
+    "lon": 33.83053249545678,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Ethiopia, South Sudan",
+    "place": "Ethiopia, South Sudan",
+    "severity": "Green impact for forestfire in 6402 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034440",
+    "when": "Mon, 14 Dec 2026 16:13:16 GMT",
     "source": "GDACS"
    },
    {
@@ -1843,18 +1844,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 4.3887470280003615,
-    "lon": 31.77679456427581,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 5293 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034464",
-    "when": "Mon, 14 Dec 2026 16:30:57 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": 7.9526957595472725,
     "lon": 24.96196728204741,
     "kind": "wildfire",
@@ -1864,6 +1853,18 @@
     "severity": "Green impact for forestfire in 16436 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034429",
     "when": "Sun, 13 Dec 2026 12:19:56 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 4.3887470280003615,
+    "lon": 31.77679456427581,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan",
+    "place": "South Sudan",
+    "severity": "Green impact for forestfire in 5293 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034464",
+    "when": "Mon, 14 Dec 2026 16:30:57 GMT",
     "source": "GDACS"
    },
    {
@@ -1915,13 +1916,13 @@
     "source": "GDACS"
    },
    {
-    "lat": 6.315639749372076,
-    "lon": 28.330793697163006,
+    "lat": 6.317195180541772,
+    "lon": 28.334290214018612,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in South Sudan",
     "place": "South Sudan",
-    "severity": "Green impact for forestfire in 10027 ha",
+    "severity": "Green impact for forestfire in 10564 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034366",
     "when": "Fri, 11 Dec 2026 16:06:19 GMT",
     "source": "GDACS"
@@ -1939,39 +1940,51 @@
     "source": "GDACS"
    },
    {
-    "lat": 7.693313651471557,
-    "lon": 20.373632837164937,
+    "lat": 7.711298850045545,
+    "lon": 20.369692709915242,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Central African Republic",
     "place": "Central African Republic",
-    "severity": "Green impact for forestfire in 6879 ha",
+    "severity": "Green impact for forestfire in 12046 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034451",
     "when": "Mon, 14 Dec 2026 00:33:10 GMT",
     "source": "GDACS"
    },
    {
-    "lat": 7.211484285246347,
-    "lon": 26.195765339703556,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan, Central African Republic",
-    "place": "South Sudan, Central African Republic",
-    "severity": "Green impact for forestfire in 5215 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034444",
-    "when": "Mon, 14 Dec 2026 00:31:21 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 5.777085672238625,
-    "lon": 29.382032415209803,
+    "lat": 5.007979799278382,
+    "lon": 28.70002388045705,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in South Sudan",
     "place": "South Sudan",
-    "severity": "Green impact for forestfire in 9397 ha",
+    "severity": "Green impact for forestfire in 5449 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034421",
+    "when": "Sun, 13 Dec 2026 12:37:14 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 5.791775150697923,
+    "lon": 29.386469740038212,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan",
+    "place": "South Sudan",
+    "severity": "Green impact for forestfire in 11491 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034422",
     "when": "Sat, 12 Dec 2026 20:30:57 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 7.213200426887699,
+    "lon": 26.191937117081327,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan, Central African Republic",
+    "place": "South Sudan, Central African Republic",
+    "severity": "Green impact for forestfire in 5972 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034444",
+    "when": "Mon, 14 Dec 2026 00:31:21 GMT",
     "source": "GDACS"
    },
    {
@@ -2023,13 +2036,13 @@
     "source": "GDACS"
    },
    {
-    "lat": 6.06548041981503,
-    "lon": 29.272196107545827,
+    "lat": 6.049785552634352,
+    "lon": 29.27263607266372,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in South Sudan",
     "place": "South Sudan",
-    "severity": "Green impact for forestfire in 16127 ha",
+    "severity": "Green impact for forestfire in 18125 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034309",
     "when": "Wed, 09 Dec 2026 00:01:54 GMT",
     "source": "GDACS"
@@ -2079,7 +2092,19 @@
     "place": "South Sudan",
     "severity": "Green impact for forestfire in 5511 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034445",
-    "when": "Mon, 14 Dec 2026 12:34:02 GMT",
+    "when": "Mon, 14 Dec 2026 16:37:07 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 10.77177674282045,
+    "lon": -2.5015849973624387,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Ghana, Burkina Faso",
+    "place": "Ghana, Burkina Faso",
+    "severity": "Green impact for forestfire in 5259 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034434",
+    "when": "Sun, 13 Dec 2026 16:05:47 GMT",
     "source": "GDACS"
    },
    {
@@ -2104,42 +2129,6 @@
     "severity": "Green impact for forestfire in 6899 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034431",
     "when": "Sun, 13 Dec 2026 12:25:07 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 10.77177674282045,
-    "lon": -2.5015849973624387,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Ghana, Burkina Faso",
-    "place": "Ghana, Burkina Faso",
-    "severity": "Green impact for forestfire in 5259 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034434",
-    "when": "Sun, 13 Dec 2026 16:05:47 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 7.815447877535046,
-    "lon": 24.716224979049137,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Central African Republic",
-    "place": "Central African Republic",
-    "severity": "Green impact for forestfire in 9055 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034389",
-    "when": "Fri, 11 Dec 2026 16:05:32 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 8.876820528567173,
-    "lon": 0.8135077695023861,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Togo, Ghana",
-    "place": "Togo, Ghana",
-    "severity": "Green impact for forestfire in 8577 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034403",
-    "when": "Sat, 12 Dec 2026 16:26:26 GMT",
     "source": "GDACS"
    },
    {
@@ -2179,15 +2168,27 @@
     "source": "GDACS"
    },
    {
-    "lat": 5.010819115691141,
-    "lon": 28.699954705208157,
+    "lat": 7.815447877535046,
+    "lon": 24.716224979049137,
     "kind": "wildfire",
     "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 5247 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034421",
-    "when": "Sun, 13 Dec 2026 12:37:14 GMT",
+    "title": "Green forest fire notification in Central African Republic",
+    "place": "Central African Republic",
+    "severity": "Green impact for forestfire in 9055 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034389",
+    "when": "Fri, 11 Dec 2026 16:05:32 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 8.876820528567173,
+    "lon": 0.8135077695023861,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Togo, Ghana",
+    "place": "Togo, Ghana",
+    "severity": "Green impact for forestfire in 8577 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034403",
+    "when": "Sat, 12 Dec 2026 16:26:26 GMT",
     "source": "GDACS"
    },
    {
@@ -2199,7 +2200,7 @@
     "place": "Australia",
     "severity": "Green impact for forestfire in 5450 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034391",
-    "when": "Mon, 14 Dec 2026 12:35:51 GMT",
+    "when": "Mon, 14 Dec 2026 16:42:04 GMT",
     "source": "GDACS"
    },
    {
@@ -2223,7 +2224,7 @@
     "place": "South Sudan",
     "severity": "Green impact for forestfire in 6306 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034364",
-    "when": "Mon, 14 Dec 2026 12:38:22 GMT",
+    "when": "Mon, 14 Dec 2026 16:37:36 GMT",
     "source": "GDACS"
    },
    {
@@ -2247,7 +2248,7 @@
     "place": "South Sudan",
     "severity": "Green impact for forestfire in 5647 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034357",
-    "when": "Mon, 14 Dec 2026 12:34:45 GMT",
+    "when": "Mon, 14 Dec 2026 16:42:56 GMT",
     "source": "GDACS"
    },
    {
@@ -2259,7 +2260,7 @@
     "place": "South Sudan",
     "severity": "Green impact for forestfire in 5460 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034365",
-    "when": "Mon, 14 Dec 2026 12:31:14 GMT",
+    "when": "Mon, 14 Dec 2026 16:41:32 GMT",
     "source": "GDACS"
    },
    {
@@ -2283,7 +2284,7 @@
     "place": "South Sudan, Central African Republic",
     "severity": "Green impact for forestfire in 5107 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034393",
-    "when": "Mon, 14 Dec 2026 12:39:41 GMT",
+    "when": "Mon, 14 Dec 2026 16:46:47 GMT",
     "source": "GDACS"
    },
    {
@@ -2331,7 +2332,7 @@
     "place": "South Africa",
     "severity": "Green impact for forestfire in 5325 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034368",
-    "when": "Mon, 14 Dec 2026 12:44:30 GMT",
+    "when": "Mon, 14 Dec 2026 16:48:24 GMT",
     "source": "GDACS"
    },
    {
@@ -2355,7 +2356,7 @@
     "place": "Australia",
     "severity": "Green impact for forestfire in 5016 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034394",
-    "when": "Mon, 14 Dec 2026 12:40:53 GMT",
+    "when": "Mon, 14 Dec 2026 16:52:48 GMT",
     "source": "GDACS"
    },
    {
@@ -2379,7 +2380,7 @@
     "place": "Ghana",
     "severity": "Green impact for forestfire in 7451 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034452",
-    "when": "Mon, 14 Dec 2026 12:39:25 GMT",
+    "when": "Mon, 14 Dec 2026 16:53:24 GMT",
     "source": "GDACS"
    },
    {
@@ -2419,22 +2420,8 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-14T11:45:23-05:00",
+  "fetched_at": "2026-12-14T12:00:51-05:00",
   "countries": [
-   {
-    "iso": "CAN",
-    "name": "Canada",
-    "stories": [
-     {
-      "title": "Canadian pilot who dropped pro-democracy leaflets over Havana arrested in Central Florida",
-      "url": "https://www.local10.com/news/local/2026/12/14/canadian-pilot-who-dropped-pro-democracy-leaflets-over-havana-arrested-in-central-florida/",
-      "published": "Mon, 14 Dec 2026 16:14:51 +0000",
-      "section": "local"
-     }
-    ],
-    "count": 1,
-    "issue": "Canadian pilot who dropped pro-democracy leaflets over Havana arrested in Central Florida"
-   },
    {
     "iso": "CHN",
     "name": "China",
@@ -2448,20 +2435,6 @@
     ],
     "count": 1,
     "issue": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
-   },
-   {
-    "iso": "CUB",
-    "name": "Cuba",
-    "stories": [
-     {
-      "title": "Canadian pilot who dropped pro-democracy leaflets over Havana arrested in Central Florida",
-      "url": "https://www.local10.com/news/local/2026/12/14/canadian-pilot-who-dropped-pro-democracy-leaflets-over-havana-arrested-in-central-florida/",
-      "published": "Mon, 14 Dec 2026 16:14:51 +0000",
-      "section": "local"
-     }
-    ],
-    "count": 1,
-    "issue": "Canadian pilot who dropped pro-democracy leaflets over Havana arrested in Central Florida"
    },
    {
     "iso": "HTI",
@@ -2534,8 +2507,8 @@
     "issue": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook"
    }
   ],
-  "headlines_scanned": 32,
-  "countries_matched": 8,
+  "headlines_scanned": 24,
+  "countries_matched": 6,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
  "failures": [],
