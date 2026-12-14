@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T16:45:33-05:00",
- "generated_at_utc": "2026-12-14T21:45:33+00:00",
+ "generated_at": "2026-12-14T17:00:33-05:00",
+ "generated_at_utc": "2026-12-14T22:00:33+00:00",
  "weekday": "Monday",
  "date_label": "Monday, December 14",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-14T16:45:33-05:00",
+  "fetched_at": "2026-12-14T17:00:33-05:00",
   "curve": [
    {
     "time": "2026-12-14T05:00",
@@ -111,7 +111,7 @@
     "temp": 81.0,
     "feels": 83.9,
     "humidity": 71,
-    "pop": 1
+    "pop": 0
    },
    {
     "time": "2026-12-14T18:00",
@@ -135,7 +135,7 @@
     "temp": 76.6,
     "feels": 82.0,
     "humidity": 84,
-    "pop": 8
+    "pop": 7
    },
    {
     "time": "2026-12-14T21:00",
@@ -143,16 +143,16 @@
     "temp": 76.1,
     "feels": 81.8,
     "humidity": 86,
-    "pop": 14
+    "pop": 9
    }
   ],
   "current": {
-   "temp": 81.8,
-   "feels": 84.8,
-   "humidity": 70,
-   "wind_mph": 13.2,
-   "wind_dir": 176,
-   "observed_at": "2026-12-14T16:45"
+   "temp": 81.0,
+   "feels": 83.9,
+   "humidity": 71,
+   "wind_mph": 12.9,
+   "wind_dir": 177,
+   "observed_at": "2026-12-14T17:00"
   },
   "today": {
    "high": 86.0,
@@ -166,89 +166,96 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-14T16:45:33-05:00",
+  "fetched_at": "2026-12-14T17:00:37-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-14T16:45:34-05:00",
-  "aqi": 32,
+  "fetched_at": "2026-12-14T17:00:38-05:00",
+  "aqi": 35,
   "category": "Good",
-  "pm25": 7.8,
-  "pm10": 11.1,
-  "observed": "2026-12-14T16:00",
+  "pm25": 7.1,
+  "pm10": 9.3,
+  "observed": "2026-12-14T17:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-14T16:45:36-05:00",
+  "fetched_at": "2026-12-14T17:00:40-05:00",
   "route_shown": true,
   "leg": "Jackson Memorial → Home",
   "direction": "return",
   "depart_clock": "3:30 PM",
   "depart_at": "now",
-  "miles": 21.0,
+  "miles": 20.9,
   "minutes": 62,
-  "delay_minutes": 2,
+  "delay_minutes": 3,
   "toll_free": true,
   "alternates": [
    {
-    "miles": 25.1,
-    "minutes": 53,
+    "miles": 25.0,
+    "minutes": 50,
     "toll": true,
-    "saves": 9
+    "saves": 12
    },
    {
-    "miles": 24.2,
-    "minutes": 57,
+    "miles": 29.3,
+    "minutes": 56,
     "toll": true,
-    "saves": 5
+    "saves": 6
    },
    {
     "miles": 31.5,
-    "minutes": 63,
+    "minutes": 61,
     "toll": true,
-    "saves": -1
+    "saves": 1
    },
    {
-    "miles": 25.4,
-    "minutes": 62,
+    "miles": 24.0,
+    "minutes": 57,
     "toll": true,
-    "saves": 0
+    "saves": 5
    }
   ],
-  "alternates_worth_taking": [],
+  "alternates_worth_taking": [
+   {
+    "miles": 25.0,
+    "minutes": 50,
+    "toll": true,
+    "saves": 12
+   }
+  ],
   "free_alternates": [
    {
-    "miles": 21.0,
+    "miles": 20.9,
     "minutes": 62,
-    "delay_minutes": 2,
+    "delay_minutes": 3,
     "saves": 0
    },
    {
     "miles": 23.4,
-    "minutes": 70,
+    "minutes": 69,
     "delay_minutes": 0
    },
    {
-    "miles": 23.4,
-    "minutes": 78,
-    "delay_minutes": 2
+    "miles": 24.5,
+    "minutes": 75,
+    "delay_minutes": 0
    },
    {
-    "miles": 22.1,
-    "minutes": 71,
-    "delay_minutes": 1
+    "miles": 22.4,
+    "minutes": 70,
+    "delay_minutes": 0
    }
   ],
   "best_free": {
-   "miles": 21.0,
+   "miles": 20.9,
    "minutes": 62,
-   "delay_minutes": 2,
+   "delay_minutes": 3,
    "saves": 0
   },
   "incidents": [
@@ -259,7 +266,7 @@
      "FL-9",
      "US-441 N"
     ],
-    "delay_s": 2764,
+    "delay_s": 2849,
     "magnitude": 3,
     "description": "Stationary traffic; Roadworks",
     "start": "2026-12-14T20:39:45Z"
@@ -269,27 +276,17 @@
     "roads": [
      "I-95 S"
     ],
-    "delay_s": 2350,
+    "delay_s": 1919,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-14T19:39:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-9"
-    ],
-    "delay_s": 1981,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T20:39:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-854"
     ],
-    "delay_s": 1907,
+    "delay_s": 1759,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-14T21:15:45Z"
@@ -297,12 +294,32 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-976"
+     "FL-9"
     ],
-    "delay_s": 1515,
+    "delay_s": 1749,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T19:26:15Z"
+    "start": "2026-12-14T20:39:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-986"
+    ],
+    "delay_s": 1645,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T21:19:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-84"
+    ],
+    "delay_s": 1563,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T20:05:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -312,7 +329,7 @@
      "Florida's Tpke N",
      "FL-826 W"
     ],
-    "delay_s": 1433,
+    "delay_s": 1447,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-14T20:37:45Z"
@@ -320,12 +337,23 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-986"
+     "FL-976"
     ],
-    "delay_s": 975,
+    "delay_s": 1189,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T21:19:45Z"
+    "start": "2026-12-14T19:26:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-7",
+     "US-441 S"
+    ],
+    "delay_s": 905,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T20:45:15Z"
    },
    {
     "county": "Broward",
@@ -357,7 +385,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-12-06T16:17:15Z"
+    "start": "2026-12-06T16:07:45Z"
    },
    {
     "county": "Broward",
@@ -367,7 +395,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-12-06T16:07:45Z"
+    "start": "2026-12-06T16:17:15Z"
    },
    {
     "county": "Broward",
@@ -388,16 +416,6 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-01-12T19:06:35Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-827"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
-    "start": "2026-12-14T19:20:45Z"
    },
    {
     "county": "Broward",
@@ -484,94 +502,84 @@
    {
     "county": "Broward",
     "roads": [
-     "FL-84"
+     "FL-7",
+     "US-441 N"
     ],
-    "delay_s": 851,
+    "delay_s": 742,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T20:05:15Z"
+    "start": "2026-12-14T20:40:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-860"
+     "FL-823"
     ],
-    "delay_s": 834,
+    "delay_s": 710,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2026-12-14T20:50:15Z"
+    "start": "2026-12-14T19:57:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-9"
+    ],
+    "delay_s": 699,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T19:48:15Z"
    },
    {
     "county": "Broward",
     "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 681,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T20:30:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 622,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T21:33:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-9"
+    ],
+    "delay_s": 609,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T20:59:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
      "I-95 N"
     ],
-    "delay_s": 792,
+    "delay_s": 606,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2026-12-14T19:31:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-816"
-    ],
-    "delay_s": 785,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T20:37:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-7",
-     "US-441 S"
-    ],
-    "delay_s": 761,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T20:45:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-860"
-    ],
-    "delay_s": 700,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T21:26:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "I-95 N"
-    ],
-    "delay_s": 665,
-    "magnitude": 3,
-    "description": "Stationary traffic",
     "start": "2026-12-14T18:50:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-838"
-    ],
-    "delay_s": 657,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2026-12-14T21:39:15Z"
    }
   ],
-  "incident_count": 653,
-  "named_count": 225,
-  "major_count": 31,
+  "incident_count": 652,
+  "named_count": 216,
+  "major_count": 30,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-14T16:45:37-05:00",
+  "fetched_at": "2026-12-14T17:00:41-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -612,7 +620,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-14T16:45:37-05:00",
+  "fetched_at": "2026-12-14T17:00:41-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -620,7 +628,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-14T16:45:37-05:00",
+  "fetched_at": "2026-12-14T17:00:41-05:00",
   "florida": "$3.3041",
   "national": "$3.4171",
   "diesel": "$5.1631",
@@ -629,7 +637,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-14T16:45:38-05:00",
+  "fetched_at": "2026-12-14T17:00:42-05:00",
   "streams": {
    "local": [
     {
@@ -738,6 +746,22 @@
   ],
   "local": [
    {
+    "title": "Father of girl comatose after Aventura near-drowning helps others dealing with similar pain",
+    "url": "https://www.local10.com/news/local/2026/12/14/father-of-girl-comatose-after-aventura-near-drowning-helps-others-dealing-with-similar-pain/",
+    "published": "Mon, 14 Dec 2026 21:54:28 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "G20 protesters in Pooh costumes mock China’s Xi as advocates raise global grievances in Doral",
+    "url": "https://www.local10.com/news/local/2026/12/14/g20-protesters-in-pooh-costumes-mock-chinas-xi-as-advocates-raise-global-grievances-in-doral/",
+    "published": "Mon, 14 Dec 2026 21:46:21 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
     "title": "6 hurt, 3 seriously, after fiery multi-car crash on I-95 in Fort Lauderdale",
     "url": "https://www.local10.com/news/local/2026/12/14/6-hurt-3-seriously-after-fiery-multi-car-crash-on-i-95-in-fort-lauderdale/",
     "published": "Mon, 14 Dec 2026 21:09:09 +0000",
@@ -786,22 +810,6 @@
     "media_type": null
    },
    {
-    "title": "Downtown Miami residents navigate traffic headaches, heightened security as G20 summit gets underway",
-    "url": "https://www.local10.com/news/local/2026/12/14/frustrating-but-understandable-miami-residents-react-to-g20-summit-security-measures/",
-    "published": "Mon, 14 Dec 2026 11:41:04 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
-   },
-   {
-    "title": "Murder suspect Daisy Link, known for TGK pregnancy, now accused of spitting in jailer’s face",
-    "url": "https://www.local10.com/news/local/2026/12/14/murder-suspect-daisy-link-known-for-tgk-pregnancy-now-accused-of-spitting-in-jailers-face/",
-    "published": "Mon, 14 Dec 2026 15:31:29 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": "https://www.local10.com/resizer/v2/ZNHJG22ISNFCLPVDS5RLGOVTM4.jpg?auth=a8e4a34b3c2189b17f7316b4031dd47c234303590951b6e712783d3126814d8f&smart=true&width=1200&height=900",
-    "media_type": "image"
-   },
-   {
     "title": "Downtown Miami commuters face roadblocks, security checkpoints due to G20 summit",
     "url": "https://wsvn.com/news/local/miami-dade/miami-commuters-g20-security/",
     "published": "Mon, 14 Dec 2026 13:28:51 +0000",
@@ -834,6 +842,22 @@
     "media_type": "video"
    },
    {
+    "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+    "url": "https://wsvn.com/news/us-world/us-vietnam-trade-deal-boeing/",
+    "published": "Mon, 14 Dec 2026 21:50:38 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/121426-Trump-Vietnam-Trade-Deal.png",
+    "media_type": "image"
+   },
+   {
+    "title": "Drivers heed advice to avoid Turnpike as northbound closure for G20 summit takes effect",
+    "url": "https://wsvn.com/news/local/miami-dade/florida-turnpike-closed-g20/",
+    "published": "Mon, 14 Dec 2026 21:42:19 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/aa345a5d-8948-4a34-b1c6-ee100d0d0bbb/36840cd1-3ebb-4a16-acd2-695df0deac4b/main.mp4?fastly_token=NmIyMGJiNzVfOThmYzVjM2Q3MTJlODhmODA0N2ZjM2U0MmE5NDc4MzhmOTA3YmZmMmY5MTBjNzU0MGMzYzEwMjRmYzc4NDEwNl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9hYTM0NWE1ZC04OTQ4LTRhMzQtYjFjNi1lZTEwMGQwZDBiYmIvMzY4NDBjZDEtM2ViYi00YTE2LWFjZDItNjk1ZGYwZGVhYzRiL21haW4ubXA0",
+    "media_type": "video"
+   },
+   {
     "title": "Miami-Dade set to host College Football Playoff National Championship Game for 3rd time in 2030",
     "url": "https://wsvn.com/sports/college/miami-hosts-2030-cfp-championship/",
     "published": "Mon, 14 Dec 2026 17:22:18 +0000",
@@ -848,37 +872,21 @@
     "feed": "https://wsvn.com/news/local/feed/",
     "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/a43df908-33d9-4636-b9fd-32a395e1ca72/aa4ff123-c980-4fa1-b408-66f637032cf3/main.mp4?fastly_token=NmIyMDllMmVfY2EyZGVhOGI5MDRlZjRiMDJlODgwMGM3Njg3OWY0MDQ3YTYwYjY1ZGIyNzJkNDgwN2M5NDZlMTI5NzY2NzU1Yl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9hNDNkZjkwOC0zM2Q5LTQ2MzYtYjlmZC0zMmEzOTVlMWNhNzIvYWE0ZmYxMjMtYzk4MC00ZmExLWI0MDgtNjZmNjM3MDMyY2YzL21haW4ubXA0",
     "media_type": "video"
-   },
-   {
-    "title": "G20 Summit 2026: Full list of road closures, traffic restrictions and detours across Miami-Dade County",
-    "url": "https://wsvn.com/news/local/miami-dade/g20-summit-traffic-restrictions/",
-    "published": "Mon, 14 Dec 2026 16:49:34 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/b8d857e6-7b42-43b3-b377-7a8418f8277b/87ab99a7-6032-4355-9ee5-b2d17adaccfa/main.mp4?fastly_token=NmIyMDgyMWRfOTRmOTU0YmE1NmY4NTBiZTM5MzFhZjRjNWRmYmIwMjQ2NGViMWU0ZDYxZDU0MDEwOWE4ZjhmNzc5Nzc5YjJkZl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9iOGQ4NTdlNi03YjQyLTQzYjMtYjM3Ny03YTg0MThmODI3N2IvODdhYjk5YTctNjAzMi00MzU1LTllZTUtYjJkMTdhZGFjY2ZhL21haW4ubXA0",
-    "media_type": "video"
-   },
-   {
-    "title": "G20 supporters and opponents gather at First Amendment zone in Doral as summit gets underway",
-    "url": "https://wsvn.com/news/local/miami-dade/g20-summit-protestors-doral/",
-    "published": "Mon, 14 Dec 2026 16:05:59 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/a3ae0efa-cbb1-4111-8848-5fdbd473d9d0/c81b74c7-ffa1-42a8-b8fc-8fe1e0106f74/main.mp4?fastly_token=NmIyMDg2ODhfZjg2MzUzOTA5NDE2NTY5YmQwZTdkOGI1OWNkNjgyZGU3OTg5MzlkOGQxYWYxMmIyNmJmMmM0YmU1NGU1OWIzZl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9hM2FlMGVmYS1jYmIxLTQxMTEtODg0OC01ZmRiZDQ3M2Q5ZDAvYzgxYjc0YzctZmZhMS00MmE4LWI4ZmMtOGZlMWUwMTA2Zjc0L21haW4ubXA0",
-    "media_type": "video"
    }
   ],
   "colombia": [
    {
-    "title": "Masacre en Padilla, Cauca: el asesinato de un conductor, detonante de la tragedia que involucra a banda ‘los Chamizos’ y al frente ‘Dagoberto Ramos’",
+    "title": "Masacre en Padilla, Cauca: el asesinato de un conductor, detonante de la tragedia que involucra a banda ‘los Chamizos’ y disidencia ‘Dagoberto Ramos’",
     "url": "https://www.eltiempo.com/colombia/cali/masacre-en-padilla-cauca-el-asesinato-de-un-conductor-detonante-de-la-tragedia-que-involucra-a-banda-los-chamizos-y-al-frente-dagoberto-ramos-3609320",
-    "published": "2026-12-14T16:36:22-05:00",
+    "published": "2026-12-14T16:42:57-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/14/6b2016a5a1b00.jpeg",
     "media_type": "image"
    },
    {
-    "title": "Hasta 36 capturas acumulaban algunos de los 89 extranjeros expulsados tras operativos en Medellín y el Valle de Aburrá",
+    "title": "Tenían hasta 36 capturas y antecedentes por homicidio y extorsión: expulsan de Medellín y el Valle de Aburrá a 89 extranjeros",
     "url": "https://www.eltiempo.com/colombia/medellin/hasta-36-capturas-acumulaban-algunos-de-los-89-extranjeros-expulsados-tras-operativos-en-medellin-y-el-valle-de-aburra-3609316",
-    "published": "2026-12-14T16:14:42-05:00",
+    "published": "2026-12-14T16:48:53-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/14/6b205aa6d270b.jpeg",
     "media_type": "image"
@@ -1002,7 +1010,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-14T16:45:39-05:00",
+  "fetched_at": "2026-12-14T17:00:43-05:00",
   "items": [],
   "scanned": 7,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -1010,7 +1018,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (215) + USGS (16)",
-  "fetched_at": "2026-12-14T16:45:42-05:00",
+  "fetched_at": "2026-12-14T17:00:45-05:00",
   "events": [
    {
     "lat": 59.4069,
@@ -2481,16 +2489,42 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-14T16:45:42-05:00",
+  "fetched_at": "2026-12-14T17:00:45-05:00",
   "countries": [
+   {
+    "iso": "CHN",
+    "name": "China",
+    "stories": [
+     {
+      "title": "G20 protesters in Pooh costumes mock China’s Xi as advocates raise global grievances in Doral",
+      "url": "https://www.local10.com/news/local/2026/12/14/g20-protesters-in-pooh-costumes-mock-chinas-xi-as-advocates-raise-global-grievances-in-doral/",
+      "published": "Mon, 14 Dec 2026 21:46:21 +0000",
+      "section": "local"
+     },
+     {
+      "title": "Demonstrators protest China, Cuba near G20; others push global causes, celebrate their countries",
+      "url": "https://www.local10.com/news/local/2026/12/14/demonstrators-protest-china-cuba-near-g20-others-push-global-causes-celebrate-their-countries/",
+      "published": "Mon, 14 Dec 2026 17:23:28 +0000",
+      "section": "local"
+     },
+     {
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "published": "Mon, 14 Dec 2026 01:46:24 -0500",
+      "section": "world"
+     }
+    ],
+    "count": 3,
+    "issue": "G20 protesters in Pooh costumes mock China’s Xi as advocates raise global grievances in Doral"
+   },
    {
     "iso": "COL",
     "name": "Colombia",
     "stories": [
      {
-      "title": "Hasta 36 capturas acumulaban algunos de los 89 extranjeros expulsados tras operativos en Medellín y el Valle de Aburrá",
+      "title": "Tenían hasta 36 capturas y antecedentes por homicidio y extorsión: expulsan de Medellín y el Valle de Aburrá a 89 extranjeros",
       "url": "https://www.eltiempo.com/colombia/medellin/hasta-36-capturas-acumulaban-algunos-de-los-89-extranjeros-expulsados-tras-operativos-en-medellin-y-el-valle-de-aburra-3609316",
-      "published": "2026-12-14T16:14:42-05:00",
+      "published": "2026-12-14T16:48:53-05:00",
       "section": "colombia"
      },
      {
@@ -2507,27 +2541,7 @@
      }
     ],
     "count": 3,
-    "issue": "Hasta 36 capturas acumulaban algunos de los 89 extranjeros expulsados tras operativos en Medellín y el Valle de Aburrá"
-   },
-   {
-    "iso": "CHN",
-    "name": "China",
-    "stories": [
-     {
-      "title": "Demonstrators protest China, Cuba near G20; others push global causes, celebrate their countries",
-      "url": "https://www.local10.com/news/local/2026/12/14/demonstrators-protest-china-cuba-near-g20-others-push-global-causes-celebrate-their-countries/",
-      "published": "Mon, 14 Dec 2026 17:23:28 +0000",
-      "section": "local"
-     },
-     {
-      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-      "published": "Mon, 14 Dec 2026 01:46:24 -0500",
-      "section": "world"
-     }
-    ],
-    "count": 2,
-    "issue": "Demonstrators protest China, Cuba near G20; others push global causes, celebrate their countries"
+    "issue": "Tenían hasta 36 capturas y antecedentes por homicidio y extorsión: expulsan de Medellín y el Valle de Aburrá a 89 extranjeros"
    },
    {
     "iso": "CUB",
@@ -2632,10 +2646,24 @@
     ],
     "count": 1,
     "issue": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook"
+   },
+   {
+    "iso": "VNM",
+    "name": "Vietnam",
+    "stories": [
+     {
+      "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+      "url": "https://wsvn.com/news/us-world/us-vietnam-trade-deal-boeing/",
+      "published": "Mon, 14 Dec 2026 21:50:38 +0000",
+      "section": "local"
+     }
+    ],
+    "count": 1,
+    "issue": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods"
    }
   ],
   "headlines_scanned": 32,
-  "countries_matched": 9,
+  "countries_matched": 10,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
  "failures": [],
