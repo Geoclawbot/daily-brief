@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-14T05:15:24-05:00",
- "generated_at_utc": "2026-12-14T10:15:24+00:00",
+ "generated_at": "2026-12-14T05:30:19-05:00",
+ "generated_at_utc": "2026-12-14T10:30:19+00:00",
  "weekday": "Monday",
  "date_label": "Monday, December 14",
  "is_weekend": false,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-14T05:15:24-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-14T05:30:19-05:00",
+  "curve": [
+   {
+    "time": "2026-12-14T05:00",
+    "hour": 5,
+    "temp": 76.2,
+    "feels": 80.8,
+    "humidity": 86,
+    "pop": 3
+   },
+   {
+    "time": "2026-12-14T06:00",
+    "hour": 6,
+    "temp": 75.8,
+    "feels": 79.8,
+    "humidity": 88,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-14T07:00",
+    "hour": 7,
+    "temp": 75.8,
+    "feels": 79.7,
+    "humidity": 88,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-14T08:00",
+    "hour": 8,
+    "temp": 76.9,
+    "feels": 80.9,
+    "humidity": 87,
+    "pop": 4
+   },
+   {
+    "time": "2026-12-14T09:00",
+    "hour": 9,
+    "temp": 78.0,
+    "feels": 82.8,
+    "humidity": 85,
+    "pop": 5
+   },
+   {
+    "time": "2026-12-14T10:00",
+    "hour": 10,
+    "temp": 79.3,
+    "feels": 84.3,
+    "humidity": 86,
+    "pop": 7
+   },
+   {
+    "time": "2026-12-14T11:00",
+    "hour": 11,
+    "temp": 78.8,
+    "feels": 84.5,
+    "humidity": 89,
+    "pop": 17
+   },
+   {
+    "time": "2026-12-14T12:00",
+    "hour": 12,
+    "temp": 81.7,
+    "feels": 86.0,
+    "humidity": 81,
+    "pop": 8
+   },
+   {
+    "time": "2026-12-14T13:00",
+    "hour": 13,
+    "temp": 82.5,
+    "feels": 86.2,
+    "humidity": 75,
+    "pop": 5
+   },
+   {
+    "time": "2026-12-14T14:00",
+    "hour": 14,
+    "temp": 82.5,
+    "feels": 86.2,
+    "humidity": 75,
+    "pop": 3
+   },
+   {
+    "time": "2026-12-14T15:00",
+    "hour": 15,
+    "temp": 82.2,
+    "feels": 85.7,
+    "humidity": 75,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-14T16:00",
+    "hour": 16,
+    "temp": 81.2,
+    "feels": 84.8,
+    "humidity": 76,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-14T17:00",
+    "hour": 17,
+    "temp": 78.9,
+    "feels": 83.6,
+    "humidity": 81,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-14T18:00",
+    "hour": 18,
+    "temp": 76.7,
+    "feels": 82.6,
+    "humidity": 87,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-14T19:00",
+    "hour": 19,
+    "temp": 75.9,
+    "feels": 82.8,
+    "humidity": 90,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-14T20:00",
+    "hour": 20,
+    "temp": 75.6,
+    "feels": 81.6,
+    "humidity": 90,
+    "pop": 10
+   },
+   {
+    "time": "2026-12-14T21:00",
+    "hour": 21,
+    "temp": 75.9,
+    "feels": 81.7,
+    "humidity": 89,
+    "pop": 10
+   }
+  ],
+  "current": {
+   "temp": 75.9,
+   "feels": 80.1,
+   "humidity": 87,
+   "wind_mph": 11.1,
+   "wind_dir": 141,
+   "observed_at": "2026-12-14T05:30"
+  },
+  "today": {
+   "high": 82.7,
+   "low": 74.9,
+   "feels_max": 86.2,
+   "pop_max": 34
+  },
+  "peak_feels": 86.2,
+  "peak_hour": 13
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-14T05:15:25-05:00",
+  "fetched_at": "2026-12-14T05:30:20-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-14T05:15:25-05:00",
+  "fetched_at": "2026-12-14T05:30:21-05:00",
   "aqi": 39,
   "category": "Good",
   "pm25": 3.9,
@@ -32,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-14T05:15:26-05:00",
+  "fetched_at": "2026-12-14T05:30:23-05:00",
   "route_shown": true,
   "leg": "Home → Jackson Memorial",
   "direction": "outbound",
@@ -44,6 +197,12 @@
   "toll_free": true,
   "alternates": [
    {
+    "miles": 24.7,
+    "minutes": 32,
+    "toll": true,
+    "saves": 3
+   },
+   {
     "miles": 20.7,
     "minutes": 33,
     "toll": true,
@@ -51,15 +210,9 @@
    },
    {
     "miles": 27.1,
-    "minutes": 33,
+    "minutes": 34,
     "toll": true,
-    "saves": 2
-   },
-   {
-    "miles": 24.7,
-    "minutes": 33,
-    "toll": true,
-    "saves": 2
+    "saves": 1
    },
    {
     "miles": 23.8,
@@ -78,7 +231,7 @@
    },
    {
     "miles": 26.0,
-    "minutes": 44,
+    "minutes": 43,
     "delay_minutes": 0
    },
    {
@@ -107,16 +260,6 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-12-06T16:17:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-827"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Roadworks",
     "start": "2026-12-06T16:07:45Z"
    },
    {
@@ -127,7 +270,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-12-06T16:17:45Z"
    },
    {
     "county": "Broward",
@@ -138,6 +281,16 @@
     "magnitude": 4,
     "description": "Closed; Roadworks",
     "start": "2026-01-12T19:06:35Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-827"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Closed; Roadworks",
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -172,24 +325,33 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-7",
-     "FL-9",
-     "US-441 S"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-12-14T09:40:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
      "FL-934"
     ],
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed",
     "start": "2026-08-02T04:33:30Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-934"
+    ],
+    "delay_s": 237,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2026-12-14T10:18:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "Florida's Tpke N",
+     "FL-821 N"
+    ],
+    "delay_s": 51,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2026-12-14T10:28:45Z"
    },
    {
     "county": "Broward",
@@ -326,7 +488,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed",
-    "start": "2026-11-17T21:18:06Z"
+    "start": "2026-11-19T23:08:03Z"
    },
    {
     "county": "Broward",
@@ -334,7 +496,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed",
-    "start": "2026-11-19T23:08:03Z"
+    "start": "2026-11-17T21:18:06Z"
    },
    {
     "county": "Broward",
@@ -367,25 +529,17 @@
     "magnitude": 4,
     "description": "Closed",
     "start": "2026-09-29T21:05:50Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-09-29T21:06:29Z"
    }
   ],
-  "incident_count": 232,
-  "named_count": 16,
-  "major_count": 9,
+  "incident_count": 235,
+  "named_count": 17,
+  "major_count": 8,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-14T05:15:27-05:00",
+  "fetched_at": "2026-12-14T05:30:24-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -420,17 +574,13 @@
     "text": "826/Palmetto Expressway off-ramp will be reduced from two to one lane."
    }
   ],
-  "fl511_all": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM"
-  ],
-  "fl511_local": [
-   "Southeast | Broward, Indian River, Martin, Monroe, Miami-Dade, Palm Beach, St. Lucie | TRAFFIC ALERT: G20 SUMMIT: NATIONAL SPECIAL SECURITY EVENT | Major closures in South FL on Turnpike and Southern Blvd/President Donald J. Trump Hwy. Expect heavy delays in the area | More info: floridasturnpike.com/g20 | Dec 4 2026, 6:12 AM"
-  ]
+  "fl511_all": [],
+  "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-14T05:15:27-05:00",
+  "fetched_at": "2026-12-14T05:30:24-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -438,7 +588,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-14T05:15:27-05:00",
+  "fetched_at": "2026-12-14T05:30:24-05:00",
   "florida": "$3.3041",
   "national": "$3.4171",
   "diesel": "$5.1631",
@@ -447,7 +597,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-14T05:15:28-05:00",
+  "fetched_at": "2026-12-14T05:30:25-05:00",
   "streams": {
    "local": [
     {
@@ -752,7 +902,7 @@
   ],
   "world": [
    {
-    "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+    "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
     "published": "Mon, 14 Dec 2026 01:46:24 -0500",
     "feed": "https://feeds.npr.org/1004/rss.xml",
@@ -820,16 +970,29 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-14T05:15:28-05:00",
+  "fetched_at": "2026-12-14T05:30:26-05:00",
   "items": [],
   "scanned": 5,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (195) + USGS (19)",
-  "fetched_at": "2026-12-14T05:15:32-05:00",
+  "source": "GDACS (195) + USGS (20)",
+  "fetched_at": "2026-12-14T05:30:29-05:00",
   "events": [
+   {
+    "lat": 59.4069,
+    "lon": 163.8266,
+    "kind": "earthquake",
+    "level": "orange",
+    "title": "M5.7 — 46 km ENE of Ossora, Russia",
+    "place": "46 km ENE of Ossora, Russia",
+    "severity": "M5.7",
+    "mag": 5.7,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63y",
+    "when": 1797242903499,
+    "source": "USGS"
+   },
    {
     "lat": 8.791,
     "lon": 30.392,
@@ -2276,24 +2439,12 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034396",
     "when": "Fri, 11 Dec 2026 16:10:28 GMT",
     "source": "GDACS"
-   },
-   {
-    "lat": 10.020472368535904,
-    "lon": -0.5728924853807719,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Ghana",
-    "place": "Ghana",
-    "severity": "Green impact for forestfire in 5318 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034453",
-    "when": "Mon, 14 Dec 2026 00:48:38 GMT",
-    "source": "GDACS"
    }
   ],
-  "event_count": 214,
+  "event_count": 215,
   "counts": {
    "red": 0,
-   "orange": 4,
+   "orange": 5,
    "green": 210
   },
   "failed_sources": [],
@@ -2302,7 +2453,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-14T05:15:32-05:00",
+  "fetched_at": "2026-12-14T05:30:29-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2335,14 +2486,14 @@
     "name": "China",
     "stories": [
      {
-      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+      "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
       "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
       "published": "Mon, 14 Dec 2026 01:46:24 -0500",
       "section": "world"
      }
     ],
     "count": 1,
-    "issue": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures"
+    "issue": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures"
    },
    {
     "iso": "HTI",
@@ -2405,8 +2556,6 @@
   "countries_matched": 6,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
