@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T23:45:31-05:00",
- "generated_at_utc": "2026-12-15T04:45:31+00:00",
+ "generated_at": "2026-12-14T23:49:45-05:00",
+ "generated_at_utc": "2026-12-15T04:49:45+00:00",
  "weekday": "Monday",
  "date_label": "Monday, December 14",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-14T23:45:31-05:00",
+  "fetched_at": "2026-12-14T23:49:45-05:00",
   "curve": [
    {
     "time": "2026-12-14T05:00",
@@ -166,7 +166,7 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-14T23:45:32-05:00",
+  "fetched_at": "2026-12-14T23:49:45-05:00",
   "alerts": [
    {
     "event": "Tornado Watch",
@@ -183,7 +183,7 @@
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-14T23:45:32-05:00",
+  "fetched_at": "2026-12-14T23:49:46-05:00",
   "aqi": 35,
   "category": "Good",
   "pm25": 5.6,
@@ -195,7 +195,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-14T23:45:32-05:00",
+  "fetched_at": "2026-12-14T23:49:46-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -249,7 +249,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:06:35Z"
+    "start": "2026-01-12T19:05:30Z"
    },
    {
     "county": "Broward",
@@ -259,7 +259,7 @@
     "delay_s": null,
     "magnitude": 4,
     "description": "Closed; Roadworks",
-    "start": "2026-01-12T19:05:30Z"
+    "start": "2026-01-12T19:06:35Z"
    },
    {
     "county": "Broward",
@@ -341,18 +341,33 @@
      "Everglades Pkwy E",
      "Alligator Aly E"
     ],
-    "delay_s": 73,
+    "delay_s": 148,
     "magnitude": 1,
-    "description": "Heavy rain; Slow traffic",
+    "description": "Slow traffic",
     "start": "2026-12-15T04:32:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-84 W",
-     "I-75 N"
+     "I-75 N",
+     "Alligator Aly W",
+     "Everglades Pkwy W"
     ],
-    "delay_s": 67,
+    "delay_s": 61,
+    "magnitude": 1,
+    "description": "Heavy traffic",
+    "start": "2026-12-15T04:42:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-84 W",
+     "I-75 N",
+     "Alligator Aly W",
+     "Everglades Pkwy W"
+    ],
+    "delay_s": 49,
     "magnitude": 1,
     "description": "Slow traffic",
     "start": "2026-12-15T04:42:45Z"
@@ -365,10 +380,20 @@
      "Everglades Pkwy E",
      "Alligator Aly E"
     ],
-    "delay_s": 26,
+    "delay_s": 28,
     "magnitude": 1,
-    "description": "Heavy rain; Heavy traffic",
+    "description": "Heavy traffic",
     "start": "2026-12-15T04:32:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 26,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2026-12-15T04:47:15Z"
    },
    {
     "county": "Broward",
@@ -480,33 +505,17 @@
     "magnitude": 4,
     "description": "Closed; Police activity ongoing",
     "start": "2026-12-15T03:17:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-18T16:19:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-18T15:48:15Z"
    }
   ],
-  "incident_count": 291,
-  "named_count": 22,
+  "incident_count": 295,
+  "named_count": 24,
   "major_count": 13,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-14T23:45:33-05:00",
+  "fetched_at": "2026-12-14T23:49:46-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -547,7 +556,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-14T23:45:33-05:00",
+  "fetched_at": "2026-12-14T23:49:47-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -555,7 +564,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-14T23:45:33-05:00",
+  "fetched_at": "2026-12-14T23:49:47-05:00",
   "florida": "$3.3041",
   "national": "$3.4171",
   "diesel": "$5.1631",
@@ -564,7 +573,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-14T23:45:34-05:00",
+  "fetched_at": "2026-12-14T23:49:48-05:00",
   "streams": {
    "local": [
     {
@@ -673,14 +682,6 @@
   ],
   "local": [
    {
-    "title": "Tornado watch in effect for South Florida",
-    "url": "https://www.local10.com/news/local/2026/12/14/tornado-watch-in-effect-for-south-florida/",
-    "published": "Tue, 15 Dec 2026 04:36:26 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": "https://www.local10.com/resizer/v2/DJ3GJPC35RBMJPOYO4PGS7ZSUY.png?auth=ffa35114f31b4382facd5a987303843bd506c131aa24ecf4d2a6d0ca14de273d&smart=true&width=1200&height=900",
-    "media_type": "image"
-   },
-   {
     "title": "Downtown Miami residents navigate traffic headaches, heightened security as G20 summit gets underway",
     "url": "https://www.local10.com/news/local/2026/12/14/frustrating-but-understandable-miami-residents-react-to-g20-summit-security-measures/",
     "published": "Mon, 14 Dec 2026 11:41:04 +0000",
@@ -735,6 +736,14 @@
     "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
     "media": null,
     "media_type": null
+   },
+   {
+    "title": "Sailboat strikes power lines, becomes lodged against Seven Mile Bridge in Florida Keys",
+    "url": "https://www.local10.com/news/local/2026/12/14/sailboat-strikes-power-lines-becomes-lodged-against-seven-mile-bridge-in-florida-keys/",
+    "published": "Mon, 14 Dec 2026 19:50:40 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": "https://www.local10.com/resizer/v2/IQIAQX5DRZDBTP5HBELQSCUWBI.jpg?auth=6572e8e51e7812d1a66744185bff84a05c866b453ea23a268e3c84eb645ed6ff&smart=true&width=1200&height=900",
+    "media_type": "image"
    },
    {
     "title": "Tornado warning issued for parts of Northern Miami-Dade County",
@@ -937,7 +946,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-14T23:45:35-05:00",
+  "fetched_at": "2026-12-14T23:49:48-05:00",
   "items": [],
   "scanned": 7,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -945,7 +954,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (187) + USGS (17)",
-  "fetched_at": "2026-12-14T23:45:39-05:00",
+  "fetched_at": "2026-12-14T23:49:50-05:00",
   "events": [
    {
     "lat": 59.4069,
@@ -2417,7 +2426,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-14T23:45:39-05:00",
+  "fetched_at": "2026-12-14T23:49:50-05:00",
   "countries": [
    {
     "iso": "CHN",
