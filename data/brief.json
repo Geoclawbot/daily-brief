@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T00:00:45-05:00",
- "generated_at_utc": "2026-12-15T05:00:45+00:00",
+ "generated_at": "2026-12-15T00:15:35-05:00",
+ "generated_at_utc": "2026-12-15T05:15:35+00:00",
  "weekday": "Tuesday",
  "date_label": "Tuesday, December 15",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-15T00:00:45-05:00",
+  "fetched_at": "2026-12-15T00:15:35-05:00",
   "curve": [
    {
     "time": "2026-12-15T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 78.0,
-   "feels": 84.8,
+   "temp": 78.5,
+   "feels": 86.9,
    "humidity": 90,
-   "wind_mph": 9.4,
-   "wind_dir": 177,
-   "observed_at": "2026-12-15T00:00"
+   "wind_mph": 6.1,
+   "wind_dir": 162,
+   "observed_at": "2026-12-15T00:15"
   },
   "today": {
    "high": 81.9,
@@ -166,7 +166,7 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-15T00:00:49-05:00",
+  "fetched_at": "2026-12-15T00:15:36-05:00",
   "alerts": [
    {
     "event": "Tornado Watch",
@@ -183,7 +183,7 @@
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-15T00:00:50-05:00",
+  "fetched_at": "2026-12-15T00:15:36-05:00",
   "aqi": 34,
   "category": "Good",
   "pm25": 6.0,
@@ -195,7 +195,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-15T00:00:50-05:00",
+  "fetched_at": "2026-12-15T00:15:37-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -324,14 +324,46 @@
     "start": "2026-08-02T04:33:30Z"
    },
    {
-    "county": "Broward",
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 S",
+     "FL-5"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Bridge closed",
+    "start": "2026-12-15T05:12:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 N",
+     "FL-5"
+    ],
+    "delay_s": null,
+    "magnitude": 4,
+    "description": "Bridge closed",
+    "start": "2026-12-15T05:14:15Z"
+   },
+   {
+    "county": "Miami-Dade",
     "roads": [
      "I-95 S"
     ],
-    "delay_s": 346,
+    "delay_s": 338,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2026-12-15T04:47:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-869 S"
+    ],
+    "delay_s": 62,
+    "magnitude": 1,
+    "description": "Heavy traffic",
+    "start": "2026-12-15T05:11:15Z"
    },
    {
     "county": "Broward",
@@ -459,41 +491,17 @@
     "magnitude": 4,
     "description": "Closed",
     "start": "2026-11-18T16:19:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-11-18T15:48:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-12-14T13:57:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed; Major event",
-    "start": "2026-12-15T04:48:45Z"
    }
   ],
-  "incident_count": 295,
-  "named_count": 19,
-  "major_count": 12,
+  "incident_count": 297,
+  "named_count": 22,
+  "major_count": 14,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-15T00:00:50-05:00",
+  "fetched_at": "2026-12-15T00:15:37-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -534,7 +542,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-15T00:00:50-05:00",
+  "fetched_at": "2026-12-15T00:15:38-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -542,7 +550,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-15T00:00:51-05:00",
+  "fetched_at": "2026-12-15T00:15:38-05:00",
   "florida": "$3.3041",
   "national": "$3.4171",
   "diesel": "$5.1631",
@@ -551,7 +559,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-15T00:00:51-05:00",
+  "fetched_at": "2026-12-15T00:15:38-05:00",
   "streams": {
    "local": [
     {
@@ -659,6 +667,70 @@
    }
   ],
   "local": [
+   {
+    "title": "Downtown Miami residents navigate traffic headaches, heightened security as G20 summit gets underway",
+    "url": "https://www.local10.com/news/local/2026/12/14/frustrating-but-understandable-miami-residents-react-to-g20-summit-security-measures/",
+    "published": "Mon, 14 Dec 2026 11:41:04 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "Trump hosts world leaders, tech CEOs for lavish dinner at Mar-a-Lago",
+    "url": "https://www.local10.com/news/local/2026/12/14/trump-hosts-world-leaders-tech-ceos-for-lavish-dinner-at-mar-a-lago/",
+    "published": "Mon, 14 Dec 2026 22:27:39 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "G20 in Doral: Zelenskyy’s absence looms large as leaders talk AI, trade",
+    "url": "https://www.local10.com/news/local/2026/12/14/g20-in-doral-zelenskyys-absence-looms-large-as-leaders-talk-ai-trade/",
+    "published": "Mon, 14 Dec 2026 23:57:59 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "Father of girl comatose after Aventura near-drowning helps others dealing with similar pain",
+    "url": "https://www.local10.com/news/local/2026/12/14/father-of-girl-comatose-after-aventura-near-drowning-helps-others-dealing-with-similar-pain/",
+    "published": "Mon, 14 Dec 2026 21:54:28 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "G20 protesters in Pooh costumes mock China’s Xi as advocates raise global grievances in Doral",
+    "url": "https://www.local10.com/news/local/2026/12/14/g20-protesters-in-pooh-costumes-mock-chinas-xi-as-advocates-raise-global-grievances-in-doral/",
+    "published": "Mon, 14 Dec 2026 21:46:21 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "Melania Trump hosts G20 spouses, announces nuclear education initiative at Miami’s famed Vizcaya",
+    "url": "https://www.local10.com/news/local/2026/12/14/melania-trump-hosts-g20-spouses-announces-nuclear-education-initiative-at-miamis-famed-vizcaya/",
+    "published": "Mon, 14 Dec 2026 22:33:50 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "6 hurt, 3 seriously, after fiery multi-car crash on I-95 in Fort Lauderdale",
+    "url": "https://www.local10.com/news/local/2026/12/14/6-hurt-3-seriously-after-fiery-multi-car-crash-on-i-95-in-fort-lauderdale/",
+    "published": "Mon, 14 Dec 2026 21:09:09 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "Sailboat strikes power lines, becomes lodged against Seven Mile Bridge in Florida Keys",
+    "url": "https://www.local10.com/news/local/2026/12/14/sailboat-strikes-power-lines-becomes-lodged-against-seven-mile-bridge-in-florida-keys/",
+    "published": "Mon, 14 Dec 2026 19:50:40 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": "https://www.local10.com/resizer/v2/IQIAQX5DRZDBTP5HBELQSCUWBI.jpg?auth=6572e8e51e7812d1a66744185bff84a05c866b453ea23a268e3c84eb645ed6ff&smart=true&width=1200&height=900",
+    "media_type": "image"
+   },
    {
     "title": "Tornado warning issued for parts of Northern Miami-Dade County",
     "url": "https://wsvn.com/news/local/miami-dade/tornado-warning-issued-for-parts-of-northern-miami-dade-county/",
@@ -860,15 +932,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-15T00:00:51-05:00",
+  "fetched_at": "2026-12-15T00:15:39-05:00",
   "items": [],
-  "scanned": 0,
+  "scanned": 7,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
   "source": "GDACS (187) + USGS (16)",
-  "fetched_at": "2026-12-15T00:00:55-05:00",
+  "fetched_at": "2026-12-15T00:15:44-05:00",
   "events": [
    {
     "lat": 59.4069,
@@ -1859,18 +1931,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 8.666318720543392,
-    "lon": 23.790703362404034,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Central African Republic, Sudan",
-    "place": "Central African Republic, Sudan",
-    "severity": "Green impact for forestfire in 5260 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034471",
-    "when": "Tue, 15 Dec 2026 00:30:20 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": 6.338577601879675,
     "lon": 27.9651961432405,
     "kind": "wildfire",
@@ -1879,7 +1939,7 @@
     "place": "South Sudan",
     "severity": "Green impact for forestfire in 5440 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034472",
-    "when": "Tue, 15 Dec 2026 00:30:55 GMT",
+    "when": "Tue, 15 Dec 2026 05:00:50 GMT",
     "source": "GDACS"
    },
    {
@@ -1891,7 +1951,19 @@
     "place": "Ghana",
     "severity": "Green impact for forestfire in 5069 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034473",
-    "when": "Tue, 15 Dec 2026 00:36:26 GMT",
+    "when": "Tue, 15 Dec 2026 05:01:53 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 8.66558408906053,
+    "lon": 23.793326659575953,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "place": "Central African Republic, Sudan",
+    "severity": "Green impact for forestfire in 5712 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034471",
+    "when": "Tue, 15 Dec 2026 00:30:20 GMT",
     "source": "GDACS"
    },
    {
@@ -1979,13 +2051,13 @@
     "source": "GDACS"
    },
    {
-    "lat": 7.213125587316889,
-    "lon": 26.191752555254325,
+    "lat": 7.213376974678926,
+    "lon": 26.191652967328757,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in South Sudan, Central African Republic",
     "place": "South Sudan, Central African Republic",
-    "severity": "Green impact for forestfire in 6170 ha",
+    "severity": "Green impact for forestfire in 6203 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034444",
     "when": "Mon, 14 Dec 2026 00:31:21 GMT",
     "source": "GDACS"
@@ -2083,7 +2155,7 @@
     "place": "South Sudan",
     "severity": "Green impact for forestfire in 5511 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034445",
-    "when": "Tue, 15 Dec 2026 00:32:23 GMT",
+    "when": "Tue, 15 Dec 2026 04:58:46 GMT",
     "source": "GDACS"
    },
    {
@@ -2191,7 +2263,7 @@
     "place": "Australia",
     "severity": "Green impact for forestfire in 5450 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034391",
-    "when": "Tue, 15 Dec 2026 00:31:27 GMT",
+    "when": "Tue, 15 Dec 2026 04:59:37 GMT",
     "source": "GDACS"
    },
    {
@@ -2339,8 +2411,28 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-15T00:00:55-05:00",
+  "fetched_at": "2026-12-15T00:15:44-05:00",
   "countries": [
+   {
+    "iso": "CHN",
+    "name": "China",
+    "stories": [
+     {
+      "title": "G20 protesters in Pooh costumes mock China’s Xi as advocates raise global grievances in Doral",
+      "url": "https://www.local10.com/news/local/2026/12/14/g20-protesters-in-pooh-costumes-mock-chinas-xi-as-advocates-raise-global-grievances-in-doral/",
+      "published": "Mon, 14 Dec 2026 21:46:21 +0000",
+      "section": "local"
+     },
+     {
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "published": "Mon, 14 Dec 2026 01:46:24 -0500",
+      "section": "world"
+     }
+    ],
+    "count": 2,
+    "issue": "G20 protesters in Pooh costumes mock China’s Xi as advocates raise global grievances in Doral"
+   },
    {
     "iso": "BRA",
     "name": "Brazil",
@@ -2354,20 +2446,6 @@
     ],
     "count": 1,
     "issue": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94"
-   },
-   {
-    "iso": "CHN",
-    "name": "China",
-    "stories": [
-     {
-      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-      "published": "Mon, 14 Dec 2026 01:46:24 -0500",
-      "section": "world"
-     }
-    ],
-    "count": 1,
-    "issue": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search"
    },
    {
     "iso": "COL",
@@ -2454,7 +2532,7 @@
     "issue": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook"
    }
   ],
-  "headlines_scanned": 24,
+  "headlines_scanned": 32,
   "countries_matched": 8,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
