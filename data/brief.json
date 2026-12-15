@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-15T11:45:30-05:00",
- "generated_at_utc": "2026-12-15T16:45:30+00:00",
+ "generated_at": "2026-12-15T12:00:54-05:00",
+ "generated_at_utc": "2026-12-15T17:00:54+00:00",
  "weekday": "Tuesday",
  "date_label": "Tuesday, December 15",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-15T11:45:31-05:00",
+  "fetched_at": "2026-12-15T12:00:54-05:00",
   "curve": [
    {
     "time": "2026-12-15T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 74.3,
-   "feels": 80.5,
-   "humidity": 86,
-   "wind_mph": 4.6,
-   "wind_dir": 357,
-   "observed_at": "2026-12-15T11:45"
+   "temp": 74.9,
+   "feels": 81.2,
+   "humidity": 84,
+   "wind_mph": 3.6,
+   "wind_dir": 18,
+   "observed_at": "2026-12-15T12:00"
   },
   "today": {
    "high": 79.7,
@@ -166,29 +166,91 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-15T11:45:31-05:00",
+  "fetched_at": "2026-12-15T12:00:56-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-15T11:45:32-05:00",
+  "fetched_at": "2026-12-15T12:00:57-05:00",
   "aqi": 35,
   "category": "Good",
-  "pm25": 6.4,
-  "pm10": 8.8,
-  "observed": "2026-12-15T11:00",
+  "pm25": 6.0,
+  "pm10": 8.5,
+  "observed": "2026-12-15T12:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
-  "source": "TomTom Traffic",
-  "fetched_at": "2026-12-15T11:45:34-05:00",
-  "route_shown": false,
-  "leg": null,
-  "direction": null,
+  "source": "TomTom Routing + Traffic",
+  "fetched_at": "2026-12-15T12:00:59-05:00",
+  "route_shown": true,
+  "leg": "Jackson Memorial → Home",
+  "direction": "return",
+  "depart_clock": "3:30 PM",
+  "depart_at": "2026-12-15T15:30:00-05:00",
+  "miles": 20.6,
+  "minutes": 56,
+  "delay_minutes": 0,
+  "toll_free": true,
+  "alternates": [
+   {
+    "miles": 22.6,
+    "minutes": 50,
+    "toll": true,
+    "saves": 6
+   },
+   {
+    "miles": 28.6,
+    "minutes": 55,
+    "toll": true,
+    "saves": 1
+   },
+   {
+    "miles": 25.5,
+    "minutes": 55,
+    "toll": true,
+    "saves": 1
+   },
+   {
+    "miles": 21.4,
+    "minutes": 57,
+    "toll": true,
+    "saves": -1
+   }
+  ],
+  "alternates_worth_taking": [],
+  "free_alternates": [
+   {
+    "miles": 20.6,
+    "minutes": 56,
+    "delay_minutes": 0,
+    "saves": 0
+   },
+   {
+    "miles": 23.4,
+    "minutes": 63,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 23.4,
+    "minutes": 69,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 22.1,
+    "minutes": 64,
+    "delay_minutes": 0
+   }
+  ],
+  "best_free": {
+   "miles": 20.6,
+   "minutes": 56,
+   "delay_minutes": 0,
+   "saves": 0
+  },
   "incidents": [],
   "incident_count": 0,
   "named_count": 0,
@@ -198,7 +260,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-15T11:45:34-05:00",
+  "fetched_at": "2026-12-15T12:00:59-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -239,7 +301,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-15T11:45:35-05:00",
+  "fetched_at": "2026-12-15T12:01:00-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -247,7 +309,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-15T11:45:35-05:00",
+  "fetched_at": "2026-12-15T12:01:00-05:00",
   "florida": "$3.3137",
   "national": "$3.3967",
   "diesel": "$5.1570",
@@ -256,7 +318,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-15T11:45:36-05:00",
+  "fetched_at": "2026-12-15T12:01:01-05:00",
   "streams": {
    "local": [
     {
@@ -495,6 +557,14 @@
   ],
   "colombia": [
    {
+    "title": "De cobrar rescates de $19 millones a desterrar familias de dos comunas de Medellín: así cayó alias Zom, el señalado jefe de zona de Los Triana",
+    "url": "https://www.eltiempo.com/colombia/medellin/de-cobrar-rescates-de-19-millones-a-desterrar-familias-de-dos-comunas-de-medellin-asi-cayo-alias-zom-el-senalado-jefe-de-zona-de-los-triana-3609503",
+    "published": "2026-12-15T11:39:57-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/15/6b216b912de8b.jpeg",
+    "media_type": "image"
+   },
+   {
     "title": "'Inzá no es un campo de batalla': el clamor del municipio tras el atentado que dejó 63 heridos en el cierre de su feria",
     "url": "https://www.eltiempo.com/colombia/cali/inza-no-es-un-campo-de-batalla-el-clamor-del-municipio-tras-el-atentado-que-dejo-63-heridos-en-el-cierre-de-su-feria-3609481",
     "published": "2026-12-15T11:31:36-05:00",
@@ -548,14 +618,6 @@
     "published": "2026-12-15T10:06:36-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/15/6b215366604a9.png",
-    "media_type": "image"
-   },
-   {
-    "title": "Densa niebla afectó durante más de dos horas los aterrizajes en el aeropuerto José María Córdova: este es el balance de vuelos",
-    "url": "https://www.eltiempo.com/colombia/medellin/densa-niebla-afecto-durante-mas-de-dos-horas-los-aterrizajes-en-el-aeropuerto-jose-maria-cordova-este-es-el-balance-de-vuelos-3609465",
-    "published": "2026-12-15T10:00:13-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/15/6b21537881e7b.r_d.652-601-0.jpeg",
     "media_type": "image"
    }
   ],
@@ -629,7 +691,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-15T11:45:36-05:00",
+  "fetched_at": "2026-12-15T12:01:02-05:00",
   "items": [],
   "scanned": 8,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -637,7 +699,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (204) + USGS (14)",
-  "fetched_at": "2026-12-15T11:45:39-05:00",
+  "fetched_at": "2026-12-15T12:01:07-05:00",
   "events": [
    {
     "lat": 8.791,
@@ -1062,30 +1124,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 8.815146265550416,
-    "lon": -3.4618135966223966,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Côte d'Ivoire",
-    "place": "Côte d'Ivoire",
-    "severity": "Green impact for forestfire in 6173 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034447",
-    "when": "Mon, 14 Dec 2026 00:04:07 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": -18.331270618696447,
-    "lon": 143.8292406378195,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 7150 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
-    "when": "Tue, 15 Dec 2026 04:06:34 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -21.87468970257792,
     "lon": 146.28459201183276,
     "kind": "wildfire",
@@ -1095,6 +1133,30 @@
     "severity": "Green impact for forestfire in 12213 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034410",
     "when": "Sat, 12 Dec 2026 08:03:08 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -20.07752194283628,
+    "lon": 143.51193581900458,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 18095 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
+    "when": "Sun, 13 Dec 2026 16:02:09 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 8.815146265550416,
+    "lon": -3.4618135966223966,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Côte d'Ivoire",
+    "place": "Côte d'Ivoire",
+    "severity": "Green impact for forestfire in 6173 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034447",
+    "when": "Mon, 14 Dec 2026 00:04:07 GMT",
     "source": "GDACS"
    },
    {
@@ -1110,15 +1172,15 @@
     "source": "GDACS"
    },
    {
-    "lat": -20.07752194283628,
-    "lon": 143.51193581900458,
+    "lat": -18.331270618696447,
+    "lon": 143.8292406378195,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Australia",
     "place": "Australia",
-    "severity": "Green impact for forestfire in 18095 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034436",
-    "when": "Sun, 13 Dec 2026 16:02:09 GMT",
+    "severity": "Green impact for forestfire in 7150 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034468",
+    "when": "Tue, 15 Dec 2026 04:06:34 GMT",
     "source": "GDACS"
    },
    {
@@ -1230,6 +1292,18 @@
     "source": "GDACS"
    },
    {
+    "lat": 9.083776260291442,
+    "lon": 23.42948287750668,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Central African Republic, Sudan",
+    "place": "Central African Republic, Sudan",
+    "severity": "Green impact for forestfire in 12446 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
+    "when": "Mon, 14 Dec 2026 12:03:36 GMT",
+    "source": "GDACS"
+   },
+   {
     "lat": 8.895265605964681,
     "lon": 23.578495258709534,
     "kind": "wildfire",
@@ -1290,42 +1364,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 9.083776260291442,
-    "lon": 23.42948287750668,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Central African Republic, Sudan",
-    "place": "Central African Republic, Sudan",
-    "severity": "Green impact for forestfire in 12446 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459",
-    "when": "Mon, 14 Dec 2026 12:03:36 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": -21.867388826874503,
-    "lon": 141.50644215712782,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Australia",
-    "place": "Australia",
-    "severity": "Green impact for forestfire in 8479 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
-    "when": "Sat, 12 Dec 2026 00:04:03 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 6.174875072930928,
-    "lon": 28.790479047989233,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 6362 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034483",
-    "when": "Tue, 15 Dec 2026 12:22:53 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": 6.403452818381087,
     "lon": 28.68862984029017,
     "kind": "wildfire",
@@ -1383,6 +1421,30 @@
     "severity": "Green impact for forestfire in 29308 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034463",
     "when": "Mon, 14 Dec 2026 16:22:50 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 6.174875072930928,
+    "lon": 28.790479047989233,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan",
+    "place": "South Sudan",
+    "severity": "Green impact for forestfire in 6362 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034483",
+    "when": "Tue, 15 Dec 2026 12:22:53 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -21.867388826874503,
+    "lon": 141.50644215712782,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Australia",
+    "place": "Australia",
+    "severity": "Green impact for forestfire in 8479 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
+    "when": "Sat, 12 Dec 2026 00:04:03 GMT",
     "source": "GDACS"
    },
    {
@@ -1734,30 +1796,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 4.389174704532075,
-    "lon": 31.77720248886376,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 5365 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034464",
-    "when": "Tue, 15 Dec 2026 12:29:03 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 7.9134932921557155,
-    "lon": 25.596684178112476,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 7810 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034498",
-    "when": "Tue, 15 Dec 2026 16:23:26 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": -18.134384648953315,
     "lon": 145.5465994223473,
     "kind": "wildfire",
@@ -1767,6 +1805,18 @@
     "severity": "Green impact for forestfire in 8134 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034484",
     "when": "Tue, 15 Dec 2026 16:17:52 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 4.389174704532075,
+    "lon": 31.77720248886376,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan",
+    "place": "South Sudan",
+    "severity": "Green impact for forestfire in 5365 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034464",
+    "when": "Tue, 15 Dec 2026 12:29:03 GMT",
     "source": "GDACS"
    },
    {
@@ -1782,15 +1832,15 @@
     "source": "GDACS"
    },
    {
-    "lat": 7.7080339420788535,
-    "lon": 20.370266374321833,
+    "lat": 7.9134932921557155,
+    "lon": 25.596684178112476,
     "kind": "wildfire",
     "level": "green",
-    "title": "Green forest fire notification in Central African Republic",
-    "place": "Central African Republic",
-    "severity": "Green impact for forestfire in 13583 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034451",
-    "when": "Mon, 14 Dec 2026 00:33:10 GMT",
+    "title": "Green forest fire notification in South Sudan",
+    "place": "South Sudan",
+    "severity": "Green impact for forestfire in 7810 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034498",
+    "when": "Tue, 15 Dec 2026 16:23:26 GMT",
     "source": "GDACS"
    },
    {
@@ -1830,6 +1880,30 @@
     "source": "GDACS"
    },
    {
+    "lat": 10.773251431444056,
+    "lon": -2.4984898610185926,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Ghana, Burkina Faso",
+    "place": "Ghana, Burkina Faso",
+    "severity": "Green impact for forestfire in 5558 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034434",
+    "when": "Sun, 13 Dec 2026 16:05:47 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 7.7080339420788535,
+    "lon": 20.370266374321833,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Central African Republic",
+    "place": "Central African Republic",
+    "severity": "Green impact for forestfire in 13583 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034451",
+    "when": "Mon, 14 Dec 2026 00:33:10 GMT",
+    "source": "GDACS"
+   },
+   {
     "lat": 8.733667113401633,
     "lon": 33.85667080848623,
     "kind": "wildfire",
@@ -1851,18 +1925,6 @@
     "severity": "Green impact for forestfire in 8131 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034431",
     "when": "Sun, 13 Dec 2026 12:25:07 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 10.773251431444056,
-    "lon": -2.4984898610185926,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Ghana, Burkina Faso",
-    "place": "Ghana, Burkina Faso",
-    "severity": "Green impact for forestfire in 5558 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034434",
-    "when": "Sun, 13 Dec 2026 16:05:47 GMT",
     "source": "GDACS"
    },
    {
@@ -2106,7 +2168,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-15T11:45:39-05:00",
+  "fetched_at": "2026-12-15T12:01:07-05:00",
   "countries": [
    {
     "iso": "AUS",
@@ -2135,6 +2197,20 @@
     ],
     "count": 1,
     "issue": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94"
+   },
+   {
+    "iso": "COL",
+    "name": "Colombia",
+    "stories": [
+     {
+      "title": "De cobrar rescates de $19 millones a desterrar familias de dos comunas de Medellín: así cayó alias Zom, el señalado jefe de zona de Los Triana",
+      "url": "https://www.eltiempo.com/colombia/medellin/de-cobrar-rescates-de-19-millones-a-desterrar-familias-de-dos-comunas-de-medellin-asi-cayo-alias-zom-el-senalado-jefe-de-zona-de-los-triana-3609503",
+      "published": "2026-12-15T11:39:57-05:00",
+      "section": "colombia"
+     }
+    ],
+    "count": 1,
+    "issue": "De cobrar rescates de $19 millones a desterrar familias de dos comunas de Medellín: así cayó alias Zom, el señalado jefe de zona de Los Triana"
    },
    {
     "iso": "IND",
@@ -2194,7 +2270,7 @@
    }
   ],
   "headlines_scanned": 32,
-  "countries_matched": 6,
+  "countries_matched": 7,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
  "failures": [],
