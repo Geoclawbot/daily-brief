@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T20:00:32-05:00",
- "generated_at_utc": "2026-12-17T01:00:32+00:00",
+ "generated_at": "2026-12-16T20:15:31-05:00",
+ "generated_at_utc": "2026-12-17T01:15:31+00:00",
  "weekday": "Wednesday",
  "date_label": "Wednesday, December 16",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-16T20:00:32-05:00",
+  "fetched_at": "2026-12-16T20:15:41-05:00",
   "curve": [
    {
     "time": "2026-12-16T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 66.4,
-   "feels": 67.8,
-   "humidity": 85,
-   "wind_mph": 6.4,
-   "wind_dir": 40,
-   "observed_at": "2026-12-16T20:00"
+   "temp": 66.5,
+   "feels": 67.6,
+   "humidity": 84,
+   "wind_mph": 6.8,
+   "wind_dir": 54,
+   "observed_at": "2026-12-16T20:15"
   },
   "today": {
    "high": 67.4,
@@ -164,15 +164,16 @@
   "peak_hour": 20
  },
  "alerts": {
-  "ok": false,
-  "source": "NWS alerts",
-  "fetched_at": "2026-12-16T20:00:32-05:00",
-  "error": "502 Server Error: Bad Gateway for url: https://api.weather.gov/alerts/active?point=25.971228%2C-80.362648"
+  "ok": true,
+  "source": "NWS api.weather.gov/alerts",
+  "fetched_at": "2026-12-16T20:15:45-05:00",
+  "alerts": [],
+  "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-16T20:00:33-05:00",
+  "fetched_at": "2026-12-16T20:15:45-05:00",
   "aqi": 37,
   "category": "Good",
   "pm25": 10.4,
@@ -184,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-16T20:00:33-05:00",
+  "fetched_at": "2026-12-16T20:15:46-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -197,7 +198,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-16T20:00:34-05:00",
+  "fetched_at": "2026-12-16T20:15:46-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -238,7 +239,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-16T20:00:34-05:00",
+  "fetched_at": "2026-12-16T20:15:46-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -246,7 +247,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-16T20:00:34-05:00",
+  "fetched_at": "2026-12-16T20:15:46-05:00",
   "florida": "$3.3140",
   "national": "$3.3793",
   "diesel": "$5.1392",
@@ -255,7 +256,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-16T20:00:35-05:00",
+  "fetched_at": "2026-12-16T20:15:47-05:00",
   "streams": {
    "local": [
     {
@@ -628,15 +629,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-16T20:00:36-05:00",
+  "fetched_at": "2026-12-16T20:15:48-05:00",
   "items": [],
   "scanned": 9,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (224) + USGS (16)",
-  "fetched_at": "2026-12-16T20:00:38-05:00",
+  "source": "GDACS (224) + USGS (15)",
+  "fetched_at": "2026-12-16T20:15:51-05:00",
   "events": [
    {
     "lat": 52.3021,
@@ -649,19 +650,6 @@
     "mag": 5.7,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
     "when": 1797455583171,
-    "source": "USGS"
-   },
-   {
-    "lat": 27.4159,
-    "lon": 138.92,
-    "kind": "earthquake",
-    "level": "orange",
-    "title": "M5.7 — Bonin Islands, Japan region",
-    "place": "Bonin Islands, Japan region",
-    "severity": "M5.7",
-    "mag": 5.7,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
-    "when": 1797382848563,
     "source": "USGS"
    },
    {
@@ -2093,12 +2081,24 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034401",
     "when": "Sat, 12 Dec 2026 12:11:22 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": 8.981995317562857,
+    "lon": 22.31990250400762,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Central African Republic",
+    "place": "Central African Republic",
+    "severity": "Green impact for forestfire in 8342 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034350",
+    "when": "Fri, 11 Dec 2026 16:04:08 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 240,
+  "event_count": 239,
   "counts": {
    "red": 0,
-   "orange": 6,
+   "orange": 5,
    "green": 234
   },
   "failed_sources": [],
@@ -2107,7 +2107,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-16T20:00:38-05:00",
+  "fetched_at": "2026-12-16T20:15:51-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2214,8 +2214,6 @@
   "countries_matched": 5,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "alerts"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
