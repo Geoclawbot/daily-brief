@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-17T15:00:50-05:00",
- "generated_at_utc": "2026-12-17T20:00:50+00:00",
+ "generated_at": "2026-12-17T15:15:36-05:00",
+ "generated_at_utc": "2026-12-17T20:15:36+00:00",
  "weekday": "Thursday",
  "date_label": "Thursday, December 17",
  "is_weekend": false,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-17T15:00:50-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-17T15:15:36-05:00",
+  "curve": [
+   {
+    "time": "2026-12-17T05:00",
+    "hour": 5,
+    "temp": 72.1,
+    "feels": 75.9,
+    "humidity": 85,
+    "pop": 32
+   },
+   {
+    "time": "2026-12-17T06:00",
+    "hour": 6,
+    "temp": 72.0,
+    "feels": 75.6,
+    "humidity": 85,
+    "pop": 35
+   },
+   {
+    "time": "2026-12-17T07:00",
+    "hour": 7,
+    "temp": 71.2,
+    "feels": 73.2,
+    "humidity": 88,
+    "pop": 59
+   },
+   {
+    "time": "2026-12-17T08:00",
+    "hour": 8,
+    "temp": 70.5,
+    "feels": 74.1,
+    "humidity": 95,
+    "pop": 52
+   },
+   {
+    "time": "2026-12-17T09:00",
+    "hour": 9,
+    "temp": 70.6,
+    "feels": 72.8,
+    "humidity": 94,
+    "pop": 45
+   },
+   {
+    "time": "2026-12-17T10:00",
+    "hour": 10,
+    "temp": 71.1,
+    "feels": 74.2,
+    "humidity": 95,
+    "pop": 44
+   },
+   {
+    "time": "2026-12-17T11:00",
+    "hour": 11,
+    "temp": 71.5,
+    "feels": 76.5,
+    "humidity": 97,
+    "pop": 50
+   },
+   {
+    "time": "2026-12-17T12:00",
+    "hour": 12,
+    "temp": 71.1,
+    "feels": 76.5,
+    "humidity": 96,
+    "pop": 74
+   },
+   {
+    "time": "2026-12-17T13:00",
+    "hour": 13,
+    "temp": 70.8,
+    "feels": 73.6,
+    "humidity": 95,
+    "pop": 96
+   },
+   {
+    "time": "2026-12-17T14:00",
+    "hour": 14,
+    "temp": 70.1,
+    "feels": 77.0,
+    "humidity": 99,
+    "pop": 93
+   },
+   {
+    "time": "2026-12-17T15:00",
+    "hour": 15,
+    "temp": 70.6,
+    "feels": 75.3,
+    "humidity": 95,
+    "pop": 80
+   },
+   {
+    "time": "2026-12-17T16:00",
+    "hour": 16,
+    "temp": 71.0,
+    "feels": 74.5,
+    "humidity": 95,
+    "pop": 76
+   },
+   {
+    "time": "2026-12-17T17:00",
+    "hour": 17,
+    "temp": 70.6,
+    "feels": 74.1,
+    "humidity": 92,
+    "pop": 39
+   },
+   {
+    "time": "2026-12-17T18:00",
+    "hour": 18,
+    "temp": 70.6,
+    "feels": 74.1,
+    "humidity": 92,
+    "pop": 23
+   },
+   {
+    "time": "2026-12-17T19:00",
+    "hour": 19,
+    "temp": 69.9,
+    "feels": 71.5,
+    "humidity": 92,
+    "pop": 14
+   },
+   {
+    "time": "2026-12-17T20:00",
+    "hour": 20,
+    "temp": 70.5,
+    "feels": 73.8,
+    "humidity": 94,
+    "pop": 14
+   },
+   {
+    "time": "2026-12-17T21:00",
+    "hour": 21,
+    "temp": 70.6,
+    "feels": 73.4,
+    "humidity": 91,
+    "pop": 18
+   }
+  ],
+  "current": {
+   "temp": 70.6,
+   "feels": 75.0,
+   "humidity": 95,
+   "wind_mph": 7.7,
+   "wind_dir": 26,
+   "observed_at": "2026-12-17T15:15"
+  },
+  "today": {
+   "high": 72.4,
+   "low": 69.6,
+   "feels_max": 77.0,
+   "pop_max": 96
+  },
+  "peak_feels": 77.0,
+  "peak_hour": 14
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-17T15:01:05-05:00",
+  "fetched_at": "2026-12-17T15:15:36-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-17T15:01:05-05:00",
+  "fetched_at": "2026-12-17T15:15:37-05:00",
   "aqi": 44,
   "category": "Good",
   "pm25": 3.6,
@@ -32,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-17T15:01:07-05:00",
+  "fetched_at": "2026-12-17T15:15:40-05:00",
   "route_shown": true,
   "leg": "Jackson Memorial → Home",
   "direction": "return",
@@ -40,7 +193,7 @@
   "depart_at": "2026-12-17T15:30:00-05:00",
   "miles": 20.6,
   "minutes": 63,
-  "delay_minutes": 3,
+  "delay_minutes": 2,
   "toll_free": true,
   "alternates": [
    {
@@ -50,22 +203,22 @@
     "saves": 8
    },
    {
-    "miles": 20.8,
+    "miles": 25.5,
+    "minutes": 56,
+    "toll": true,
+    "saves": 7
+   },
+   {
+    "miles": 28.6,
     "minutes": 61,
     "toll": true,
     "saves": 2
    },
    {
-    "miles": 28.6,
-    "minutes": 62,
+    "miles": 21.4,
+    "minutes": 63,
     "toll": true,
-    "saves": 1
-   },
-   {
-    "miles": 26.1,
-    "minutes": 64,
-    "toll": true,
-    "saves": -1
+    "saves": 0
    }
   ],
   "alternates_worth_taking": [],
@@ -73,7 +226,7 @@
    {
     "miles": 20.6,
     "minutes": 63,
-    "delay_minutes": 3,
+    "delay_minutes": 2,
     "saves": 0
    },
    {
@@ -83,7 +236,7 @@
    },
    {
     "miles": 23.4,
-    "minutes": 79,
+    "minutes": 78,
     "delay_minutes": 0
    },
    {
@@ -95,7 +248,7 @@
   "best_free": {
    "miles": 20.6,
    "minutes": 63,
-   "delay_minutes": 3,
+   "delay_minutes": 2,
    "saves": 0
   },
   "incidents": [],
@@ -107,7 +260,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-17T15:01:08-05:00",
+  "fetched_at": "2026-12-17T15:15:41-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -142,24 +295,13 @@
     "text": "826/Palmetto Expressway off-ramp will be reduced from two to one lane."
    }
   ],
-  "fl511_all": [
-   "Southeast | Broward | Wet roads and rainy conditions may cause intermittent slow traffic in Broward County. Please use caution. | Dec 17 2026, 7:05 AM",
-   "Northeast | Alachua | Gainesville: There is lane blocking construction on SR-26 W Newberry Rd at the 9800 block Use caution in the area. | Dec 17 2026, 8:37 AM",
-   "Southeast | Palm Beach | Wet roads and rainy conditions may cause intermittent slow traffic in Palm Beach County. Please use caution. | Dec 17 2026, 9:10 AM",
-   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Silver Alert has been issued for Nancy Keck out of Deltona. Look for a 2024 Blue, Light Subaru Crosstrek Fl Tag IYGH01. CALL *347. | Dec 17 2026, 9:39 AM",
-   "Southeast | St. Lucie | Wet roads and rainy conditions may cause intermittent slow traffic in St. Lucie County. Please use caution. | Dec 17 2026, 11:56 AM"
-  ],
-  "fl511_local": [
-   "Southeast | Broward | Wet roads and rainy conditions may cause intermittent slow traffic in Broward County. Please use caution. | Dec 17 2026, 7:05 AM",
-   "Southeast | Palm Beach | Wet roads and rainy conditions may cause intermittent slow traffic in Palm Beach County. Please use caution. | Dec 17 2026, 9:10 AM",
-   "Northeast, Panhandle, Southeast, Central, Southwest, Tampa Bay | Alachua, Baker, Bay, Broward, Bradford, Brevard, Calhoun, Charlotte, Citrus, Clay, Collier, Columbia, DeSoto, Dixie, Duval, Escambia, Flagler, Franklin, Gadsden, Gilchrist, Glades, Gulf, Hamilton, Hardee, Hendry, Hernando, Highlands, Hillsborough, Holmes, Indian River, Jackson, Jefferson, Lafayette, Lake, Lee, Leon, Levy, Liberty, Madison, Manatee, Martin, Marion, Monroe, Miami-Dade, Nassau, Okaloosa, Okeechobee, Orange, Osceola, Pasco, Palm Beach, Pinellas, Polk, Putnam, Sarasota, Seminole, St. Johns, Santa Rosa, St. Lucie, Sumter, Suwannee, Taylor, Union, Volusia, Wakulla, Walton, Washington | A Silver Alert has been issued for Nancy Keck out of Deltona. Look for a 2024 Blue, Light Subaru Crosstrek Fl Tag IYGH01. CALL *347. | Dec 17 2026, 9:39 AM",
-   "Southeast | St. Lucie | Wet roads and rainy conditions may cause intermittent slow traffic in St. Lucie County. Please use caution. | Dec 17 2026, 11:56 AM"
-  ]
+  "fl511_all": [],
+  "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-17T15:01:08-05:00",
+  "fetched_at": "2026-12-17T15:15:41-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -167,7 +309,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-17T15:01:08-05:00",
+  "fetched_at": "2026-12-17T15:15:41-05:00",
   "florida": "$3.3196",
   "national": "$3.3662",
   "diesel": "$5.1105",
@@ -176,7 +318,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-17T15:01:09-05:00",
+  "fetched_at": "2026-12-17T15:15:42-05:00",
   "streams": {
    "local": [
     {
@@ -415,6 +557,30 @@
   ],
   "colombia": [
    {
+    "title": "1.000 familias de Barranquilla recibirán neveras nuevas y gratis para ahorrar hasta un 22 % de energía: quiénes pueden beneficiarse y cómo funciona",
+    "url": "https://www.eltiempo.com/colombia/barranquilla/1-000-familias-de-barranquilla-recibiran-neveras-nuevas-y-gratis-para-ahorrar-hasta-un-22-de-energia-quienes-pueden-beneficiarse-y-como-funciona-3610157",
+    "published": "2026-12-17T15:01:04-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/17/6b243ebc4c426.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "Cartagena Cómo Vamos pone la lupa a los efectos y cifras que deja el Fenómeno del Niño en la región",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/cartagena-como-vamos-pone-la-lupa-a-los-efectos-y-cifras-que-deja-el-fenomeno-del-nino-en-la-region-3610145",
+    "published": "2026-12-17T14:52:31-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/06/25/6a3d90bb0f5bd.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "¿Beneficia o perjudica? El choque del gremio nocturno por la ampliación del horario de la rumba en Cali",
+    "url": "https://www.eltiempo.com/colombia/cali/beneficia-o-perjudica-el-choque-del-gremio-nocturno-por-la-ampliacion-del-horario-de-la-rumba-en-cali-3610148",
+    "published": "2026-12-17T14:48:34-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b243b13005a9.r_d.818-389-0.jpeg",
+    "media_type": "image"
+   },
+   {
     "title": "Así fue el ataque contra militares en Yumbo, Valle: ¿dónde queda la base El Trébol y quiénes son los tres soldados heridos?; estado de los uniformados",
     "url": "https://www.eltiempo.com/colombia/cali/asi-fue-el-ataque-contra-militares-en-yumbo-valle-donde-queda-la-base-el-trebol-y-quienes-son-los-tres-soldados-heridos-estado-de-los-uniformados-3610141",
     "published": "2026-12-17T14:31:56-05:00",
@@ -452,30 +618,6 @@
     "published": "2026-12-17T13:10:23-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/17/6b23fc035d68d.webp",
-    "media_type": "image"
-   },
-   {
-    "title": "Escalada violenta en el suroccidente del país: un militar muerto y 72 heridos tras tres días de ataques con explosivos y disparos en Valle y Cauca",
-    "url": "https://www.eltiempo.com/colombia/cali/escalada-violenta-en-el-suroccidente-del-pais-un-militar-muerto-y-72-heridos-tras-tres-dias-de-ataques-con-explosivos-y-disparos-en-valle-y-cauca-3610116",
-    "published": "2026-12-17T14:33:58-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/17/6b242356a3573.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "La vía 4G Pacífico 1 cierra el 2026 operando al 100 %: ahorra hasta una hora de viaje, pero dos obras clave siguen en espera",
-    "url": "https://www.eltiempo.com/colombia/medellin/la-via-4g-pacifico-1-cierra-el-2026-operando-al-100-ahorra-hasta-una-hora-de-viaje-pero-dos-obras-clave-siguen-en-espera-3610118",
-    "published": "2026-12-17T13:06:24-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2420a256990.r_d.1450-1460-0.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Cali extenderá el horario de rumba en establecimientos desde el viernes 18 de diciembre hasta el 11 de enero de 2027: lo que debe saber de la medida",
-    "url": "https://www.eltiempo.com/colombia/cali/cali-extendera-el-horario-de-rumba-en-establecimientos-desde-el-viernes-18-de-diciembre-hasta-el-11-de-enero-de-2027-lo-que-debe-saber-de-la-medida-3610051",
-    "published": "2026-12-17T13:08:17-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2021/04/19/607df9c11d3c3.r_d.950-660-0.jpeg",
     "media_type": "image"
    }
   ],
@@ -549,15 +691,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-17T15:01:10-05:00",
+  "fetched_at": "2026-12-17T15:15:43-05:00",
   "items": [],
   "scanned": 6,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (259) + USGS (11)",
-  "fetched_at": "2026-12-17T15:01:13-05:00",
+  "source": "GDACS (261) + USGS (11)",
+  "fetched_at": "2026-12-17T15:15:46-05:00",
   "events": [
    {
     "lat": 52.3539,
@@ -609,27 +751,27 @@
     "source": "GDACS"
    },
    {
+    "lat": 13.746,
+    "lon": 107.999,
+    "kind": "drought",
+    "level": "orange",
+    "title": "Drought is on going in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+    "place": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam",
+    "severity": "Medium impact for agricultural drought in 1594788 km2",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=DReventid=1018545",
+    "when": "Thu, 30 Apr 2026 13:07:47 GMT",
+    "source": "GDACS"
+   },
+   {
     "lat": 47.239,
     "lon": 14.173,
     "kind": "drought",
     "level": "orange",
-    "title": "Drought is on going in Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
-    "place": "Albania, Austria, Bosnia & Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+    "title": "Drought is on going in Albania, Austria, Bosnia Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
+    "place": "Albania, Austria, Bosnia  Herzegovina, Belgium, Bulgaria, Belarus, Switzerland, Czech Republic, Germany, Denmark, Spain, France, Greece, Croatia, Hungary, Ireland, Italy, Liechtenstein, Luxembourg, Montenegro, The Republic of North Macedonia, Poland, Portugal, Romania, Serbia, Sweden, Slovenia, Slovakia, San Marino, Ukraine,",
     "severity": "Medium impact for agricultural drought in 1308351 km2",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018332",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=DReventid=1018332",
     "when": "Wed, 11 Feb 2026 09:57:31 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 8.506,
-    "lon": -69.478,
-    "kind": "drought",
-    "level": "orange",
-    "title": "Drought is on going in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-    "place": "Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela",
-    "severity": "Medium impact for agricultural drought in 1704569 km2",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877",
-    "when": "Fri, 03 Jul 2026 12:57:35 GMT",
     "source": "GDACS"
    },
    {
@@ -787,13 +929,13 @@
     "source": "GDACS"
    },
    {
-    "lat": -16.124564846115803,
-    "lon": 143.0461550609585,
+    "lat": -16.127791493786393,
+    "lon": 143.04727954061624,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Australia",
     "place": "Australia",
-    "severity": "Green impact for forestfire in 15782 ha",
+    "severity": "Green impact for forestfire in 16929 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034528",
     "when": "Wed, 16 Dec 2026 16:00:47 GMT",
     "source": "GDACS"
@@ -811,39 +953,63 @@
     "source": "GDACS"
    },
    {
-    "lat": -16.140957755050604,
-    "lon": 142.8906985029294,
+    "lat": -16.140822005539135,
+    "lon": 142.89088007649443,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Australia",
     "place": "Australia",
-    "severity": "Green impact for forestfire in 6413 ha",
+    "severity": "Green impact for forestfire in 6484 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034558",
     "when": "Thu, 17 Dec 2026 08:01:12 GMT",
     "source": "GDACS"
    },
    {
-    "lat": -15.980612464069445,
-    "lon": 142.9532801721828,
+    "lat": -15.980325670693578,
+    "lon": 142.95245490311618,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Australia",
     "place": "Australia",
-    "severity": "Green impact for forestfire in 10789 ha",
+    "severity": "Green impact for forestfire in 11071 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034559",
     "when": "Thu, 17 Dec 2026 08:01:21 GMT",
     "source": "GDACS"
    },
    {
-    "lat": -29.909103962911946,
-    "lon": 131.3396241587464,
+    "lat": 8.93159495064522,
+    "lon": -3.7695175299326644,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Côte d'Ivoire",
+    "place": "Côte d'Ivoire",
+    "severity": "Green impact for forestfire in 10812 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034586",
+    "when": "Thu, 17 Dec 2026 20:02:31 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": -29.90620540666177,
+    "lon": 131.34011936991428,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Australia",
     "place": "Australia",
-    "severity": "Green impact for forestfire in 5487 ha",
+    "severity": "Green impact for forestfire in 6550 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034570",
     "when": "Thu, 17 Dec 2026 16:00:58 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 7.374082072383003,
+    "lon": 25.835033518017823,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in South Sudan, Central African Republic",
+    "place": "South Sudan, Central African Republic",
+    "severity": "Green impact for forestfire in 8593 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
+    "when": "Thu, 17 Dec 2026 16:02:59 GMT",
     "source": "GDACS"
    },
    {
@@ -859,18 +1025,6 @@
     "source": "GDACS"
    },
    {
-    "lat": 7.37430162829843,
-    "lon": 25.835528168673775,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan, Central African Republic",
-    "place": "South Sudan, Central African Republic",
-    "severity": "Green impact for forestfire in 8498 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034573",
-    "when": "Thu, 17 Dec 2026 16:02:59 GMT",
-    "source": "GDACS"
-   },
-   {
     "lat": 5.99054979719459,
     "lon": 31.88478049447777,
     "kind": "wildfire",
@@ -879,7 +1033,7 @@
     "place": "South Sudan",
     "severity": "Green impact for forestfire in 6509 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034499",
-    "when": "Thu, 17 Dec 2026 16:02:55 GMT",
+    "when": "Thu, 17 Dec 2026 20:02:35 GMT",
     "source": "GDACS"
    },
    {
@@ -895,15 +1049,27 @@
     "source": "GDACS"
    },
    {
-    "lat": 7.474083901032928,
-    "lon": 24.823109395534573,
+    "lat": 7.473920647285097,
+    "lon": 24.822777243091192,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Central African Republic",
     "place": "Central African Republic",
-    "severity": "Green impact for forestfire in 11367 ha",
+    "severity": "Green impact for forestfire in 11479 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034574",
     "when": "Thu, 17 Dec 2026 16:03:34 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 13.257154486019491,
+    "lon": -14.881518922293589,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Senegal, Gambia",
+    "place": "Senegal, Gambia",
+    "severity": "Green impact for forestfire in 7339 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034560",
+    "when": "Thu, 17 Dec 2026 16:03:18 GMT",
     "source": "GDACS"
    },
    {
@@ -919,15 +1085,27 @@
     "source": "GDACS"
    },
    {
-    "lat": 13.243909577267845,
-    "lon": -14.876331997857985,
+    "lat": 8.061303694798445,
+    "lon": 12.77619697168915,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Cameroon",
+    "place": "Cameroon",
+    "severity": "Green impact for forestfire in 5491 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034587",
+    "when": "Thu, 17 Dec 2026 20:03:12 GMT",
+    "source": "GDACS"
+   },
+   {
+    "lat": 13.451592942813114,
+    "lon": -14.036146791361174,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Senegal, Gambia",
     "place": "Senegal, Gambia",
-    "severity": "Green impact for forestfire in 5035 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034560",
-    "when": "Thu, 17 Dec 2026 16:03:18 GMT",
+    "severity": "Green impact for forestfire in 5039 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034588",
+    "when": "Thu, 17 Dec 2026 20:04:13 GMT",
     "source": "GDACS"
    },
    {
@@ -1087,13 +1265,13 @@
     "source": "GDACS"
    },
    {
-    "lat": 9.64298465849009,
-    "lon": 33.75659484442807,
+    "lat": 9.642740617689238,
+    "lon": 33.756175281186884,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in South Sudan, Sudan",
     "place": "South Sudan, Sudan",
-    "severity": "Green impact for forestfire in 6709 ha",
+    "severity": "Green impact for forestfire in 6759 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034535",
     "when": "Thu, 17 Dec 2026 12:11:58 GMT",
     "source": "GDACS"
@@ -1135,13 +1313,13 @@
     "source": "GDACS"
    },
    {
-    "lat": 9.49008677437419,
-    "lon": 18.64666117875735,
+    "lat": 9.49007202539418,
+    "lon": 18.646494429466184,
     "kind": "wildfire",
     "level": "green",
     "title": "Green forest fire notification in Chad",
     "place": "Chad",
-    "severity": "Green impact for forestfire in 9497 ha",
+    "severity": "Green impact for forestfire in 9593 ha",
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539",
     "when": "Thu, 17 Dec 2026 04:03:13 GMT",
     "source": "GDACS"
@@ -1973,49 +2151,13 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034409",
     "when": "Sat, 12 Dec 2026 00:04:03 GMT",
     "source": "GDACS"
-   },
-   {
-    "lat": 6.403473716226318,
-    "lon": 28.706734451483552,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 7263 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034494",
-    "when": "Tue, 15 Dec 2026 16:13:14 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 5.807010502506447,
-    "lon": 28.945534944631554,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 22090 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034441",
-    "when": "Mon, 14 Dec 2026 00:09:07 GMT",
-    "source": "GDACS"
-   },
-   {
-    "lat": 5.661337590206806,
-    "lon": 29.4346687376526,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in South Sudan",
-    "place": "South Sudan",
-    "severity": "Green impact for forestfire in 14110 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034442",
-    "when": "Sun, 13 Dec 2026 16:03:28 GMT",
-    "source": "GDACS"
    }
   ],
-  "event_count": 270,
+  "event_count": 272,
   "counts": {
    "red": 0,
    "orange": 6,
-   "green": 264
+   "green": 266
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2023,27 +2165,27 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-17T15:01:13-05:00",
+  "fetched_at": "2026-12-17T15:15:46-05:00",
   "countries": [
    {
     "iso": "COL",
     "name": "Colombia",
     "stories": [
      {
+      "title": "¿Beneficia o perjudica? El choque del gremio nocturno por la ampliación del horario de la rumba en Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/beneficia-o-perjudica-el-choque-del-gremio-nocturno-por-la-ampliacion-del-horario-de-la-rumba-en-cali-3610148",
+      "published": "2026-12-17T14:48:34-05:00",
+      "section": "colombia"
+     },
+     {
       "title": "El Metro de Medellín lanza TuCívica: viajar con código QR y acreditar saldo sin ir a taquilla ya es una realidad",
       "url": "https://www.eltiempo.com/colombia/medellin/el-metro-de-medellin-lanza-tucivica-viajar-con-codigo-qr-y-acreditar-saldo-sin-ir-a-taquilla-ya-es-una-realidad-3610130",
       "published": "2026-12-17T13:36:10-05:00",
       "section": "colombia"
-     },
-     {
-      "title": "Cali extenderá el horario de rumba en establecimientos desde el viernes 18 de diciembre hasta el 11 de enero de 2027: lo que debe saber de la medida",
-      "url": "https://www.eltiempo.com/colombia/cali/cali-extendera-el-horario-de-rumba-en-establecimientos-desde-el-viernes-18-de-diciembre-hasta-el-11-de-enero-de-2027-lo-que-debe-saber-de-la-medida-3610051",
-      "published": "2026-12-17T13:08:17-05:00",
-      "section": "colombia"
      }
     ],
     "count": 2,
-    "issue": "El Metro de Medellín lanza TuCívica: viajar con código QR y acreditar saldo sin ir a taquilla ya es una realidad"
+    "issue": "¿Beneficia o perjudica? El choque del gremio nocturno por la ampliación del horario de la rumba en Cali"
    },
    {
     "iso": "CUB",
@@ -2112,8 +2254,6 @@
   "countries_matched": 5,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
