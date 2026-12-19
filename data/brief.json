@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T20:00:39-05:00",
- "generated_at_utc": "2026-12-19T01:00:39+00:00",
+ "generated_at": "2026-12-18T20:15:36-05:00",
+ "generated_at_utc": "2026-12-19T01:15:36+00:00",
  "weekday": "Friday",
  "date_label": "Friday, December 18",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-18T20:00:39-05:00",
+  "fetched_at": "2026-12-18T20:15:36-05:00",
   "curve": [
    {
     "time": "2026-12-18T05:00",
@@ -148,11 +148,11 @@
   ],
   "current": {
    "temp": 71.5,
-   "feels": 76.4,
+   "feels": 76.3,
    "humidity": 90,
-   "wind_mph": 5.4,
-   "wind_dir": 40,
-   "observed_at": "2026-12-18T20:00"
+   "wind_mph": 5.7,
+   "wind_dir": 56,
+   "observed_at": "2026-12-18T20:15"
   },
   "today": {
    "high": 73.3,
@@ -164,15 +164,16 @@
   "peak_hour": 18
  },
  "alerts": {
-  "ok": false,
-  "source": "NWS alerts",
-  "fetched_at": "2026-12-18T20:01:04-05:00",
-  "error": "HTTPSConnectionPool(host='api.weather.gov', port=443): Read timed out. (read timeout=25)"
+  "ok": true,
+  "source": "NWS api.weather.gov/alerts",
+  "fetched_at": "2026-12-18T20:15:37-05:00",
+  "alerts": [],
+  "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-18T20:01:05-05:00",
+  "fetched_at": "2026-12-18T20:15:37-05:00",
   "aqi": 32,
   "category": "Good",
   "pm25": 7.2,
@@ -184,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-18T20:01:05-05:00",
+  "fetched_at": "2026-12-18T20:15:37-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -197,7 +198,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-18T20:01:05-05:00",
+  "fetched_at": "2026-12-18T20:15:38-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -238,7 +239,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-18T20:01:06-05:00",
+  "fetched_at": "2026-12-18T20:15:38-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -246,7 +247,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-18T20:01:06-05:00",
+  "fetched_at": "2026-12-18T20:15:38-05:00",
   "florida": "$3.3331",
   "national": "$3.3597",
   "diesel": "$5.0897",
@@ -255,7 +256,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-18T20:01:07-05:00",
+  "fetched_at": "2026-12-18T20:15:39-05:00",
   "streams": {
    "local": [
     {
@@ -628,15 +629,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-18T20:01:08-05:00",
+  "fetched_at": "2026-12-18T20:15:40-05:00",
   "items": [],
   "scanned": 2,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (277) + USGS (20)",
-  "fetched_at": "2026-12-18T20:01:11-05:00",
+  "source": "GDACS (277) + USGS (21)",
+  "fetched_at": "2026-12-18T20:15:46-05:00",
   "events": [
    {
     "lat": 44.0264,
@@ -891,6 +892,19 @@
     "mag": 4.6,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yw",
     "when": 1797576730377,
+    "source": "USGS"
+   },
+   {
+    "lat": 13.9309,
+    "lon": -93.2239,
+    "kind": "earthquake",
+    "level": "green",
+    "title": "M4.5 — 123 km SW of Puerto Madero, Mexico",
+    "place": "123 km SW of Puerto Madero, Mexico",
+    "severity": "M4.5",
+    "mag": 4.5,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76a",
+    "when": 1797631527314,
     "source": "USGS"
    },
    {
@@ -2085,25 +2099,13 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034621",
     "when": "Fri, 18 Dec 2026 16:18:56 GMT",
     "source": "GDACS"
-   },
-   {
-    "lat": 3.844782323938871,
-    "lon": 31.900599831284268,
-    "kind": "wildfire",
-    "level": "green",
-    "title": "Green forest fire notification in Uganda, South Sudan",
-    "place": "Uganda, South Sudan",
-    "severity": "Green impact for forestfire in 6486 ha",
-    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034622",
-    "when": "Sat, 19 Dec 2026 00:29:05 GMT",
-    "source": "GDACS"
    }
   ],
-  "event_count": 297,
+  "event_count": 298,
   "counts": {
    "red": 1,
    "orange": 8,
-   "green": 288
+   "green": 289
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2111,7 +2113,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-18T20:01:11-05:00",
+  "fetched_at": "2026-12-18T20:15:46-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2220,8 +2222,6 @@
   "countries_matched": 6,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "alerts"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
