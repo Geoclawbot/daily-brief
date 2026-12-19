@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T19:53:41-05:00",
- "generated_at_utc": "2026-12-19T00:53:41+00:00",
+ "generated_at": "2026-12-18T20:00:39-05:00",
+ "generated_at_utc": "2026-12-19T01:00:39+00:00",
  "weekday": "Friday",
  "date_label": "Friday, December 18",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-18T19:53:41-05:00",
+  "fetched_at": "2026-12-18T20:00:39-05:00",
   "curve": [
    {
     "time": "2026-12-18T05:00",
@@ -148,11 +148,11 @@
   ],
   "current": {
    "temp": 71.5,
-   "feels": 76.3,
+   "feels": 76.4,
    "humidity": 90,
-   "wind_mph": 5.8,
-   "wind_dir": 43,
-   "observed_at": "2026-12-18T19:45"
+   "wind_mph": 5.4,
+   "wind_dir": 40,
+   "observed_at": "2026-12-18T20:00"
   },
   "today": {
    "high": 73.3,
@@ -164,28 +164,27 @@
   "peak_hour": 18
  },
  "alerts": {
-  "ok": true,
-  "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-18T19:53:41-05:00",
-  "alerts": [],
-  "count": 0
+  "ok": false,
+  "source": "NWS alerts",
+  "fetched_at": "2026-12-18T20:01:04-05:00",
+  "error": "HTTPSConnectionPool(host='api.weather.gov', port=443): Read timed out. (read timeout=25)"
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-18T19:53:42-05:00",
-  "aqi": 33,
+  "fetched_at": "2026-12-18T20:01:05-05:00",
+  "aqi": 32,
   "category": "Good",
-  "pm25": 7.1,
-  "pm10": 8.8,
-  "observed": "2026-12-18T19:00",
+  "pm25": 7.2,
+  "pm10": 9.0,
+  "observed": "2026-12-18T20:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-18T19:53:42-05:00",
+  "fetched_at": "2026-12-18T20:01:05-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -198,7 +197,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-18T19:53:42-05:00",
+  "fetched_at": "2026-12-18T20:01:05-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -239,7 +238,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-18T19:53:43-05:00",
+  "fetched_at": "2026-12-18T20:01:06-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -247,7 +246,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-18T19:53:43-05:00",
+  "fetched_at": "2026-12-18T20:01:06-05:00",
   "florida": "$3.3331",
   "national": "$3.3597",
   "diesel": "$5.0897",
@@ -256,7 +255,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-18T19:53:44-05:00",
+  "fetched_at": "2026-12-18T20:01:07-05:00",
   "streams": {
    "local": [
     {
@@ -629,7 +628,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-18T19:53:44-05:00",
+  "fetched_at": "2026-12-18T20:01:08-05:00",
   "items": [],
   "scanned": 2,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -637,7 +636,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (277) + USGS (20)",
-  "fetched_at": "2026-12-18T19:53:49-05:00",
+  "fetched_at": "2026-12-18T20:01:11-05:00",
   "events": [
    {
     "lat": 44.0264,
@@ -2112,7 +2111,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-18T19:53:49-05:00",
+  "fetched_at": "2026-12-18T20:01:11-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2221,6 +2220,8 @@
   "countries_matched": 6,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [],
- "health": "11/11 sources ok"
+ "failures": [
+  "alerts"
+ ],
+ "health": "10/11 sources ok"
 }
