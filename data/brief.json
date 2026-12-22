@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-22T17:01:35-05:00",
- "generated_at_utc": "2026-12-22T22:01:35+00:00",
+ "generated_at": "2026-12-22T17:16:37-05:00",
+ "generated_at_utc": "2026-12-22T22:16:37+00:00",
  "weekday": "Tuesday",
  "date_label": "Tuesday, December 22",
  "is_weekend": false,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-22T17:01:35-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-22T17:16:37-05:00",
+  "curve": [
+   {
+    "time": "2026-12-22T05:00",
+    "hour": 5,
+    "temp": 71.0,
+    "feels": 74.8,
+    "humidity": 82,
+    "pop": 3
+   },
+   {
+    "time": "2026-12-22T06:00",
+    "hour": 6,
+    "temp": 72.1,
+    "feels": 77.6,
+    "humidity": 82,
+    "pop": 4
+   },
+   {
+    "time": "2026-12-22T07:00",
+    "hour": 7,
+    "temp": 73.1,
+    "feels": 78.2,
+    "humidity": 81,
+    "pop": 4
+   },
+   {
+    "time": "2026-12-22T08:00",
+    "hour": 8,
+    "temp": 75.1,
+    "feels": 79.9,
+    "humidity": 78,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-22T09:00",
+    "hour": 9,
+    "temp": 75.8,
+    "feels": 79.0,
+    "humidity": 78,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-22T10:00",
+    "hour": 10,
+    "temp": 78.7,
+    "feels": 81.2,
+    "humidity": 69,
+    "pop": 3
+   },
+   {
+    "time": "2026-12-22T11:00",
+    "hour": 11,
+    "temp": 78.8,
+    "feels": 81.0,
+    "humidity": 68,
+    "pop": 13
+   },
+   {
+    "time": "2026-12-22T12:00",
+    "hour": 12,
+    "temp": 80.4,
+    "feels": 81.4,
+    "humidity": 60,
+    "pop": 7
+   },
+   {
+    "time": "2026-12-22T13:00",
+    "hour": 13,
+    "temp": 80.4,
+    "feels": 83.2,
+    "humidity": 63,
+    "pop": 9
+   },
+   {
+    "time": "2026-12-22T14:00",
+    "hour": 14,
+    "temp": 78.5,
+    "feels": 81.3,
+    "humidity": 67,
+    "pop": 27
+   },
+   {
+    "time": "2026-12-22T15:00",
+    "hour": 15,
+    "temp": 78.3,
+    "feels": 81.2,
+    "humidity": 66,
+    "pop": 42
+   },
+   {
+    "time": "2026-12-22T16:00",
+    "hour": 16,
+    "temp": 75.5,
+    "feels": 80.0,
+    "humidity": 78,
+    "pop": 33
+   },
+   {
+    "time": "2026-12-22T17:00",
+    "hour": 17,
+    "temp": 73.0,
+    "feels": 77.4,
+    "humidity": 87,
+    "pop": 36
+   },
+   {
+    "time": "2026-12-22T18:00",
+    "hour": 18,
+    "temp": 72.4,
+    "feels": 79.3,
+    "humidity": 89,
+    "pop": 32
+   },
+   {
+    "time": "2026-12-22T19:00",
+    "hour": 19,
+    "temp": 72.4,
+    "feels": 78.9,
+    "humidity": 91,
+    "pop": 18
+   },
+   {
+    "time": "2026-12-22T20:00",
+    "hour": 20,
+    "temp": 72.5,
+    "feels": 79.8,
+    "humidity": 92,
+    "pop": 11
+   },
+   {
+    "time": "2026-12-22T21:00",
+    "hour": 21,
+    "temp": 72.8,
+    "feels": 79.6,
+    "humidity": 91,
+    "pop": 11
+   }
+  ],
+  "current": {
+   "temp": 72.4,
+   "feels": 77.0,
+   "humidity": 88,
+   "wind_mph": 6.3,
+   "wind_dir": 128,
+   "observed_at": "2026-12-22T17:15"
+  },
+  "today": {
+   "high": 81.4,
+   "low": 70.3,
+   "feels_max": 83.2,
+   "pop_max": 42
+  },
+  "peak_feels": 83.2,
+  "peak_hour": 13
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-22T17:01:35-05:00",
+  "fetched_at": "2026-12-22T17:16:38-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-22T17:01:36-05:00",
+  "fetched_at": "2026-12-22T17:16:39-05:00",
   "aqi": 56,
   "category": "Moderate",
   "pm25": 12.6,
@@ -32,71 +185,71 @@
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-22T17:01:38-05:00",
+  "fetched_at": "2026-12-22T17:16:40-05:00",
   "route_shown": true,
   "leg": "Jackson Memorial → Home",
   "direction": "return",
   "depart_clock": "3:30 PM",
   "depart_at": "now",
-  "miles": 21.1,
-  "minutes": 65,
-  "delay_minutes": 7,
+  "miles": 21.0,
+  "minutes": 64,
+  "delay_minutes": 2,
   "toll_free": true,
   "alternates": [
    {
-    "miles": 26.4,
-    "minutes": 58,
+    "miles": 22.6,
+    "minutes": 57,
     "toll": true,
     "saves": 7
    },
    {
-    "miles": 22.8,
-    "minutes": 59,
+    "miles": 22.4,
+    "minutes": 61,
     "toll": true,
-    "saves": 6
+    "saves": 3
    },
    {
-    "miles": 23.0,
-    "minutes": 65,
+    "miles": 26.1,
+    "minutes": 61,
     "toll": true,
-    "saves": 0
+    "saves": 3
    },
    {
     "miles": 23.4,
-    "minutes": 66,
+    "minutes": 63,
     "toll": true,
-    "saves": -1
+    "saves": 1
    }
   ],
   "alternates_worth_taking": [],
   "free_alternates": [
    {
-    "miles": 21.1,
+    "miles": 21.0,
     "minutes": 64,
-    "delay_minutes": 7,
-    "saves": 1
+    "delay_minutes": 2,
+    "saves": 0
    },
    {
-    "miles": 23.3,
-    "minutes": 68,
-    "delay_minutes": 0
-   },
-   {
-    "miles": 23.5,
-    "minutes": 74,
+    "miles": 23.4,
+    "minutes": 67,
     "delay_minutes": 2
    },
    {
-    "miles": 23.5,
-    "minutes": 69,
-    "delay_minutes": 0
+    "miles": 23.9,
+    "minutes": 66,
+    "delay_minutes": 3
+   },
+   {
+    "miles": 24.7,
+    "minutes": 72,
+    "delay_minutes": 1
    }
   ],
   "best_free": {
-   "miles": 21.1,
+   "miles": 21.0,
    "minutes": 64,
-   "delay_minutes": 7,
-   "saves": 1
+   "delay_minutes": 2,
+   "saves": 0
   },
   "incidents": [],
   "incident_count": 0,
@@ -107,7 +260,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-22T17:01:39-05:00",
+  "fetched_at": "2026-12-22T17:16:41-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -148,7 +301,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-22T17:01:39-05:00",
+  "fetched_at": "2026-12-22T17:16:41-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -156,7 +309,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-22T17:01:39-05:00",
+  "fetched_at": "2026-12-22T17:16:41-05:00",
   "florida": "$3.2507",
   "national": "$3.3506",
   "diesel": "$5.0145",
@@ -165,7 +318,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-22T17:01:40-05:00",
+  "fetched_at": "2026-12-22T17:16:42-05:00",
   "streams": {
    "local": [
     {
@@ -274,6 +427,14 @@
   ],
   "local": [
    {
+    "title": "Local 10’s Kristi Krueger joins Salvation Army’s annual Angel Tree gift giveaway",
+    "url": "https://www.local10.com/news/local/2026/12/22/local-10s-kristi-krueger-joins-salvation-armys-annual-angel-tree-gift-giveaway/",
+    "published": "Tue, 22 Dec 2026 22:05:49 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": null,
+    "media_type": null
+   },
+   {
     "title": "Heat star Bam Adebayo holds annual toy drive on Kaseya Center hardwood",
     "url": "https://www.local10.com/news/local/2026/12/22/heat-star-bam-adebayo-holds-annual-toy-drive-on-kaseya-center-hardwood/",
     "published": "Tue, 22 Dec 2026 21:55:53 +0000",
@@ -330,14 +491,6 @@
     "media_type": null
    },
    {
-    "title": "Man, woman shot in Miami’s Little Haiti neighborhood, cops say",
-    "url": "https://www.local10.com/news/local/2026/12/22/man-woman-shot-in-miamis-little-haiti-neighborhood-cops-say/",
-    "published": "Tue, 22 Dec 2026 11:43:07 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
-   },
-   {
     "title": "‘It’s a blessing’: MDSO hosts annual toy giveaway at Northside District Station",
     "url": "https://wsvn.com/news/local/miami-dade/mdso-annual-holiday-toy-giveaway/",
     "published": "Tue, 22 Dec 2026 17:48:17 +0000",
@@ -358,8 +511,8 @@
     "url": "https://wsvn.com/news/local/miami-dade/mohammed-bouardi-mia-missing/",
     "published": "Tue, 22 Dec 2026 16:26:39 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/261222_Mohammed_Bouardi_missing_man_MIA.png",
-    "media_type": "image"
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/39f4c8cb-3580-4214-84d0-8e73f92b81b1/1c58f3ec-332b-4b4a-872a-5878f8ebde7a/main.mp4?fastly_token=NmIyYjQ4YTZfMjMwOWQwZDA3ZTQ3NjMwNzcyYmRlMjBkMmY4Mzk3NjM4MzI4NDk5ZmI0NmNmNWJjZWJmNmU2NzljYTk2ZGUzZl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8zOWY0YzhjYi0zNTgwLTQyMTQtODRkMC04ZTczZjkyYjgxYjEvMWM1OGYzZWMtMzMyYi00YjRhLTg3MmEtNTg3OGY4ZWJkZTdhL21haW4ubXA0",
+    "media_type": "video"
    },
    {
     "title": "Rappelling Santa, Grinch delight kids at Broward Health Medical Center’s 5th Annual ‘Operation Holiday Cheer’",
@@ -367,6 +520,14 @@
     "published": "Tue, 22 Dec 2026 18:16:31 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
     "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/e625e1b4-269e-4441-a6da-217e605dc5d8/e25d9aa7-ee92-440d-b46e-753efc6a215f/main.mp4?fastly_token=NmIyYjE2ODNfMzMyOGM0ZWJiY2YzZDVkY2M5MTkyNjlkMzIxZThkYjM4ZGI5M2EwOTIxNDFlMjJiODlhZTZmMjM2OWJlY2E5ZF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9lNjI1ZTFiNC0yNjllLTQ0NDEtYTZkYS0yMTdlNjA1ZGM1ZDgvZTI1ZDlhYTctZWU5Mi00NDBkLWI0NmUtNzUzZWZjNmEyMTVmL21haW4ubXA0",
+    "media_type": "video"
+   },
+   {
+    "title": "28-year-old man arrested following pursuit, officer-involved shooting in Opa-locka",
+    "url": "https://wsvn.com/news/local/miami-dade/opa-locka-pursuit-shooting-crash/",
+    "published": "Tue, 22 Dec 2026 21:44:16 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/63fe1656-079b-420e-8c68-9f0eb5be5932/3a84d568-74a8-4441-bc14-457c97e7fbfc/main.mp4?fastly_token=NmIyYjQ3MzhfYmY3ODUxNzJjYjdjMmE0NjEyMmQ1N2VkMDI2OGQ3Y2QxYjc5ZGVkZDUzNTIyNmYwOGVhZjg4NWIxODU3MzllM18vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS82M2ZlMTY1Ni0wNzliLTQyMGUtOGM2OC05ZjBlYjViZTU5MzIvM2E4NGQ1NjgtNzRhOC00NDQxLWJjMTQtNDU3Yzk3ZTdmYmZjL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -382,7 +543,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/amazon-truck-stolen-credit-card/",
     "published": "Tue, 22 Dec 2026 17:56:06 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/f5ad9926-10dd-4817-929e-337419e202f4/6ef3b592-3d29-48fa-adc1-52211d80d593/main.mp4?fastly_token=NmIyYjQwYjRfZDc4YmNlZDkzMjQwZTEwMmNhYzMyYTU4OTY0NzlkZTQxZmY4M2UzZGEwOGMyYmRlNzI2NDliM2QyMzNmZDRiNF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9mNWFkOTkyNi0xMGRkLTQ4MTctOTI5ZS0zMzc0MTllMjAyZjQvNmVmM2I1OTItM2QyOS00OGZhLWFkYzEtNTIyMTFkODBkNTkzL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/f5ad9926-10dd-4817-929e-337419e202f4/6ef3b592-3d29-48fa-adc1-52211d80d593/main.mp4?fastly_token=NmIyYjQzMzFfMWIyN2RjYzFkMmJlZDUwZGFiYjUwZDUzMjQ4NDE5MmU2ODkxNWJjM2Q5NDJmYmQ3ODM1YWM1NjJiNDliZDMzMl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9mNWFkOTkyNi0xMGRkLTQ4MTctOTI5ZS0zMzc0MTllMjAyZjQvNmVmM2I1OTItM2QyOS00OGZhLWFkYzEtNTIyMTFkODBkNTkzL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -392,17 +553,33 @@
     "feed": "https://wsvn.com/news/local/feed/",
     "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/c87dfe6b-395e-41cb-81ee-ef5d4715ff9e/1857578c-8980-4e14-a70a-cae57a12b937/main.mp4?fastly_token=NmIyYjEwNjhfZmRkNzQwY2I1ODk2OTU2ZGJkYzVjZmY3NjM1MjAxMmRhNThiZmM5MjQ1ODA1YjQxNTBmYmZhM2NjNGUyOWI0Yl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9jODdkZmU2Yi0zOTVlLTQxY2ItODFlZS1lZjVkNDcxNWZmOWUvMTg1NzU3OGMtODk4MC00ZTE0LWE3MGEtY2FlNTdhMTJiOTM3L21haW4ubXA0",
     "media_type": "video"
-   },
-   {
-    "title": "Search underway for 73-year-old man reported missing from MIA",
-    "url": "https://wsvn.com/news/local/miami-dade/mohammed-bouardi-mia-missing/",
-    "published": "Tue, 22 Dec 2026 16:26:39 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/261222_Mohammed_Bouardi_missing_man_MIA.png",
-    "media_type": "image"
    }
   ],
   "colombia": [
+   {
+    "title": "La Filarmónica de Cali se pone en modo Feria en este diciembre y cierra el año a ritmo de pura música 'plancha'",
+    "url": "https://www.eltiempo.com/colombia/cali/la-filarmonica-de-cali-se-pone-en-modo-feria-en-este-diciembre-y-cierra-el-ano-a-ritmo-de-pura-musica-plancha-3611321",
+    "published": "2026-12-22T17:02:14-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2af253e5e61.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "El trágico final de ‘La Paraca’, la hija de Hernán Giraldo señalada de manejar las finanzas de ‘Los Pachencas’ en la Sierra Nevada de Santa Marta",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-tragico-final-de-la-paraca-la-hija-de-hernan-giraldo-senalada-de-manejar-las-finanzas-de-los-pachencas-en-la-sierra-nevada-de-santa-marta-3611311",
+    "published": "2026-12-22T16:56:02-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2aef6b8c473.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "Alcalde de Cali busca a adulta mayor que defendió a guarda del MIO durante una agresión con arma cortopunzante: 'Queremos hacerle un reconocimiento'",
+    "url": "https://www.eltiempo.com/colombia/cali/alcalde-de-cali-busca-a-adulta-mayor-que-defendio-a-guarda-del-mio-durante-una-agresion-con-arma-cortopunzante-queremos-hacerle-un-reconocimiento-3611244",
+    "published": "2026-12-22T16:54:51-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a670d172b6.r_d.434-756-0.png",
+    "media_type": "image"
+   },
    {
     "title": "Setenta años después de la explosión de 1956, Cali vuelve a levantarse con salsa: la feria que baila y no se rinde, ahora tras el sismo de agosto",
     "url": "https://www.eltiempo.com/colombia/cali/setenta-anos-despues-de-la-explosion-de-1956-cali-vuelve-a-levantarse-con-salsa-la-feria-que-baila-y-no-se-rinde-ahora-tras-el-sismo-de-agosto-3611314",
@@ -441,30 +618,6 @@
     "published": "2026-12-22T15:52:13-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/09/09/6aa15b5ccca1b.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Juzgado declara improcedente tutela que buscaba frenar obra e intervención de las Murallas de Cartagena: Distrito reconstruye un tendal de artillería",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/juzgado-declara-improcedente-tutela-que-buscaba-frenar-obra-e-intervencion-de-las-murallas-de-cartagena-3611292",
-    "published": "2026-12-22T15:45:58-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2adbf0ba882.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Cali se blinda y ofrece alternativas para movilizarse durante la Feria: así serán la seguridad y el plan de rutas de buses del MIO en esta festividad",
-    "url": "https://www.eltiempo.com/colombia/cali/cali-se-blinda-y-ofrece-alternativas-para-movilizarse-durante-la-feria-asi-seran-la-seguridad-y-el-plan-de-rutas-de-buses-del-mio-en-esta-festividad-3611284",
-    "published": "2026-12-22T15:11:05-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2ad28c61992.png",
-    "media_type": "image"
-   },
-   {
-    "title": "Mujer transfirió por error $1.060.000 tras trabajar en la despedida de Teófilo Gutiérrez: necesita el dinero para su negocio y su hija",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/mujer-transfirio-por-error-1-060-000-tras-trabajar-en-la-despedida-de-teofilo-gutierrez-necesita-el-dinero-para-su-negocio-y-su-hija-3611279",
-    "published": "2026-12-22T14:46:52-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2ad39fe41da.png",
     "media_type": "image"
    }
   ],
@@ -538,7 +691,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-22T17:01:45-05:00",
+  "fetched_at": "2026-12-22T17:16:45-05:00",
   "items": [],
   "scanned": 6,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -546,7 +699,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (285) + USGS (12)",
-  "fetched_at": "2026-12-22T17:01:49-05:00",
+  "fetched_at": "2026-12-22T17:16:49-05:00",
   "events": [
    {
     "lat": 38.91,
@@ -2013,12 +2166,24 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-22T17:01:49-05:00",
+  "fetched_at": "2026-12-22T17:16:49-05:00",
   "countries": [
    {
     "iso": "COL",
     "name": "Colombia",
     "stories": [
+     {
+      "title": "La Filarmónica de Cali se pone en modo Feria en este diciembre y cierra el año a ritmo de pura música 'plancha'",
+      "url": "https://www.eltiempo.com/colombia/cali/la-filarmonica-de-cali-se-pone-en-modo-feria-en-este-diciembre-y-cierra-el-ano-a-ritmo-de-pura-musica-plancha-3611321",
+      "published": "2026-12-22T17:02:14-05:00",
+      "section": "colombia"
+     },
+     {
+      "title": "Alcalde de Cali busca a adulta mayor que defendió a guarda del MIO durante una agresión con arma cortopunzante: 'Queremos hacerle un reconocimiento'",
+      "url": "https://www.eltiempo.com/colombia/cali/alcalde-de-cali-busca-a-adulta-mayor-que-defendio-a-guarda-del-mio-durante-una-agresion-con-arma-cortopunzante-queremos-hacerle-un-reconocimiento-3611244",
+      "published": "2026-12-22T16:54:51-05:00",
+      "section": "colombia"
+     },
      {
       "title": "Setenta años después de la explosión de 1956, Cali vuelve a levantarse con salsa: la feria que baila y no se rinde, ahora tras el sismo de agosto",
       "url": "https://www.eltiempo.com/colombia/cali/setenta-anos-despues-de-la-explosion-de-1956-cali-vuelve-a-levantarse-con-salsa-la-feria-que-baila-y-no-se-rinde-ahora-tras-el-sismo-de-agosto-3611314",
@@ -2042,16 +2207,10 @@
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-sismo-de-magnitud-4-3-en-medio-del-oceano-pacifico-la-tarde-de-este-martes-22-de-diciembre-epicentro-y-profundidad-3611300",
       "published": "2026-12-22T15:52:13-05:00",
       "section": "colombia"
-     },
-     {
-      "title": "Cali se blinda y ofrece alternativas para movilizarse durante la Feria: así serán la seguridad y el plan de rutas de buses del MIO en esta festividad",
-      "url": "https://www.eltiempo.com/colombia/cali/cali-se-blinda-y-ofrece-alternativas-para-movilizarse-durante-la-feria-asi-seran-la-seguridad-y-el-plan-de-rutas-de-buses-del-mio-en-esta-festividad-3611284",
-      "published": "2026-12-22T15:11:05-05:00",
-      "section": "colombia"
      }
     ],
-    "count": 5,
-    "issue": "Setenta años después de la explosión de 1956, Cali vuelve a levantarse con salsa: la feria que baila y no se rinde, ahora tras el sismo de agosto"
+    "count": 6,
+    "issue": "La Filarmónica de Cali se pone en modo Feria en este diciembre y cierra el año a ritmo de pura música 'plancha'"
    },
    {
     "iso": "CHN",
@@ -2072,26 +2231,6 @@
     ],
     "count": 2,
     "issue": "China warns of countermeasures if U.S. enacts Congress' AI export controls"
-   },
-   {
-    "iso": "HTI",
-    "name": "Haiti",
-    "stories": [
-     {
-      "title": "Man, woman shot in Miami’s Little Haiti neighborhood, cops say",
-      "url": "https://www.local10.com/news/local/2026/12/22/man-woman-shot-in-miamis-little-haiti-neighborhood-cops-say/",
-      "published": "Tue, 22 Dec 2026 11:43:07 +0000",
-      "section": "local"
-     },
-     {
-      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-      "published": "Sun, 20 Dec 2026 17:28:46 -0500",
-      "section": "world"
-     }
-    ],
-    "count": 2,
-    "issue": "Man, woman shot in Miami’s Little Haiti neighborhood, cops say"
    },
    {
     "iso": "USA",
@@ -2128,6 +2267,20 @@
     "issue": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks"
    },
    {
+    "iso": "HTI",
+    "name": "Haiti",
+    "stories": [
+     {
+      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "published": "Sun, 20 Dec 2026 17:28:46 -0500",
+      "section": "world"
+     }
+    ],
+    "count": 1,
+    "issue": "Hunger and child malnutrition worsening in Haiti, aid worker warns"
+   },
+   {
     "iso": "PRK",
     "name": "North Korea",
     "stories": [
@@ -2160,8 +2313,6 @@
   "countries_matched": 7,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
