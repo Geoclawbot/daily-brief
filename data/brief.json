@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T11:46:11-05:00",
- "generated_at_utc": "2026-12-23T16:46:11+00:00",
+ "generated_at": "2026-12-23T12:01:11-05:00",
+ "generated_at_utc": "2026-12-23T17:01:11+00:00",
  "weekday": "Wednesday",
  "date_label": "Wednesday, December 23",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-23T11:46:11-05:00",
+  "fetched_at": "2026-12-23T12:01:11-05:00",
   "curve": [
    {
     "time": "2026-12-23T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 81.6,
+   "temp": 81.7,
    "feels": 85.4,
    "humidity": 72,
-   "wind_mph": 13.4,
-   "wind_dir": 152,
-   "observed_at": "2026-12-23T11:45"
+   "wind_mph": 12.8,
+   "wind_dir": 153,
+   "observed_at": "2026-12-23T12:00"
   },
   "today": {
    "high": 82.0,
@@ -166,29 +166,91 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-23T11:46:13-05:00",
+  "fetched_at": "2026-12-23T12:01:12-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-23T11:46:14-05:00",
-  "aqi": 50,
+  "fetched_at": "2026-12-23T12:01:13-05:00",
+  "aqi": 49,
   "category": "Good",
-  "pm25": 5.5,
-  "pm10": 8.1,
-  "observed": "2026-12-23T11:00",
+  "pm25": 5.4,
+  "pm10": 8.0,
+  "observed": "2026-12-23T12:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
-  "source": "TomTom Traffic",
-  "fetched_at": "2026-12-23T11:46:15-05:00",
-  "route_shown": false,
-  "leg": null,
-  "direction": null,
+  "source": "TomTom Routing + Traffic",
+  "fetched_at": "2026-12-23T12:01:16-05:00",
+  "route_shown": true,
+  "leg": "Jackson Memorial → Home",
+  "direction": "return",
+  "depart_clock": "3:30 PM",
+  "depart_at": "2026-12-23T15:30:00-05:00",
+  "miles": 21.0,
+  "minutes": 60,
+  "delay_minutes": 0,
+  "toll_free": true,
+  "alternates": [
+   {
+    "miles": 22.6,
+    "minutes": 52,
+    "toll": true,
+    "saves": 8
+   },
+   {
+    "miles": 28.6,
+    "minutes": 56,
+    "toll": true,
+    "saves": 4
+   },
+   {
+    "miles": 25.5,
+    "minutes": 58,
+    "toll": true,
+    "saves": 2
+   },
+   {
+    "miles": 21.8,
+    "minutes": 60,
+    "toll": true,
+    "saves": 0
+   }
+  ],
+  "alternates_worth_taking": [],
+  "free_alternates": [
+   {
+    "miles": 21.0,
+    "minutes": 60,
+    "delay_minutes": 0,
+    "saves": 0
+   },
+   {
+    "miles": 26.6,
+    "minutes": 63,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 23.3,
+    "minutes": 74,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 23.7,
+    "minutes": 75,
+    "delay_minutes": 0
+   }
+  ],
+  "best_free": {
+   "miles": 21.0,
+   "minutes": 60,
+   "delay_minutes": 0,
+   "saves": 0
+  },
   "incidents": [],
   "incident_count": 0,
   "named_count": 0,
@@ -198,7 +260,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-23T11:46:15-05:00",
+  "fetched_at": "2026-12-23T12:01:16-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -239,7 +301,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-23T11:46:15-05:00",
+  "fetched_at": "2026-12-23T12:01:17-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -247,7 +309,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-23T11:46:15-05:00",
+  "fetched_at": "2026-12-23T12:01:17-05:00",
   "florida": "$3.2798",
   "national": "$3.3592",
   "diesel": "$4.9992",
@@ -256,7 +318,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-23T11:46:16-05:00",
+  "fetched_at": "2026-12-23T12:01:18-05:00",
   "streams": {
    "local": [
     {
@@ -373,6 +435,14 @@
     "media_type": "image"
    },
    {
+    "title": "‘WE NEED TO KILL THEM’: Man upset about stray golf balls threatens Hollywood officials, cops say",
+    "url": "https://www.local10.com/news/local/2026/12/23/we-need-to-kill-them-man-upset-about-stray-golf-balls-threatens-hollywood-officials-cops-say/",
+    "published": "Wed, 23 Dec 2026 16:52:14 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": "https://www.local10.com/resizer/v2/F4HNX4NT3JEDVL7C7IU5YFZ364.png?auth=4717330846bf6eec6d3f8a1ad1b7d3f558088a5be549f02c1e064ab116da0a98&smart=true&width=1200&height=900",
+    "media_type": "image"
+   },
+   {
     "title": "Self-proclaimed ‘Spiritual Christine’ psychic to appear before Broward judge",
     "url": "https://www.local10.com/news/local/2026/12/23/self-proclaimed-spiritual-christine-psychic-to-appear-before-broward-judge/",
     "published": "Wed, 23 Dec 2026 13:13:11 +0000",
@@ -421,14 +491,6 @@
     "media_type": null
    },
    {
-    "title": "Heat star Bam Adebayo holds annual toy drive on Kaseya Center hardwood",
-    "url": "https://www.local10.com/news/local/2026/12/22/heat-star-bam-adebayo-holds-annual-toy-drive-on-kaseya-center-hardwood/",
-    "published": "Tue, 22 Dec 2026 21:55:53 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
-   },
-   {
     "title": "Man proposes to girlfriend during record-setting toy drive at Kaseya Center in Miami",
     "url": "https://wsvn.com/news/local/miami-dade/toy-drive-marriage-proposal/",
     "published": "Wed, 23 Dec 2026 12:38:24 +0000",
@@ -437,11 +499,19 @@
     "media_type": "video"
    },
    {
-    "title": "3 arrested, accused of stealing weed whacker, pressure washer and other items from Holiday Inn in Hollywood",
-    "url": "https://wsvn.com/news/local/broward/hollywood-grand-theft-arrests/",
-    "published": "Tue, 22 Dec 2026 18:09:18 +0000",
+    "title": "Woman arrested in North Miami Beach over $582K mortgage fraud scheme, authorities say",
+    "url": "https://wsvn.com/news/local/woman-arrested-mortgage-fraud/",
+    "published": "Wed, 23 Dec 2026 16:48:26 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/c1dafc04-1089-43d9-b463-4d6e3f179701/4ec11869-3ef6-45bc-942c-35eab0f54ff0/main.mp4?fastly_token=NmIyYzNjMzdfM2NjYzBiMWFjNmFlNjBmNDJjNjlmOGY0Yzc0MDc1MzczYjlhNDZkZWMzMDg2MWFhYWE3NDQxMTAxNGQ4OTBlYV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9jMWRhZmMwNC0xMDg5LTQzZDktYjQ2My00ZDZlM2YxNzk3MDEvNGVjMTE4NjktM2VmNi00NWJjLTk0MmMtMzVlYWIwZjU0ZmYwL21haW4ubXA0",
+    "media": null,
+    "media_type": null
+   },
+   {
+    "title": "5 Jackson employees take major career step after graduating from pharmacy program at Miami-Dade College",
+    "url": "https://wsvn.com/news/local/miami-dade/jackson-health-upskill-miami-graduates/",
+    "published": "Wed, 23 Dec 2026 04:09:41 +0000",
+    "feed": "https://wsvn.com/news/local/feed/",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/4d992230-c957-4ec4-b0f5-6cb16124a043/053a5f81-bc69-4e53-98f6-0c0dd09ebb87/main.mp4?fastly_token=NmIyYzM2YmRfZTg2ZTIyYzcxMzVkNTA5ZDBmNTJjNjczYTE5Njk1ZDFjMWJiNjRmNTAwNzY2NjVhNWRmYTdjN2FkMzNiZjA5ZF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS80ZDk5MjIzMC1jOTU3LTRlYzQtYjBmNS02Y2IxNjEyNGEwNDMvMDUzYTVmODEtYmM2OS00ZTUzLTk4ZjYtMGMwZGQwOWViYjg3L21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -453,12 +523,12 @@
     "media_type": "video"
    },
    {
-    "title": "Broward-area lawmakers discuss bill to expand partnership between Broward Health, Memorial Healthcare System",
-    "url": "https://wsvn.com/news/local/broward/broward-health-memorial-partnership/",
-    "published": "Tue, 22 Dec 2026 22:52:17 +0000",
+    "title": "Woman arrested in North Miami Beach over $582K mortgage fraud scheme, authorities say",
+    "url": "https://wsvn.com/news/local/woman-arrested-mortgage-fraud/",
+    "published": "Wed, 23 Dec 2026 16:48:26 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/64e1177a-596e-4031-8303-23f85fafe0b0/124f02a8-66b2-4f97-a829-e89fb1b602b5/main.mp4?fastly_token=NmIyYzQzOTZfZTEyYmY4MDhhNWQxNjE3YzYxMTg3MjRlZWQ1MjcwMDQzMzdlNDJjNjYzMGI0NzRhNDM0YjFjNGQ5MDY5NTViNF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS82NGUxMTc3YS01OTZlLTQwMzEtODMwMy0yM2Y4NWZhZmUwYjAvMTI0ZjAyYTgtNjZiMi00Zjk3LWE4MjktZTg5ZmIxYjYwMmI1L21haW4ubXA0",
-    "media_type": "video"
+    "media": null,
+    "media_type": null
    },
    {
     "title": "Optimism, trepidation as holiday crowds head to MIA, FLL on year’s busiest travel day amid winter storm",
@@ -483,17 +553,17 @@
     "feed": "https://wsvn.com/news/local/feed/",
     "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/4d992230-c957-4ec4-b0f5-6cb16124a043/053a5f81-bc69-4e53-98f6-0c0dd09ebb87/main.mp4?fastly_token=NmIyYzM2YmRfZTg2ZTIyYzcxMzVkNTA5ZDBmNTJjNjczYTE5Njk1ZDFjMWJiNjRmNTAwNzY2NjVhNWRmYTdjN2FkMzNiZjA5ZF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS80ZDk5MjIzMC1jOTU3LTRlYzQtYjBmNS02Y2IxNjEyNGEwNDMvMDUzYTVmODEtYmM2OS00ZTUzLTk4ZjYtMGMwZGQwOWViYjg3L21haW4ubXA0",
     "media_type": "video"
-   },
-   {
-    "title": "House Democrats push back against possible military action in Cuba as tensions rise",
-    "url": "https://wsvn.com/news/us-world/us-democrats-oppose-cuba-military-action/",
-    "published": "Wed, 23 Dec 2026 03:47:11 +0000",
-    "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/35df5ec1-9269-4aca-aa32-9d7657ab982b/44cd9d4b-af65-4460-b933-a2b4af7f86cf/main.mp4?fastly_token=NmIyYzMyNzBfYTkyYjFhYWUyMzA1MDNiNjhmZjk1YTA4NTY3YzI5MzQzZGQ3MDI0MGZmN2IzODY5MGMyYjJjMDEzNzExY2Y2NV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8zNWRmNWVjMS05MjY5LTRhY2EtYWEzMi05ZDc2NTdhYjk4MmIvNDRjZDlkNGItYWY2NS00NDYwLWI5MzMtYTJiNGFmN2Y4NmNmL21haW4ubXA0",
-    "media_type": "video"
    }
   ],
   "colombia": [
+   {
+    "title": "Accidente en la vía Panamericana en Cauca: la hipótesis del aparatoso siniestro que deja por lo menos dos muertos y decena de heridos de bus escalera",
+    "url": "https://www.eltiempo.com/colombia/cali/accidente-en-la-via-panamericana-en-cauca-la-hipotesis-del-aparatoso-siniestro-que-deja-por-lo-menos-dos-muertos-y-decena-de-heridos-de-bus-escalera-3611487",
+    "published": "2026-12-23T11:36:29-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bf79247b34.r_d.1458-423-0.png",
+    "media_type": "image"
+   },
    {
     "title": "Grave accidente de chiva que se volcó en la vía Panamericana, sobre el sector de Mondomo, en el norte del Cauca: reportan varios heridos y fallecidos",
     "url": "https://www.eltiempo.com/colombia/otras-ciudades/grave-accidente-de-transito-en-la-via-panamericana-sobre-el-sector-de-mondomo-norte-del-cauca-reportan-varias-personas-heridas-y-fallecidas-3611482",
@@ -548,14 +618,6 @@
     "published": "2026-12-23T08:58:20-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/07/11/6a5233ca66d0b.png",
-    "media_type": "image"
-   },
-   {
-    "title": "Después de bloqueos y meses de reclamos, adjudican contrato por $12.479 millones para reemplazar el puente peatonal del Inem, en Soledad (Atlántico)",
-    "url": "https://www.eltiempo.com/colombia/barranquilla/despues-de-bloqueos-y-meses-de-reclamos-adjudican-contrato-por-12-479-millones-para-reemplazar-el-puente-peatonal-del-inem-en-soledad-atlantico-3611421",
-    "published": "2026-12-23T08:15:00-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/17/6aac04d506e0d.r_d.644-397-0.jpeg",
     "media_type": "image"
    }
   ],
@@ -629,7 +691,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-23T11:46:17-05:00",
+  "fetched_at": "2026-12-23T12:01:18-05:00",
   "items": [],
   "scanned": 5,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -637,7 +699,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (230) + USGS (13)",
-  "fetched_at": "2026-12-23T11:46:20-05:00",
+  "fetched_at": "2026-12-23T12:01:20-05:00",
   "events": [
    {
     "lat": 38.91,
@@ -2105,7 +2167,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-23T11:46:20-05:00",
+  "fetched_at": "2026-12-23T12:01:20-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2196,20 +2258,6 @@
     "issue": "China warns of countermeasures if U.S. enacts Congress' AI export controls"
    },
    {
-    "iso": "CUB",
-    "name": "Cuba",
-    "stories": [
-     {
-      "title": "House Democrats push back against possible military action in Cuba as tensions rise",
-      "url": "https://wsvn.com/news/us-world/us-democrats-oppose-cuba-military-action/",
-      "published": "Wed, 23 Dec 2026 03:47:11 +0000",
-      "section": "local"
-     }
-    ],
-    "count": 1,
-    "issue": "House Democrats push back against possible military action in Cuba as tensions rise"
-   },
-   {
     "iso": "HTI",
     "name": "Haiti",
     "stories": [
@@ -2253,7 +2301,7 @@
    }
   ],
   "headlines_scanned": 32,
-  "countries_matched": 9,
+  "countries_matched": 8,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
  "failures": [],
