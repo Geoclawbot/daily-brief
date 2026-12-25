@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T11:46:03-05:00",
- "generated_at_utc": "2026-12-25T16:46:03+00:00",
+ "generated_at": "2026-12-25T12:01:07-05:00",
+ "generated_at_utc": "2026-12-25T17:01:07+00:00",
  "weekday": "Friday",
  "date_label": "Friday, December 25",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2026-12-25T11:46:03-05:00",
+  "fetched_at": "2026-12-25T12:01:07-05:00",
   "curve": [
    {
     "time": "2026-12-25T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 59.7,
-   "feels": 49.6,
+   "temp": 59.3,
+   "feels": 50.0,
    "humidity": 39,
-   "wind_mph": 17.9,
+   "wind_mph": 17.2,
    "wind_dir": 348,
-   "observed_at": "2026-12-25T11:45"
+   "observed_at": "2026-12-25T12:00"
   },
   "today": {
    "high": 65.3,
@@ -166,29 +166,91 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-25T11:46:03-05:00",
+  "fetched_at": "2026-12-25T12:01:09-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-25T11:46:04-05:00",
-  "aqi": 38,
+  "fetched_at": "2026-12-25T12:01:09-05:00",
+  "aqi": 37,
   "category": "Good",
   "pm25": 4.3,
-  "pm10": 5.3,
-  "observed": "2026-12-25T11:00",
+  "pm10": 5.2,
+  "observed": "2026-12-25T12:00",
   "forecast": [],
   "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
-  "source": "TomTom Traffic",
-  "fetched_at": "2026-12-25T11:46:04-05:00",
-  "route_shown": false,
-  "leg": null,
-  "direction": null,
+  "source": "TomTom Routing + Traffic",
+  "fetched_at": "2026-12-25T12:01:11-05:00",
+  "route_shown": true,
+  "leg": "Jackson Memorial → Home",
+  "direction": "return",
+  "depart_clock": "3:30 PM",
+  "depart_at": "2026-12-25T15:30:00-05:00",
+  "miles": 20.6,
+  "minutes": 46,
+  "delay_minutes": 0,
+  "toll_free": true,
+  "alternates": [
+   {
+    "miles": 22.6,
+    "minutes": 43,
+    "toll": true,
+    "saves": 3
+   },
+   {
+    "miles": 20.8,
+    "minutes": 44,
+    "toll": true,
+    "saves": 2
+   },
+   {
+    "miles": 25.7,
+    "minutes": 50,
+    "toll": true,
+    "saves": -4
+   },
+   {
+    "miles": 29.3,
+    "minutes": 52,
+    "toll": true,
+    "saves": -6
+   }
+  ],
+  "alternates_worth_taking": [],
+  "free_alternates": [
+   {
+    "miles": 20.6,
+    "minutes": 46,
+    "delay_minutes": 0,
+    "saves": 0
+   },
+   {
+    "miles": 23.1,
+    "minutes": 54,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 22.5,
+    "minutes": 54,
+    "delay_minutes": 0
+   },
+   {
+    "miles": 23.7,
+    "minutes": 58,
+    "delay_minutes": 0
+   }
+  ],
+  "best_free": {
+   "miles": 20.6,
+   "minutes": 46,
+   "delay_minutes": 0,
+   "saves": 0
+  },
   "incidents": [],
   "incident_count": 0,
   "named_count": 0,
@@ -198,7 +260,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-25T11:46:05-05:00",
+  "fetched_at": "2026-12-25T12:01:11-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -239,7 +301,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-25T11:46:05-05:00",
+  "fetched_at": "2026-12-25T12:01:12-05:00",
   "issued": "700 PM EST Mon Nov 30 2026",
   "areas": [],
   "raw": "en Español\n\n000\nABNT20 KNHC 302309\nTWOAT \n\nTropical Weather Outlook\nNWS National Hurricane Center Miami FL\n700 PM EST Mon Nov 30 2026\n\nFor the North Atlantic...Caribbean Sea and the Gulf of America:\n\nTropical cyclone formation is not expected during the next 7 days.\n\nThis is the last regularly scheduled Tropical Weather Outlook of the \n2026 Atlantic Hurricane Season. Routine issuance of the Tropical \nWeather Outlook will resume on May 15, 2027. During the off-season, \nSpecial Tropical Weather Outlooks will be issued as conditions \nwarrant.\n\n$$\nForecaster Adams"
@@ -247,7 +309,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-25T11:46:05-05:00",
+  "fetched_at": "2026-12-25T12:01:12-05:00",
   "florida": "$3.2857",
   "national": "$3.3492",
   "diesel": "$4.9738",
@@ -256,7 +318,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-25T11:46:06-05:00",
+  "fetched_at": "2026-12-25T12:01:13-05:00",
   "streams": {
    "local": [
     {
@@ -629,15 +691,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-25T11:46:07-05:00",
+  "fetched_at": "2026-12-25T12:01:13-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (170) + USGS (8)",
-  "fetched_at": "2026-12-25T11:46:09-05:00",
+  "source": "GDACS (170) + USGS (7)",
+  "fetched_at": "2026-12-25T12:01:16-05:00",
   "events": [
    {
     "lat": 14.402,
@@ -698,19 +760,6 @@
     "mag": 5.1,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
     "when": 1798190196739,
-    "source": "USGS"
-   },
-   {
-    "lat": -5.5214,
-    "lon": 152.1982,
-    "kind": "earthquake",
-    "level": "green",
-    "title": "M5.1 — 130 km S of Kokopo, Papua New Guinea",
-    "place": "130 km S of Kokopo, Papua New Guinea",
-    "severity": "M5.1",
-    "mag": 5.1,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb",
-    "when": 1798131597192,
     "source": "USGS"
    },
    {
@@ -2086,13 +2135,25 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034541",
     "when": "Thu, 17 Dec 2026 04:06:04 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": 9.348961244656083,
+    "lon": -1.1829390153339596,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Ghana",
+    "place": "Ghana",
+    "severity": "Green impact for forestfire in 11799 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034546",
+    "when": "Wed, 16 Dec 2026 20:19:04 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 178,
+  "event_count": 177,
   "counts": {
    "red": 0,
    "orange": 4,
-   "green": 174
+   "green": 173
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2100,7 +2161,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-25T11:46:09-05:00",
+  "fetched_at": "2026-12-25T12:01:16-05:00",
   "countries": [
    {
     "iso": "UKR",
