@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-27T14:16:15-05:00",
- "generated_at_utc": "2026-12-27T19:16:15+00:00",
+ "generated_at": "2026-12-27T14:31:16-05:00",
+ "generated_at_utc": "2026-12-27T19:31:16+00:00",
  "weekday": "Sunday",
  "date_label": "Sunday, December 27",
  "is_weekend": true,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-27T14:16:15-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-27T14:31:16-05:00",
+  "curve": [
+   {
+    "time": "2026-12-27T05:00",
+    "hour": 5,
+    "temp": 69.5,
+    "feels": 71.7,
+    "humidity": 68,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-27T06:00",
+    "hour": 6,
+    "temp": 65.4,
+    "feels": 65.3,
+    "humidity": 79,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-27T07:00",
+    "hour": 7,
+    "temp": 62.4,
+    "feels": 63.7,
+    "humidity": 90,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-27T08:00",
+    "hour": 8,
+    "temp": 65.5,
+    "feels": 67.2,
+    "humidity": 85,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-27T09:00",
+    "hour": 9,
+    "temp": 71.2,
+    "feels": 73.6,
+    "humidity": 74,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-27T10:00",
+    "hour": 10,
+    "temp": 74.3,
+    "feels": 77.1,
+    "humidity": 70,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-27T11:00",
+    "hour": 11,
+    "temp": 75.8,
+    "feels": 80.1,
+    "humidity": 67,
+    "pop": 4
+   },
+   {
+    "time": "2026-12-27T12:00",
+    "hour": 12,
+    "temp": 79.0,
+    "feels": 84.3,
+    "humidity": 65,
+    "pop": 8
+   },
+   {
+    "time": "2026-12-27T13:00",
+    "hour": 13,
+    "temp": 75.3,
+    "feels": 75.7,
+    "humidity": 60,
+    "pop": 16
+   },
+   {
+    "time": "2026-12-27T14:00",
+    "hour": 14,
+    "temp": 77.0,
+    "feels": 79.5,
+    "humidity": 63,
+    "pop": 26
+   },
+   {
+    "time": "2026-12-27T15:00",
+    "hour": 15,
+    "temp": 76.3,
+    "feels": 80.5,
+    "humidity": 68,
+    "pop": 31
+   },
+   {
+    "time": "2026-12-27T16:00",
+    "hour": 16,
+    "temp": 76.2,
+    "feels": 79.6,
+    "humidity": 70,
+    "pop": 23
+   },
+   {
+    "time": "2026-12-27T17:00",
+    "hour": 17,
+    "temp": 74.5,
+    "feels": 77.3,
+    "humidity": 73,
+    "pop": 17
+   },
+   {
+    "time": "2026-12-27T18:00",
+    "hour": 18,
+    "temp": 73.2,
+    "feels": 76.8,
+    "humidity": 77,
+    "pop": 9
+   },
+   {
+    "time": "2026-12-27T19:00",
+    "hour": 19,
+    "temp": 71.7,
+    "feels": 75.5,
+    "humidity": 81,
+    "pop": 6
+   },
+   {
+    "time": "2026-12-27T20:00",
+    "hour": 20,
+    "temp": 70.1,
+    "feels": 74.6,
+    "humidity": 90,
+    "pop": 6
+   },
+   {
+    "time": "2026-12-27T21:00",
+    "hour": 21,
+    "temp": 68.8,
+    "feels": 73.3,
+    "humidity": 93,
+    "pop": 4
+   }
+  ],
+  "current": {
+   "temp": 75.8,
+   "feels": 78.7,
+   "humidity": 66,
+   "wind_mph": 4.6,
+   "wind_dir": 267,
+   "observed_at": "2026-12-27T14:30"
+  },
+  "today": {
+   "high": 79.3,
+   "low": 62.3,
+   "feels_max": 84.3,
+   "pop_max": 31
+  },
+  "peak_feels": 84.3,
+  "peak_hour": 12
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-27T14:16:15-05:00",
+  "fetched_at": "2026-12-27T14:31:16-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-27T14:16:16-05:00",
+  "fetched_at": "2026-12-27T14:31:17-05:00",
   "aqi": 52,
   "category": "Moderate",
   "pm25": 9.0,
@@ -32,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2026-12-27T14:16:16-05:00",
+  "fetched_at": "2026-12-27T14:31:17-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -45,7 +198,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-27T14:16:16-05:00",
+  "fetched_at": "2026-12-27T14:31:18-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -86,7 +239,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-27T14:16:16-05:00",
+  "fetched_at": "2026-12-27T14:31:18-05:00",
   "issued": "1100 AM EST Sun Dec 27 2026",
   "areas": [
    {
@@ -100,7 +253,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-27T14:16:17-05:00",
+  "fetched_at": "2026-12-27T14:31:18-05:00",
   "florida": "$3.2812",
   "national": "$3.3413",
   "diesel": "$4.9420",
@@ -109,7 +262,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-27T14:16:17-05:00",
+  "fetched_at": "2026-12-27T14:31:18-05:00",
   "streams": {
    "local": [
     {
@@ -286,7 +439,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/southwest-miami-dade-house-fire-injured/",
     "published": "Sun, 27 Dec 2026 13:45:10 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/e4f61d92-061e-4072-9258-f1b3d727421a/fe65da6b-9724-4b03-a6c3-5f2e062d65ae/main.mp4?fastly_token=NmIzMTZlNmNfN2VhYTY0MTI0NzM0YjQyNzEzYWFmNDZlYWFjY2NhNGE0OWQ0NzRiNTMyMDA3NzkyYWVlYTJlNmZiYzgwZTU1ZF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9lNGY2MWQ5Mi0wNjFlLTQwNzItOTI1OC1mMWIzZDcyNzQyMWEvZmU2NWRhNmItOTcyNC00YjAzLWE2YzMtNWYyZTA2MmQ2NWFlL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/e4f61d92-061e-4072-9258-f1b3d727421a/fe65da6b-9724-4b03-a6c3-5f2e062d65ae/main.mp4?fastly_token=NmIzMWI4NjFfMGMyNWJjNDZhYTA2ZTAwNGFmOTQyNDc3MjFhYTU5ZDJjMTFiNzBlODgwY2I5ZGM2NWM5NjFlNTFkNTM4N2M3MV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9lNGY2MWQ5Mi0wNjFlLTQwNzItOTI1OC1mMWIzZDcyNzQyMWEvZmU2NWRhNmItOTcyNC00YjAzLWE2YzMtNWYyZTA2MmQ2NWFlL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -326,7 +479,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/southwest-miami-dade-house-fire-injured/",
     "published": "Sun, 27 Dec 2026 13:45:10 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/e4f61d92-061e-4072-9258-f1b3d727421a/fe65da6b-9724-4b03-a6c3-5f2e062d65ae/main.mp4?fastly_token=NmIzMTZlNmNfN2VhYTY0MTI0NzM0YjQyNzEzYWFmNDZlYWFjY2NhNGE0OWQ0NzRiNTMyMDA3NzkyYWVlYTJlNmZiYzgwZTU1ZF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9lNGY2MWQ5Mi0wNjFlLTQwNzItOTI1OC1mMWIzZDcyNzQyMWEvZmU2NWRhNmItOTcyNC00YjAzLWE2YzMtNWYyZTA2MmQ2NWFlL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/e4f61d92-061e-4072-9258-f1b3d727421a/fe65da6b-9724-4b03-a6c3-5f2e062d65ae/main.mp4?fastly_token=NmIzMWI4NjFfMGMyNWJjNDZhYTA2ZTAwNGFmOTQyNDc3MjFhYTU5ZDJjMTFiNzBlODgwY2I5ZGM2NWM5NjFlNTFkNTM4N2M3MV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS9lNGY2MWQ5Mi0wNjFlLTQwNzItOTI1OC1mMWIzZDcyNzQyMWEvZmU2NWRhNmItOTcyNC00YjAzLWE2YzMtNWYyZTA2MmQ2NWFlL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -414,6 +567,14 @@
   ],
   "world": [
    {
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "published": "Sun, 27 Dec 2026 14:07:38 -0500",
+    "feed": "https://feeds.npr.org/1004/rss.xml",
+    "media": null,
+    "media_type": null
+   },
+   {
     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
     "published": "Sun, 27 Dec 2026 09:56:47 -0500",
@@ -468,21 +629,13 @@
     "feed": "https://feeds.npr.org/1004/rss.xml",
     "media": null,
     "media_type": null
-   },
-   {
-    "title": "Boko Haram attack kills dozens of Chadian soldiers",
-    "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-    "published": "Sat, 26 Dec 2026 06:32:03 -0500",
-    "feed": "https://feeds.npr.org/1004/rss.xml",
-    "media": null,
-    "media_type": null
    }
   ]
  },
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-27T14:16:17-05:00",
+  "fetched_at": "2026-12-27T14:31:18-05:00",
   "items": [],
   "scanned": 2,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -490,7 +643,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (143) + USGS (13)",
-  "fetched_at": "2026-12-27T14:16:19-05:00",
+  "fetched_at": "2026-12-27T14:31:20-05:00",
   "events": [
    {
     "lat": -6.9537,
@@ -1958,7 +2111,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-27T14:16:19-05:00",
+  "fetched_at": "2026-12-27T14:31:20-05:00",
   "countries": [
    {
     "iso": "ISR",
@@ -2075,8 +2228,6 @@
   "countries_matched": 7,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
