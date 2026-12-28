@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-28T15:31:15-05:00",
- "generated_at_utc": "2026-12-28T20:31:15+00:00",
+ "generated_at": "2026-12-28T15:46:10-05:00",
+ "generated_at_utc": "2026-12-28T20:46:10+00:00",
  "weekday": "Monday",
  "date_label": "Monday, December 28",
  "is_weekend": false,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-28T15:31:15-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-28T15:46:10-05:00",
+  "curve": [
+   {
+    "time": "2026-12-28T05:00",
+    "hour": 5,
+    "temp": 62.4,
+    "feels": 60.5,
+    "humidity": 87,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T06:00",
+    "hour": 6,
+    "temp": 60.2,
+    "feels": 58.0,
+    "humidity": 86,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T07:00",
+    "hour": 7,
+    "temp": 59.7,
+    "feels": 57.8,
+    "humidity": 85,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T08:00",
+    "hour": 8,
+    "temp": 58.7,
+    "feels": 56.6,
+    "humidity": 86,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T09:00",
+    "hour": 9,
+    "temp": 59.5,
+    "feels": 56.8,
+    "humidity": 84,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T10:00",
+    "hour": 10,
+    "temp": 61.7,
+    "feels": 59.0,
+    "humidity": 74,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T11:00",
+    "hour": 11,
+    "temp": 64.7,
+    "feels": 62.7,
+    "humidity": 65,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T12:00",
+    "hour": 12,
+    "temp": 66.0,
+    "feels": 64.6,
+    "humidity": 62,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T13:00",
+    "hour": 13,
+    "temp": 66.8,
+    "feels": 65.8,
+    "humidity": 54,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T14:00",
+    "hour": 14,
+    "temp": 67.9,
+    "feels": 65.7,
+    "humidity": 49,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T15:00",
+    "hour": 15,
+    "temp": 67.6,
+    "feels": 64.4,
+    "humidity": 52,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T16:00",
+    "hour": 16,
+    "temp": 66.8,
+    "feels": 63.5,
+    "humidity": 52,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T17:00",
+    "hour": 17,
+    "temp": 64.9,
+    "feels": 61.6,
+    "humidity": 54,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T18:00",
+    "hour": 18,
+    "temp": 61.0,
+    "feels": 58.2,
+    "humidity": 59,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T19:00",
+    "hour": 19,
+    "temp": 58.5,
+    "feels": 55.3,
+    "humidity": 66,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T20:00",
+    "hour": 20,
+    "temp": 56.7,
+    "feels": 52.7,
+    "humidity": 66,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-28T21:00",
+    "hour": 21,
+    "temp": 55.1,
+    "feels": 51.3,
+    "humidity": 72,
+    "pop": 0
+   }
+  ],
+  "current": {
+   "temp": 67.1,
+   "feels": 63.9,
+   "humidity": 52,
+   "wind_mph": 6.9,
+   "wind_dir": 337,
+   "observed_at": "2026-12-28T15:45"
+  },
+  "today": {
+   "high": 67.9,
+   "low": 51.8,
+   "feels_max": 70.5,
+   "pop_max": 0
+  },
+  "peak_feels": 65.8,
+  "peak_hour": 13
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-28T15:31:18-05:00",
+  "fetched_at": "2026-12-28T15:46:11-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-28T15:31:19-05:00",
+  "fetched_at": "2026-12-28T15:46:11-05:00",
   "aqi": 35,
   "category": "Good",
   "pm25": 4.7,
@@ -32,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-28T15:31:20-05:00",
+  "fetched_at": "2026-12-28T15:46:14-05:00",
   "route_shown": true,
   "leg": "Jackson Memorial → Home",
   "direction": "return",
@@ -40,69 +193,69 @@
   "depart_at": "now",
   "miles": 21.0,
   "minutes": 56,
-  "delay_minutes": 3,
+  "delay_minutes": 1,
   "toll_free": true,
   "alternates": [
    {
     "miles": 26.8,
-    "minutes": 40,
+    "minutes": 42,
     "toll": true,
-    "saves": 16
+    "saves": 14
    },
    {
     "miles": 29.2,
-    "minutes": 47,
+    "minutes": 48,
     "toll": true,
-    "saves": 9
+    "saves": 8
    },
    {
     "miles": 22.6,
-    "minutes": 49,
+    "minutes": 51,
     "toll": true,
-    "saves": 7
+    "saves": 5
    },
    {
-    "miles": 24.8,
-    "minutes": 53,
+    "miles": 24.6,
+    "minutes": 55,
     "toll": true,
-    "saves": 3
+    "saves": 1
    }
   ],
   "alternates_worth_taking": [
    {
     "miles": 26.8,
-    "minutes": 40,
+    "minutes": 42,
     "toll": true,
-    "saves": 16
+    "saves": 14
    }
   ],
   "free_alternates": [
    {
     "miles": 21.0,
     "minutes": 56,
-    "delay_minutes": 3,
+    "delay_minutes": 1,
     "saves": 0
    },
    {
-    "miles": 26.6,
-    "minutes": 59,
+    "miles": 23.4,
+    "minutes": 65,
     "delay_minutes": 0
    },
    {
     "miles": 23.4,
-    "minutes": 70,
+    "minutes": 71,
     "delay_minutes": 0
    },
    {
-    "miles": 23.7,
-    "minutes": 71,
+    "miles": 22.1,
+    "minutes": 66,
     "delay_minutes": 0
    }
   ],
   "best_free": {
    "miles": 21.0,
    "minutes": 56,
-   "delay_minutes": 3,
+   "delay_minutes": 1,
    "saves": 0
   },
   "incidents": [],
@@ -114,7 +267,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-28T15:31:21-05:00",
+  "fetched_at": "2026-12-28T15:46:14-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -149,17 +302,13 @@
     "text": "826/Palmetto Expressway off-ramp will be reduced from two to one lane."
    }
   ],
-  "fl511_all": [
-   "Northeast | Nassau | Yulee: There is water on the roadway on US-17 NB at Lippizan Court. Use caution in the area. | Dec 28 2026, 1:18 PM",
-   "Panhandle | Wakulla | US-98: A major incident has closed all eastbound and westbound lanes near CR-365 in Waukulla County. Motorists are advised to seek alternate route and use caution in the area. | Dec 28 2026, 2:25 PM",
-   "Panhandle | Gulf | SR-22 : A major incident has closed all lanes near Old Panama Highway in Gulf County. Motorists are advised to seek alternate route and use caution in the area. | Dec 28 2026, 3:12 PM"
-  ],
+  "fl511_all": [],
   "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-28T15:31:21-05:00",
+  "fetched_at": "2026-12-28T15:46:15-05:00",
   "issued": "1005 AM EST Mon Dec 28 2026",
   "areas": [
    {
@@ -173,7 +322,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-28T15:31:21-05:00",
+  "fetched_at": "2026-12-28T15:46:15-05:00",
   "florida": "$3.2793",
   "national": "$3.3348",
   "diesel": "$4.9438",
@@ -182,7 +331,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-28T15:31:22-05:00",
+  "fetched_at": "2026-12-28T15:46:16-05:00",
   "streams": {
    "local": [
     {
@@ -367,7 +516,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/cuban-exiles-pray-us-strike/",
     "published": "Mon, 28 Dec 2026 18:43:23 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/888270bf-759e-4272-bfc3-76a3f2b7ce42/9e7907e2-ca59-47be-ad07-7d56fb0d2bda/main.mp4?fastly_token=NmIzMzA2NjBfNmQwNmMzNTc4MjNhYzZmMjlkNGFkYTRlYzUzMjdmYWExMDc2NDUzN2RhYjk4ZTlkMzA0OGE3ZGJjNzJjYzFkNl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS84ODgyNzBiZi03NTllLTQyNzItYmZjMy03NmEzZjJiN2NlNDIvOWU3OTA3ZTItY2E1OS00N2JlLWFkMDctN2Q1NmZiMGQyYmRhL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/888270bf-759e-4272-bfc3-76a3f2b7ce42/9e7907e2-ca59-47be-ad07-7d56fb0d2bda/main.mp4?fastly_token=NmIzMzFmMmNfZDQxZWFjMGY5OTEyZGU3ZWI1ZDljMzUxMWIyY2YwOTI4NzQ3NWE4MGU2ZTE1YmI4Y2EwMzk4MzY5OWNiYzYxOF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS84ODgyNzBiZi03NTllLTQyNzItYmZjMy03NmEzZjJiN2NlNDIvOWU3OTA3ZTItY2E1OS00N2JlLWFkMDctN2Q1NmZiMGQyYmRhL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -375,7 +524,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/1-dead-1-hospitalized-in-nw-miami-dade-home-shooting/",
     "published": "Sun, 27 Dec 2026 23:24:02 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/9c922e6a-5dc0-46aa-8b28-a600d251a2f5/a49fc664-a218-41e1-8149-a9fea55abf7d/main.mp4?fastly_token=NmIzMmQ0MmFfOTVmMDQ3NDY1ZTQxZjQ0YzNjYWVhYWFiOGE0MzRmMmZiMzQ5ZjkxNzU1MzE4NWYyZjkzNGUwOWI1MGIzZjdhOF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS85YzkyMmU2YS01ZGMwLTQ2YWEtOGIyOC1hNjAwZDI1MWEyZjUvYTQ5ZmM2NjQtYTIxOC00MWUxLTgxNDktYTlmZWE1NWFiZjdkL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/9c922e6a-5dc0-46aa-8b28-a600d251a2f5/a49fc664-a218-41e1-8149-a9fea55abf7d/main.mp4?fastly_token=NmIzMzFlMzlfZGIzNjZjZDM3ODk5ZDQ1MDllNWM5MDM1YWQ2YWMwMjJlMTFmNzU0OWI4NWRjMDAzYmRlYWRkODA4NDVmYzhmZF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS85YzkyMmU2YS01ZGMwLTQ2YWEtOGIyOC1hNjAwZDI1MWEyZjUvYTQ5ZmM2NjQtYTIxOC00MWUxLTgxNDktYTlmZWE1NWFiZjdkL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -391,7 +540,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/cuban-exiles-pray-us-strike/",
     "published": "Mon, 28 Dec 2026 18:43:23 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/888270bf-759e-4272-bfc3-76a3f2b7ce42/9e7907e2-ca59-47be-ad07-7d56fb0d2bda/main.mp4?fastly_token=NmIzMzA2NjBfNmQwNmMzNTc4MjNhYzZmMjlkNGFkYTRlYzUzMjdmYWExMDc2NDUzN2RhYjk4ZTlkMzA0OGE3ZGJjNzJjYzFkNl8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS84ODgyNzBiZi03NTllLTQyNzItYmZjMy03NmEzZjJiN2NlNDIvOWU3OTA3ZTItY2E1OS00N2JlLWFkMDctN2Q1NmZiMGQyYmRhL21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/888270bf-759e-4272-bfc3-76a3f2b7ce42/9e7907e2-ca59-47be-ad07-7d56fb0d2bda/main.mp4?fastly_token=NmIzMzFmMmNfZDQxZWFjMGY5OTEyZGU3ZWI1ZDljMzUxMWIyY2YwOTI4NzQ3NWE4MGU2ZTE1YmI4Y2EwMzk4MzY5OWNiYzYxOF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS84ODgyNzBiZi03NTllLTQyNzItYmZjMy03NmEzZjJiN2NlNDIvOWU3OTA3ZTItY2E1OS00N2JlLWFkMDctN2Q1NmZiMGQyYmRhL21haW4ubXA0",
     "media_type": "video"
    },
    {
@@ -431,7 +580,7 @@
    {
     "title": "Alerta por dengue en el Valle: reportan 5.200 casos, 69 de ellos graves y dos muertes en Buga y Cartago; autoridades piden eliminar criaderos",
     "url": "https://www.eltiempo.com/colombia/cali/alerta-por-dengue-en-el-valle-reportan-5-200-casos-69-de-ellos-graves-y-dos-muertes-en-buga-y-cartago-autoridades-piden-eliminar-criaderos-3612343",
-    "published": "2026-12-28T15:23:20-05:00",
+    "published": "2026-12-28T15:25:51-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/06/17/6a3304560fc50.r_d.832-464-0.png",
     "media_type": "image"
@@ -555,15 +704,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-28T15:31:23-05:00",
+  "fetched_at": "2026-12-28T15:46:16-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (134) + USGS (20)",
-  "fetched_at": "2026-12-28T15:31:26-05:00",
+  "source": "GDACS (134) + USGS (19)",
+  "fetched_at": "2026-12-28T15:46:18-05:00",
   "events": [
    {
     "lat": -3.3242,
@@ -805,19 +954,6 @@
     "mag": 4.7,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921",
     "when": 1798486101711,
-    "source": "USGS"
-   },
-   {
-    "lat": -6.5956,
-    "lon": 129.8352,
-    "kind": "earthquake",
-    "level": "green",
-    "title": "M4.7 — Banda Sea",
-    "place": "Banda Sea",
-    "severity": "M4.7",
-    "mag": 4.7,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wa",
-    "when": 1798403578193,
     "source": "USGS"
    },
    {
@@ -2024,13 +2160,25 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034711",
     "when": "Tue, 22 Dec 2026 16:05:09 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": 6.702577049039372,
+    "lon": 25.413823160473246,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Central African Republic",
+    "place": "Central African Republic",
+    "severity": "Green impact for forestfire in 10595 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034713",
+    "when": "Tue, 22 Dec 2026 16:07:41 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 154,
+  "event_count": 153,
   "counts": {
    "red": 0,
    "orange": 8,
-   "green": 146
+   "green": 145
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2038,7 +2186,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-28T15:31:26-05:00",
+  "fetched_at": "2026-12-28T15:46:18-05:00",
   "countries": [
    {
     "iso": "CUB",
@@ -2159,8 +2307,6 @@
   "countries_matched": 6,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
