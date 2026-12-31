@@ -1,26 +1,179 @@
 {
- "generated_at": "2026-12-31T13:16:09-05:00",
- "generated_at_utc": "2026-12-31T18:16:09+00:00",
+ "generated_at": "2026-12-31T13:30:46-05:00",
+ "generated_at_utc": "2026-12-31T18:30:46+00:00",
  "weekday": "Thursday",
  "date_label": "Thursday, December 31",
  "is_weekend": false,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2026-12-31T13:16:09-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2026-12-31T13:30:46-05:00",
+  "curve": [
+   {
+    "time": "2026-12-31T05:00",
+    "hour": 5,
+    "temp": 56.3,
+    "feels": 53.9,
+    "humidity": 91,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-31T06:00",
+    "hour": 6,
+    "temp": 56.7,
+    "feels": 54.0,
+    "humidity": 88,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-31T07:00",
+    "hour": 7,
+    "temp": 55.7,
+    "feels": 53.9,
+    "humidity": 89,
+    "pop": 2
+   },
+   {
+    "time": "2026-12-31T08:00",
+    "hour": 8,
+    "temp": 56.6,
+    "feels": 53.9,
+    "humidity": 91,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-31T09:00",
+    "hour": 9,
+    "temp": 60.4,
+    "feels": 57.4,
+    "humidity": 83,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-31T10:00",
+    "hour": 10,
+    "temp": 64.4,
+    "feels": 61.6,
+    "humidity": 75,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-31T11:00",
+    "hour": 11,
+    "temp": 67.9,
+    "feels": 66.7,
+    "humidity": 76,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-31T12:00",
+    "hour": 12,
+    "temp": 71.2,
+    "feels": 70.8,
+    "humidity": 70,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-31T13:00",
+    "hour": 13,
+    "temp": 73.2,
+    "feels": 71.5,
+    "humidity": 62,
+    "pop": 1
+   },
+   {
+    "time": "2026-12-31T14:00",
+    "hour": 14,
+    "temp": 73.7,
+    "feels": 71.9,
+    "humidity": 61,
+    "pop": 6
+   },
+   {
+    "time": "2026-12-31T15:00",
+    "hour": 15,
+    "temp": 73.7,
+    "feels": 71.9,
+    "humidity": 61,
+    "pop": 5
+   },
+   {
+    "time": "2026-12-31T16:00",
+    "hour": 16,
+    "temp": 72.9,
+    "feels": 71.0,
+    "humidity": 62,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-31T17:00",
+    "hour": 17,
+    "temp": 70.7,
+    "feels": 69.0,
+    "humidity": 67,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-31T18:00",
+    "hour": 18,
+    "temp": 67.0,
+    "feels": 65.5,
+    "humidity": 73,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-31T19:00",
+    "hour": 19,
+    "temp": 64.6,
+    "feels": 62.5,
+    "humidity": 72,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-31T20:00",
+    "hour": 20,
+    "temp": 62.8,
+    "feels": 60.8,
+    "humidity": 74,
+    "pop": 0
+   },
+   {
+    "time": "2026-12-31T21:00",
+    "hour": 21,
+    "temp": 61.1,
+    "feels": 59.5,
+    "humidity": 77,
+    "pop": 0
+   }
+  ],
+  "current": {
+   "temp": 74.1,
+   "feels": 72.4,
+   "humidity": 61,
+   "wind_mph": 13.2,
+   "wind_dir": 26,
+   "observed_at": "2026-12-31T13:30"
+  },
+  "today": {
+   "high": 74.3,
+   "low": 55.1,
+   "feels_max": 71.9,
+   "pop_max": 9
+  },
+  "peak_feels": 71.9,
+  "peak_hour": 14
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2026-12-31T13:16:10-05:00",
+  "fetched_at": "2026-12-31T13:30:49-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2026-12-31T13:16:10-05:00",
+  "fetched_at": "2026-12-31T13:30:50-05:00",
   "aqi": 42,
   "category": "Good",
   "pm25": 10.1,
@@ -32,7 +185,7 @@
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2026-12-31T13:16:12-05:00",
+  "fetched_at": "2026-12-31T13:30:52-05:00",
   "route_shown": true,
   "leg": "Jackson Memorial → Home",
   "direction": "return",
@@ -107,7 +260,7 @@
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2026-12-31T13:16:13-05:00",
+  "fetched_at": "2026-12-31T13:30:52-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -142,16 +295,13 @@
     "text": "826/Palmetto Expressway off-ramp will be reduced from two to one lane."
    }
   ],
-  "fl511_all": [
-   "Northeast | St. Johns | St Augustine: There is lane blocking construction on SR-16 between US-17 and Shands Bridge. Use caution in the area. | Dec 31 2026, 8:32 AM",
-   "Northeast | Duval | Jacksonville: Due to a special event, All NB and SB lanes of the Main St Bridge will be closed from 12PM to 4pm. Use caution in the area and seek alternate route. | Dec 31 2026, 10:54 AM"
-  ],
+  "fl511_all": [],
   "fl511_local": []
  },
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2026-12-31T13:16:13-05:00",
+  "fetched_at": "2026-12-31T13:30:52-05:00",
   "issued": "1005 AM EST Mon Dec 28 2026",
   "areas": [
    {
@@ -165,7 +315,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2026-12-31T13:16:13-05:00",
+  "fetched_at": "2026-12-31T13:30:52-05:00",
   "florida": "$3.2271",
   "national": "$3.3380",
   "diesel": "$4.8986",
@@ -174,7 +324,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2026-12-31T13:16:14-05:00",
+  "fetched_at": "2026-12-31T13:30:53-05:00",
   "streams": {
    "local": [
     {
@@ -283,6 +433,14 @@
   ],
   "local": [
    {
+    "title": "BSO: Driver dragged pedestrian, then stopped for coffee and cigarettes in Pompano Beach",
+    "url": "https://www.local10.com/news/local/2026/12/31/bso-driver-dragged-pedestrian-then-stopped-for-coffee-and-cigarettes-in-pompano-beach/",
+    "published": "Thu, 31 Dec 2026 18:16:57 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": "https://www.local10.com/resizer/v2/TN4PAHIPV75NHA5DKULABFKEDA.jpg?auth=23939b2c7ec40a7aaf4dec7a444515d79f499cf727519cabd9b3a6734095b718&smart=true&width=1200&height=900",
+    "media_type": "image"
+   },
+   {
     "title": "Lauderhill firefighters pull woman from burning home; firefighter suffers minor injury",
     "url": "https://www.local10.com/news/local/2026/12/31/lauderhill-firefighters-pull-woman-from-burning-home-firefighter-suffers-minor-injury/",
     "published": "Thu, 31 Dec 2026 17:39:14 +0000",
@@ -337,14 +495,6 @@
     "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
     "media": "https://www.local10.com/resizer/v2/ZQ6F3RMC2ZAATP5EHHHR5L2W3Q.jpg?auth=c38e83441b016b81009e1426cf079453f6067fc09b6ca6cc5be450e92b5f76bc&smart=true&width=1200&height=900",
     "media_type": "image"
-   },
-   {
-    "title": "Trump’s Cuba strategy raises questions about regime change and military action",
-    "url": "https://www.local10.com/news/local/2026/12/30/trumps-cuba-strategy-raises-questions-about-regime-change-and-military-action/",
-    "published": "Wed, 30 Dec 2026 23:41:42 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
    },
    {
     "title": "Crews extinguish overnight fire at Deerfield Beach condo complex",
@@ -413,6 +563,14 @@
   ],
   "colombia": [
    {
+    "title": "Videos | Habitantes del Cauca graban la guerra desde las ventanas: el alto riesgo para población por el ataque de disidentes con drones en fin de año",
+    "url": "https://www.eltiempo.com/colombia/cali/videos-habitantes-del-cauca-graban-la-guerra-desde-las-ventanas-el-alto-riesgo-para-poblacion-por-el-ataque-de-disidentes-con-drones-en-fin-de-ano-3613035",
+    "published": "2026-12-31T13:09:53-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36984224c59.r_d.184-701-0.png",
+    "media_type": "image"
+   },
+   {
     "title": "Violento cierre de año en el Nordeste de Antioquia: tres militares muertos y cuatro heridos en dos ataques con drones en menos de 48 horas",
     "url": "https://www.eltiempo.com/colombia/medellin/violento-cierre-de-ano-en-el-nordeste-de-antioquia-tres-militares-muertos-y-cuatro-heridos-en-dos-ataques-con-drones-en-menos-de-48-horas-3613040",
     "published": "2026-12-31T12:46:36-05:00",
@@ -466,14 +624,6 @@
     "published": "2026-12-31T10:23:47-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b36710b1bc5e.r_d.960-540-0.png",
-    "media_type": "image"
-   },
-   {
-    "title": "Tragedia de fin de año en Barrancabermeja: dos hermanos de 8 y 4 años murieron en accidente con tractomula",
-    "url": "https://www.eltiempo.com/colombia/santander/tragedia-de-fin-de-ano-en-barrancabermeja-dos-hermanos-de-8-y-4-anos-murieron-en-accidente-con-tractomula-3612990",
-    "published": "2026-12-31T10:16:23-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2022/12/09/639341e0ee975.r_d.674-104-0.jpeg",
     "media_type": "image"
    }
   ],
@@ -547,15 +697,15 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2026-12-31T13:16:15-05:00",
+  "fetched_at": "2026-12-31T13:30:54-05:00",
   "items": [],
-  "scanned": 6,
+  "scanned": 5,
   "note": "Headline-level only. Acreage and containment need the article."
  },
  "events": {
   "ok": true,
-  "source": "GDACS (126) + USGS (12)",
-  "fetched_at": "2026-12-31T13:16:18-05:00",
+  "source": "GDACS (126) + USGS (11)",
+  "fetched_at": "2026-12-31T13:30:55-05:00",
   "events": [
    {
     "lat": -9.4194,
@@ -655,19 +805,6 @@
     "mag": 5.1,
     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
     "when": 1798660610098,
-    "source": "USGS"
-   },
-   {
-    "lat": -17.577,
-    "lon": -172.0961,
-    "kind": "earthquake",
-    "level": "green",
-    "title": "M4.8 — 232 km ENE of Neiafu, Tonga",
-    "place": "232 km ENE of Neiafu, Tonga",
-    "severity": "M4.8",
-    "mag": 4.8,
-    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
-    "when": 1798654982959,
     "source": "USGS"
    },
    {
@@ -2008,13 +2145,25 @@
     "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034714",
     "when": "Tue, 22 Dec 2026 16:08:05 GMT",
     "source": "GDACS"
+   },
+   {
+    "lat": 9.47687069081798,
+    "lon": 18.633992310539323,
+    "kind": "wildfire",
+    "level": "green",
+    "title": "Green forest fire notification in Chad",
+    "place": "Chad",
+    "severity": "Green impact for forestfire in 17455 ha",
+    "url": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539",
+    "when": "Thu, 17 Dec 2026 04:03:13 GMT",
+    "source": "GDACS"
    }
   ],
-  "event_count": 138,
+  "event_count": 137,
   "counts": {
    "red": 0,
    "orange": 5,
-   "green": 133
+   "green": 132
   },
   "failed_sources": [],
   "note": "Recorded events with coordinates. Not a threat assessment."
@@ -2022,18 +2171,12 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2026-12-31T13:16:18-05:00",
+  "fetched_at": "2026-12-31T13:30:56-05:00",
   "countries": [
    {
     "iso": "CUB",
     "name": "Cuba",
     "stories": [
-     {
-      "title": "Trump’s Cuba strategy raises questions about regime change and military action",
-      "url": "https://www.local10.com/news/local/2026/12/30/trumps-cuba-strategy-raises-questions-about-regime-change-and-military-action/",
-      "published": "Wed, 30 Dec 2026 23:41:42 +0000",
-      "section": "local"
-     },
      {
       "title": "State Department issues regional security alert for Caribbean due to ‘complex’ relations with Cuba; travelers at MIA react to warning",
       "url": "https://wsvn.com/news/us-world/us-state-dept-caribbean-alert/",
@@ -2059,8 +2202,8 @@
       "section": "world"
      }
     ],
-    "count": 5,
-    "issue": "Trump’s Cuba strategy raises questions about regime change and military action"
+    "count": 4,
+    "issue": "State Department issues regional security alert for Caribbean due to ‘complex’ relations with Cuba; travelers at MIA react to warning"
    },
    {
     "iso": "GRC",
@@ -2151,8 +2294,6 @@
   "countries_matched": 7,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather"
- ],
- "health": "10/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
