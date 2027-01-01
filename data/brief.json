@@ -1,39 +1,198 @@
 {
- "generated_at": "2027-01-01T16:16:12-05:00",
- "generated_at_utc": "2027-01-01T21:16:12+00:00",
+ "generated_at": "2027-01-01T16:30:49-05:00",
+ "generated_at_utc": "2027-01-01T21:30:49+00:00",
  "weekday": "Friday",
  "date_label": "Friday, January 1",
  "is_weekend": false,
  "weather": {
-  "ok": false,
-  "source": "Open-Meteo",
-  "fetched_at": "2027-01-01T16:16:12-05:00",
-  "error": "429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=25.971228&longitude=-80.362648&hourly=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation_probability&daily=temperature_2m_max%2Ctemperature_2m_min%2Capparent_temperature_max%2Cpreci"
+  "ok": true,
+  "source": "Open-Meteo (ECMWF/GFS blend)",
+  "fetched_at": "2027-01-01T16:30:49-05:00",
+  "curve": [
+   {
+    "time": "2027-01-01T05:00",
+    "hour": 5,
+    "temp": 54.6,
+    "feels": 53.5,
+    "humidity": 91,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T06:00",
+    "hour": 6,
+    "temp": 54.0,
+    "feels": 52.5,
+    "humidity": 91,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T07:00",
+    "hour": 7,
+    "temp": 53.9,
+    "feels": 52.8,
+    "humidity": 91,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T08:00",
+    "hour": 8,
+    "temp": 56.2,
+    "feels": 55.1,
+    "humidity": 94,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T09:00",
+    "hour": 9,
+    "temp": 60.7,
+    "feels": 59.3,
+    "humidity": 83,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T10:00",
+    "hour": 10,
+    "temp": 66.7,
+    "feels": 65.4,
+    "humidity": 69,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T11:00",
+    "hour": 11,
+    "temp": 69.6,
+    "feels": 69.5,
+    "humidity": 68,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T12:00",
+    "hour": 12,
+    "temp": 72.2,
+    "feels": 71.3,
+    "humidity": 63,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T13:00",
+    "hour": 13,
+    "temp": 74.3,
+    "feels": 73.6,
+    "humidity": 55,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T14:00",
+    "hour": 14,
+    "temp": 74.3,
+    "feels": 73.2,
+    "humidity": 52,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T15:00",
+    "hour": 15,
+    "temp": 73.6,
+    "feels": 70.3,
+    "humidity": 47,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T16:00",
+    "hour": 16,
+    "temp": 72.4,
+    "feels": 69.2,
+    "humidity": 49,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T17:00",
+    "hour": 17,
+    "temp": 70.1,
+    "feels": 66.6,
+    "humidity": 51,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T18:00",
+    "hour": 18,
+    "temp": 66.0,
+    "feels": 63.5,
+    "humidity": 58,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T19:00",
+    "hour": 19,
+    "temp": 63.7,
+    "feels": 62.0,
+    "humidity": 64,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T20:00",
+    "hour": 20,
+    "temp": 62.0,
+    "feels": 60.0,
+    "humidity": 69,
+    "pop": 0
+   },
+   {
+    "time": "2027-01-01T21:00",
+    "hour": 21,
+    "temp": 60.3,
+    "feels": 58.9,
+    "humidity": 77,
+    "pop": 0
+   }
+  ],
+  "current": {
+   "temp": 71.5,
+   "feels": 67.9,
+   "humidity": 50,
+   "wind_mph": 9.7,
+   "wind_dir": 44,
+   "observed_at": "2027-01-01T16:30"
+  },
+  "today": {
+   "high": 74.6,
+   "low": 53.4,
+   "feels_max": 73.6,
+   "pop_max": 0
+  },
+  "peak_feels": 73.6,
+  "peak_hour": 13
  },
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2027-01-01T16:16:12-05:00",
+  "fetched_at": "2027-01-01T16:30:50-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
-  "ok": false,
-  "source": "Air quality",
-  "fetched_at": "2027-01-01T16:16:38-05:00",
-  "error": "HTTPSConnectionPool(host='air-quality-api.open-meteo.com', port=443): Read timed out. (read timeout=25)"
+  "ok": true,
+  "source": "Open-Meteo air quality (no key)",
+  "fetched_at": "2027-01-01T16:30:51-05:00",
+  "aqi": 46,
+  "category": "Good",
+  "pm25": 8.6,
+  "pm10": 12.7,
+  "observed": "2027-01-01T16:00",
+  "forecast": [],
+  "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
  },
  "commute": {
   "ok": true,
   "source": "TomTom Routing + Traffic",
-  "fetched_at": "2027-01-01T16:16:40-05:00",
+  "fetched_at": "2027-01-01T16:30:54-05:00",
   "route_shown": true,
   "leg": "Jackson Memorial → Home",
   "direction": "return",
   "depart_clock": "3:30 PM",
   "depart_at": "now",
   "miles": 20.6,
-  "minutes": 45,
+  "minutes": 44,
   "delay_minutes": 0,
   "toll_free": true,
   "alternates": [
@@ -41,38 +200,38 @@
     "miles": 26.8,
     "minutes": 35,
     "toll": true,
-    "saves": 10
+    "saves": 9
    },
    {
     "miles": 25.1,
     "minutes": 38,
     "toll": true,
-    "saves": 7
+    "saves": 6
    },
    {
     "miles": 25.1,
     "minutes": 39,
     "toll": true,
-    "saves": 6
+    "saves": 5
    },
    {
     "miles": 29.3,
     "minutes": 39,
     "toll": true,
-    "saves": 6
+    "saves": 5
    }
   ],
   "alternates_worth_taking": [],
   "free_alternates": [
    {
     "miles": 20.6,
-    "minutes": 45,
+    "minutes": 44,
     "delay_minutes": 0,
     "saves": 0
    },
    {
     "miles": 28.2,
-    "minutes": 46,
+    "minutes": 45,
     "delay_minutes": 2
    },
    {
@@ -81,14 +240,14 @@
     "delay_minutes": 0
    },
    {
-    "miles": 26.3,
-    "minutes": 58,
+    "miles": 23.2,
+    "minutes": 60,
     "delay_minutes": 0
    }
   ],
   "best_free": {
    "miles": 20.6,
-   "minutes": 45,
+   "minutes": 44,
    "delay_minutes": 0,
    "saves": 0
   },
@@ -98,10 +257,10 @@
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 960,
+    "delay_s": 1234,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-01T21:08:45Z"
+    "start": "2027-01-01T20:38:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -118,17 +277,7 @@
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 706,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T20:53:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 569,
+    "delay_s": 651,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T21:07:45Z"
@@ -141,7 +290,7 @@
      "US-41 S",
      "FL-A1A"
     ],
-    "delay_s": 517,
+    "delay_s": 607,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T18:37:15Z"
@@ -151,7 +300,47 @@
     "roads": [
      "FL-A1A"
     ],
+    "delay_s": 500,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T19:54:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
     "delay_s": 495,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T18:12:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 415,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T20:53:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 323,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T21:06:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 297,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T20:12:45Z"
@@ -161,37 +350,27 @@
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 470,
+    "delay_s": 282,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-01T19:54:15Z"
+    "start": "2027-01-01T21:25:45Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-814"
+     "FL-810"
     ],
-    "delay_s": 383,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T21:12:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 372,
+    "delay_s": 261,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-01T18:12:15Z"
+    "start": "2027-01-01T17:41:15Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-842"
     ],
-    "delay_s": 328,
+    "delay_s": 252,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T20:57:45Z"
@@ -201,29 +380,59 @@
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 282,
+    "delay_s": 244,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-01T20:38:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-820"
-    ],
-    "delay_s": 274,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T21:06:45Z"
+    "start": "2027-01-01T21:08:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 272,
+    "delay_s": 234,
     "magnitude": 2,
     "description": "Queuing traffic",
+    "start": "2027-01-01T21:17:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 204,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-01T21:17:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 201,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T21:13:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-907"
+    ],
+    "delay_s": 199,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T21:29:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-820"
+    ],
+    "delay_s": 197,
+    "magnitude": 3,
+    "description": "Stationary traffic",
     "start": "2027-01-01T21:06:45Z"
    },
    {
@@ -231,7 +440,7 @@
     "roads": [
      "FL-842"
     ],
-    "delay_s": 267,
+    "delay_s": 190,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T21:06:15Z"
@@ -239,49 +448,49 @@
    {
     "county": "Broward",
     "roads": [
-     "FL-810"
+     "FL-A1A"
     ],
-    "delay_s": 262,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T17:41:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-870"
-    ],
-    "delay_s": 258,
+    "delay_s": 179,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2027-01-01T20:15:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 N"
-    ],
-    "delay_s": 178,
-    "magnitude": 1,
-    "description": "Slow traffic",
-    "start": "2027-01-01T21:09:45Z"
+    "start": "2027-01-01T21:18:15Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-816"
     ],
-    "delay_s": 171,
+    "delay_s": 172,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2027-01-01T21:07:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-858"
+    ],
+    "delay_s": 171,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T21:28:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-814"
+    ],
+    "delay_s": 170,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T21:27:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-907"
     ],
-    "delay_s": 161,
+    "delay_s": 151,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T21:06:45Z"
@@ -291,60 +500,31 @@
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 138,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T20:10:45Z"
+    "delay_s": 137,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T21:28:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
+     "FL-91 S",
+     "Florida's Tpke S"
     ],
-    "delay_s": 134,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T21:13:15Z"
+    "delay_s": 131,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T21:21:45Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-A1A"
+     "FL-870"
     ],
-    "delay_s": 128,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T20:58:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 123,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T21:06:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 116,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T21:04:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "I-95 N"
-    ],
-    "delay_s": 115,
+    "delay_s": 127,
     "magnitude": 1,
     "description": "Slow traffic",
-    "start": "2027-01-01T20:49:45Z"
+    "start": "2027-01-01T20:15:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -352,7 +532,7 @@
      "US-41 S",
      "FL-A1A"
     ],
-    "delay_s": 95,
+    "delay_s": 127,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T21:01:15Z"
@@ -360,53 +540,33 @@
    {
     "county": "Broward",
     "roads": [
-     "FL-869"
+     "FL-A1A"
     ],
-    "delay_s": 80,
+    "delay_s": 119,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-01T21:13:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-814"
-    ],
-    "delay_s": 48,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T20:47:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-838"
-    ],
-    "delay_s": null,
-    "magnitude": 0,
-    "description": "Roadworks; New roadworks layout",
-    "start": "2026-12-13T01:55:15Z"
+    "start": "2027-01-01T21:26:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-972"
+     "US-41 N"
     ],
-    "delay_s": null,
-    "magnitude": 0,
-    "description": "Roadworks; New roadworks layout",
-    "start": "2026-11-24T23:56:45Z"
+    "delay_s": 118,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T21:20:45Z"
    }
   ],
-  "incident_count": 219,
-  "named_count": 31,
-  "major_count": 3,
+  "incident_count": 233,
+  "named_count": 37,
+  "major_count": 4,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2027-01-01T16:16:40-05:00",
+  "fetched_at": "2027-01-01T16:30:54-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -447,7 +607,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2027-01-01T16:16:40-05:00",
+  "fetched_at": "2027-01-01T16:30:54-05:00",
   "issued": "1005 AM EST Mon Dec 28 2026",
   "areas": [
    {
@@ -461,7 +621,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2027-01-01T16:16:40-05:00",
+  "fetched_at": "2027-01-01T16:30:55-05:00",
   "florida": "$3.1996",
   "national": "$3.3345",
   "diesel": "$4.8660",
@@ -470,7 +630,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2027-01-01T16:16:41-05:00",
+  "fetched_at": "2027-01-01T16:30:56-05:00",
   "streams": {
    "local": [
     {
@@ -579,6 +739,14 @@
   ],
   "local": [
    {
+    "title": "Man, woman charged after fight in which victim was pepper-sprayed, nearly hit by car",
+    "url": "https://www.local10.com/news/local/2027/01/01/man-woman-charged-after-fight-in-which-victim-was-pepper-sprayed-nearly-hit-by-car/",
+    "published": "Fri, 01 Jan 2027 21:21:36 +0000",
+    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
+    "media": "https://www.local10.com/resizer/v2/KJSQJE7DUVHDNA3S7R7IMPRONE.jpg?auth=f2ab109cd6f31836114318c00590ed6e1cc1afe2341f226b057d7cda9c85a35b&smart=true&width=1200&height=900",
+    "media_type": "image"
+   },
+   {
     "title": "Mother accused of leaving children, ages 5 and 7, alone in car while she worked in Plantation",
     "url": "https://www.local10.com/news/local/2027/01/01/mother-accused-of-leaving-children-ages-5-and-7-alone-in-car-while-she-worked-in-plantation/",
     "published": "Fri, 01 Jan 2027 20:46:30 +0000",
@@ -633,14 +801,6 @@
     "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
     "media": "https://www.local10.com/resizer/v2/XRFY3TGIJJFCTHOPV7ITXPYVHM.png?auth=e9a67cf5fb2dc899eeb0bc14cfb588292199632c1d46fc8b9db7d827acb0fd33&smart=true&width=1200&height=900",
     "media_type": "image"
-   },
-   {
-    "title": "CIA assessment raises questions about U.S. claims behind Cuba airstrikes",
-    "url": "https://www.local10.com/news/local/2026/12/31/cia-assessment-raises-questions-about-us-claims-behind-cuba-airstrikes/",
-    "published": "Thu, 31 Dec 2026 23:42:20 +0000",
-    "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
-    "media": null,
-    "media_type": null
    },
    {
     "title": "Crews extinguish overnight fire at Deerfield Beach condo complex",
@@ -703,7 +863,7 @@
     "url": "https://wsvn.com/news/local/miami-dade/miami-wynwood-hit-run/",
     "published": "Fri, 01 Jan 2027 12:43:52 +0000",
     "feed": "https://wsvn.com/news/local/feed/",
-    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/8254bc6e-a8fd-4dbb-a96b-407ae28efec6/7543826a-1242-48db-b484-b4559df314e6/main.mp4?fastly_token=NmIzODFkYjNfNmMxNzY3NDZjM2YwYzVlNjM4ZTBjNGIyMWZhMGZhZTBhZWQ5MzJjYjQxOTI0MjQ4NzAxMWU0NWJlMmI1MDg4NV8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS84MjU0YmM2ZS1hOGZkLTRkYmItYTk2Yi00MDdhZTI4ZWZlYzYvNzU0MzgyNmEtMTI0Mi00OGRiLWI0ODQtYjQ1NTlkZjMxNGU2L21haW4ubXA0",
+    "media": "https://fastly-signed-us-east-1-prod.brightcovecdn.com/media/v1/pmp4/static/clear/4368278029001/3fb7130f-cafd-4ac3-86ae-3e03b8d0d7a0/48b57bb4-bcce-46f3-bbf0-77e2e3cfc65b/main.mp4?fastly_token=NmIzODZlOTdfOGEyNGIzNTA1ZTJiZjIzNjBiMjM4YTQwNWYyMDYxNWE4MDhhNjhmOGFlZDY4NjgyNGM3YjliOWFhMmNjMmFhMF8vL2Zhc3RseS1zaWduZWQtdXMtZWFzdC0xLXByb2QuYnJpZ2h0Y292ZWNkbi5jb20vbWVkaWEvdjEvcG1wNC9zdGF0aWMvY2xlYXIvNDM2ODI3ODAyOTAwMS8zZmI3MTMwZi1jYWZkLTRhYzMtODZhZS0zZTAzYjhkMGQ3YTAvNDhiNTdiYjQtYmNjZS00NmYzLWJiZjAtNzdlMmUzY2ZjNjViL21haW4ubXA0",
     "media_type": "video"
    }
   ],
@@ -843,7 +1003,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2027-01-01T16:16:42-05:00",
+  "fetched_at": "2027-01-01T16:30:56-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -851,7 +1011,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (125) + USGS (9)",
-  "fetched_at": "2027-01-01T16:16:44-05:00",
+  "fetched_at": "2027-01-01T16:30:59-05:00",
   "events": [
    {
     "lat": 14.402,
@@ -2315,7 +2475,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2027-01-01T16:16:44-05:00",
+  "fetched_at": "2027-01-01T16:30:59-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2348,20 +2508,6 @@
     ],
     "count": 4,
     "issue": "Ataque de abejas dejó cuatro personas lesionadas en el cerro de las Tres Cruces de Medellín: los bomberos acudieron a la emergencia"
-   },
-   {
-    "iso": "CUB",
-    "name": "Cuba",
-    "stories": [
-     {
-      "title": "CIA assessment raises questions about U.S. claims behind Cuba airstrikes",
-      "url": "https://www.local10.com/news/local/2026/12/31/cia-assessment-raises-questions-about-us-claims-behind-cuba-airstrikes/",
-      "published": "Thu, 31 Dec 2026 23:42:20 +0000",
-      "section": "local"
-     }
-    ],
-    "count": 1,
-    "issue": "CIA assessment raises questions about U.S. claims behind Cuba airstrikes"
    },
    {
     "iso": "GRC",
@@ -2435,12 +2581,9 @@
    }
   ],
   "headlines_scanned": 32,
-  "countries_matched": 7,
+  "countries_matched": 6,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [
-  "weather",
-  "air"
- ],
- "health": "9/11 sources ok"
+ "failures": [],
+ "health": "11/11 sources ok"
 }
