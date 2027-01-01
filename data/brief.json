@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T18:31:08-05:00",
- "generated_at_utc": "2027-01-01T23:31:08+00:00",
+ "generated_at": "2027-01-01T18:46:05-05:00",
+ "generated_at_utc": "2027-01-01T23:46:05+00:00",
  "weekday": "Friday",
  "date_label": "Friday, January 1",
  "is_weekend": false,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2027-01-01T18:31:09-05:00",
+  "fetched_at": "2027-01-01T18:46:05-05:00",
   "curve": [
    {
     "time": "2027-01-01T05:00",
@@ -109,16 +109,16 @@
     "time": "2027-01-01T17:00",
     "hour": 17,
     "temp": 71.5,
-    "feels": 69.0,
-    "humidity": 52,
+    "feels": 69.2,
+    "humidity": 53,
     "pop": 0
    },
    {
     "time": "2027-01-01T18:00",
     "hour": 18,
     "temp": 67.1,
-    "feels": 65.4,
-    "humidity": 55,
+    "feels": 65.5,
+    "humidity": 56,
     "pop": 0
    },
    {
@@ -133,26 +133,26 @@
     "time": "2027-01-01T20:00",
     "hour": 20,
     "temp": 63.3,
-    "feels": 60.8,
-    "humidity": 65,
+    "feels": 60.7,
+    "humidity": 64,
     "pop": 0
    },
    {
     "time": "2027-01-01T21:00",
     "hour": 21,
     "temp": 61.5,
-    "feels": 60.1,
-    "humidity": 76,
+    "feels": 60.0,
+    "humidity": 75,
     "pop": 0
    }
   ],
   "current": {
-   "temp": 65.8,
-   "feels": 63.7,
-   "humidity": 57,
-   "wind_mph": 5.1,
-   "wind_dir": 8,
-   "observed_at": "2027-01-01T18:30"
+   "temp": 65.2,
+   "feels": 63.4,
+   "humidity": 59,
+   "wind_mph": 4.5,
+   "wind_dir": 19,
+   "observed_at": "2027-01-01T18:45"
   },
   "today": {
    "high": 74.6,
@@ -166,26 +166,20 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2027-01-01T18:31:09-05:00",
+  "fetched_at": "2027-01-01T18:46:05-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
-  "ok": true,
-  "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2027-01-01T18:31:09-05:00",
-  "aqi": 48,
-  "category": "Good",
-  "pm25": 11.4,
-  "pm10": 14.9,
-  "observed": "2027-01-01T18:00",
-  "forecast": [],
-  "note": "Add AIRNOW_API_KEY for EPA observations and a multi-day forecast."
+  "ok": false,
+  "source": "Air quality",
+  "fetched_at": "2027-01-01T18:46:06-05:00",
+  "error": "429 Client Error: Too Many Requests for url: https://air-quality-api.open-meteo.com/v1/air-quality?latitude=25.971228&longitude=-80.362648&current=us_aqi%2Cpm2_5%2Cpm10&timezone=America%2FNew_York"
  },
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2027-01-01T18:31:09-05:00",
+  "fetched_at": "2027-01-01T18:46:06-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
@@ -203,105 +197,53 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-41 S",
-     "FL-5"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2027-01-01T23:29:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 N",
-     "FL-5"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2027-01-01T23:29:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 633,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T21:17:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
      "US-41 N",
      "FL-A1A"
     ],
-    "delay_s": 546,
+    "delay_s": 572,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T22:47:15Z"
    },
    {
-    "county": "Broward",
+    "county": "Miami-Dade",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 503,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T22:46:45Z"
+    "delay_s": 525,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T21:17:15Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 427,
+    "delay_s": 372,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-01T20:12:45Z"
+    "start": "2027-01-01T23:37:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 348,
+    "delay_s": 346,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2027-01-01T22:40:15Z"
    },
    {
-    "county": "Broward",
-    "roads": [
-     "FL-842"
-    ],
-    "delay_s": 336,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T23:09:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 295,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T21:39:15Z"
-   },
-   {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
+     "I-95 N"
     ],
-    "delay_s": 254,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T23:21:45Z"
+    "delay_s": 314,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T23:38:15Z"
    },
    {
     "county": "Broward",
@@ -309,87 +251,203 @@
      "FL-7",
      "US-441 N"
     ],
-    "delay_s": 247,
+    "delay_s": 303,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-01T22:45:45Z"
    },
    {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "FL-970"
+    ],
+    "delay_s": 285,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T23:41:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "US-41 S",
+     "FL-5"
+    ],
+    "delay_s": 243,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T23:42:15Z"
+   },
+   {
     "county": "Broward",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 245,
+    "delay_s": 240,
     "magnitude": 3,
     "description": "Stationary traffic",
+    "start": "2027-01-01T20:12:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-970"
+    ],
+    "delay_s": 233,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T23:42:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 192,
+    "magnitude": 2,
+    "description": "Queuing traffic",
     "start": "2027-01-01T23:12:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-41 S"
+     "FL-91 S",
+     "Florida's Tpke S"
     ],
-    "delay_s": 197,
+    "delay_s": 191,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2027-01-01T23:15:45Z"
+    "start": "2027-01-01T23:09:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-41 N"
+     "FL-A1A"
     ],
-    "delay_s": 189,
+    "delay_s": 181,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T23:38:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-842"
+    ],
+    "delay_s": 175,
     "magnitude": 1,
     "description": "Slow traffic",
-    "start": "2027-01-01T23:22:45Z"
+    "start": "2027-01-01T23:09:15Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 186,
+    "delay_s": 162,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2027-01-01T21:07:45Z"
+    "start": "2027-01-01T23:30:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 S"
+    ],
+    "delay_s": 160,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-01T23:41:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 155,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T23:36:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-A1A"
+    ],
+    "delay_s": 153,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T22:46:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-41 N",
+     "FL-A1A"
+    ],
+    "delay_s": 149,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T23:43:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-842"
+    ],
+    "delay_s": 137,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-01T23:42:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-915"
+    ],
+    "delay_s": 125,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-01T23:40:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 186,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T22:40:15Z"
+    "delay_s": 121,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-01T23:42:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 70,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-01T23:35:15Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-A1A"
+     "FL-869"
     ],
-    "delay_s": 182,
+    "delay_s": 61,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-01T23:28:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 170,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T20:53:45Z"
+    "start": "2027-01-01T23:42:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "I-95 N"
     ],
-    "delay_s": 170,
+    "delay_s": 54,
     "magnitude": 1,
     "description": "Slow traffic",
     "start": "2027-01-01T20:49:45Z"
@@ -397,114 +455,54 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-A1A"
+     "FL-836 W"
     ],
-    "delay_s": 161,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T22:46:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 150,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T23:19:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-907"
-    ],
-    "delay_s": 146,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T23:28:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-913"
-    ],
-    "delay_s": 133,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T23:25:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 131,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T21:17:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 118,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T23:23:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "I-95 S"
-    ],
-    "delay_s": 109,
+    "delay_s": 34,
     "magnitude": 1,
     "description": "Slow traffic",
-    "start": "2027-01-01T23:19:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-907"
-    ],
-    "delay_s": 105,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T23:25:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 S",
-     "FL-A1A"
-    ],
-    "delay_s": 87,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-01T22:39:15Z"
+    "start": "2027-01-01T23:43:15Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-814"
+     "FL-838"
     ],
-    "delay_s": 81,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-01T23:12:45Z"
+    "delay_s": null,
+    "magnitude": 0,
+    "description": "Roadworks; New roadworks layout",
+    "start": "2026-12-13T01:55:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-972"
+    ],
+    "delay_s": null,
+    "magnitude": 0,
+    "description": "Roadworks; New roadworks layout",
+    "start": "2026-11-24T23:56:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-7",
+     "US-441 N"
+    ],
+    "delay_s": null,
+    "magnitude": 0,
+    "description": "Roadworks; New roadworks layout",
+    "start": "2026-12-13T10:08:45Z"
    }
   ],
-  "incident_count": 229,
-  "named_count": 37,
-  "major_count": 4,
+  "incident_count": 218,
+  "named_count": 30,
+  "major_count": 1,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2027-01-01T18:31:10-05:00",
+  "fetched_at": "2027-01-01T18:46:07-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -545,7 +543,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2027-01-01T18:31:10-05:00",
+  "fetched_at": "2027-01-01T18:46:07-05:00",
   "issued": "1005 AM EST Mon Dec 28 2026",
   "areas": [
    {
@@ -559,7 +557,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2027-01-01T18:31:10-05:00",
+  "fetched_at": "2027-01-01T18:46:07-05:00",
   "florida": "$3.1996",
   "national": "$3.3345",
   "diesel": "$4.8660",
@@ -568,7 +566,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2027-01-01T18:31:11-05:00",
+  "fetched_at": "2027-01-01T18:46:08-05:00",
   "streams": {
    "local": [
     {
@@ -677,17 +675,17 @@
   ],
   "local": [
    {
-    "title": "Passengers evacuated from plane after landing gear emergency on Fort Lauderdale airport runway",
-    "url": "https://www.local10.com/news/local/2027/01/01/passengers-evacuated-from-plane-after-emergency-on-runway-at-fort-lauderdale-airport/",
-    "published": "Fri, 01 Jan 2027 22:39:17 +0000",
+    "title": "CIA assessment raises questions about U.S. claims behind Cuba airstrikes",
+    "url": "https://www.local10.com/news/local/2026/12/31/cia-assessment-raises-questions-about-us-claims-behind-cuba-airstrikes/",
+    "published": "Thu, 31 Dec 2026 23:42:20 +0000",
     "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
     "media": null,
     "media_type": null
    },
    {
-    "title": "CIA assessment raises questions about U.S. claims behind Cuba airstrikes",
-    "url": "https://www.local10.com/news/local/2026/12/31/cia-assessment-raises-questions-about-us-claims-behind-cuba-airstrikes/",
-    "published": "Thu, 31 Dec 2026 23:42:20 +0000",
+    "title": "Passengers evacuated from plane after landing gear emergency on Fort Lauderdale airport runway",
+    "url": "https://www.local10.com/news/local/2027/01/01/passengers-evacuated-from-plane-after-emergency-on-runway-at-fort-lauderdale-airport/",
+    "published": "Fri, 01 Jan 2027 22:39:17 +0000",
     "feed": "https://www.local10.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml",
     "media": null,
     "media_type": null
@@ -807,6 +805,22 @@
   ],
   "colombia": [
    {
+    "title": "Antioquia sumó 129 quemados por pólvora en la temporada decembrina del 2026: 37 son menores de edad y nueve personas sufrieron amputaciones",
+    "url": "https://www.eltiempo.com/colombia/medellin/antioquia-sumo-129-quemados-por-polvora-en-la-temporada-decembrina-del-2026-37-son-menores-de-edad-y-nueve-personas-sufrieron-amputaciones-3613171",
+    "published": "2027-01-01T18:29:42-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b38336208a10.r_d.318-549-1.jpeg",
+    "media_type": "image"
+   },
+   {
+    "title": "Frustran atentado en Villavicencio, confirma el presidente De La Espriella; falleció presunto responsable de ataque contra la Gobernación del Meta",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/frustran-atentado-en-villavicencio-confirma-el-presidente-de-la-espriella-fallecio-presunto-responsable-de-ataque-contra-la-gobernacion-del-meta-3613170",
+    "published": "2027-01-01T18:26:34-05:00",
+    "feed": "https://www.eltiempo.com/rss/colombia.xml",
+    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b38355070005.r_d.280-383-0.png",
+    "media_type": "image"
+   },
+   {
     "title": "El drama de la madre de soldado muerto un día después de cumplir 21 años: 'Él me decía que allá andaba con cuidado porque había muchas minas'",
     "url": "https://www.eltiempo.com/colombia/medellin/el-drama-de-la-madre-de-soldado-muerto-un-dia-despues-de-cumplir-21-anos-el-me-decia-que-alla-andaba-con-cuidado-porque-habia-muchas-minas-3613166",
     "published": "2027-01-01T18:01:32-05:00",
@@ -852,22 +866,6 @@
     "published": "2027-01-01T12:41:42-05:00",
     "feed": "https://www.eltiempo.com/rss/colombia.xml",
     "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2027/01/01/6b37e1ab66d6b.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "Luto en el periodismo: adiós a María del Rosario ‘la Nena’ Arrázola, la voz cartagenera que retrató el alma de Colombia",
-    "url": "https://www.eltiempo.com/colombia/otras-ciudades/luto-en-el-periodismo-adios-a-maria-del-rosario-la-nena-arrazola-la-voz-cartagenera-que-retrato-el-alma-de-colombia-3613127",
-    "published": "2027-01-01T11:44:41-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/09/18/66eaf38ab7a31.jpeg",
-    "media_type": "image"
-   },
-   {
-    "title": "En medio de pleitos judiciales y disputa por 158.000 millones de pesos en Valle, el Área Metropolitana del Suroccidente asume funciones: así operará",
-    "url": "https://www.eltiempo.com/colombia/cali/en-medio-de-pleitos-judiciales-y-disputa-por-158-000-millones-de-pesos-en-valle-el-area-metropolitana-del-suroccidente-asume-funciones-asi-operara-3613122",
-    "published": "2027-01-01T12:11:36-05:00",
-    "feed": "https://www.eltiempo.com/rss/colombia.xml",
-    "media": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/28/6ae2844b6d938.jpeg",
     "media_type": "image"
    }
   ],
@@ -941,7 +939,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2027-01-01T18:31:11-05:00",
+  "fetched_at": "2027-01-01T18:46:09-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -949,7 +947,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (107) + USGS (11)",
-  "fetched_at": "2027-01-01T18:31:13-05:00",
+  "fetched_at": "2027-01-01T18:46:11-05:00",
   "events": [
    {
     "lat": 14.402,
@@ -2391,7 +2389,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2027-01-01T18:31:13-05:00",
+  "fetched_at": "2027-01-01T18:46:11-05:00",
   "countries": [
    {
     "iso": "COL",
@@ -2420,15 +2418,9 @@
       "url": "https://www.eltiempo.com/colombia/medellin/medellin-registro-180-capturados-837-intervenciones-de-control-y-5-150-armas-blancas-incautadas-en-2026-500-llamadas-de-emergencia-en-fin-de-ano-3613133",
       "published": "2027-01-01T12:41:42-05:00",
       "section": "colombia"
-     },
-     {
-      "title": "Luto en el periodismo: adiós a María del Rosario ‘la Nena’ Arrázola, la voz cartagenera que retrató el alma de Colombia",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/luto-en-el-periodismo-adios-a-maria-del-rosario-la-nena-arrazola-la-voz-cartagenera-que-retrato-el-alma-de-colombia-3613127",
-      "published": "2027-01-01T11:44:41-05:00",
-      "section": "colombia"
      }
     ],
-    "count": 5,
+    "count": 4,
     "issue": "Dos temblores en Colombia sacudieron Santander en menos de 10 minutos este 1.º de enero: reporte del Servicio Geológico"
    },
    {
@@ -2498,6 +2490,8 @@
   "countries_matched": 5,
   "note": "A country appears here because a headline named it, not because anyone graded its importance."
  },
- "failures": [],
- "health": "11/11 sources ok"
+ "failures": [
+  "air"
+ ],
+ "health": "10/11 sources ok"
 }
