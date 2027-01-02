@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T11:15:43-05:00",
- "generated_at_utc": "2027-01-02T16:15:43+00:00",
+ "generated_at": "2027-01-02T11:30:48-05:00",
+ "generated_at_utc": "2027-01-02T16:30:48+00:00",
  "weekday": "Saturday",
  "date_label": "Saturday, January 2",
  "is_weekend": true,
  "weather": {
   "ok": true,
   "source": "Open-Meteo (ECMWF/GFS blend)",
-  "fetched_at": "2027-01-02T11:15:43-05:00",
+  "fetched_at": "2027-01-02T11:30:48-05:00",
   "curve": [
    {
     "time": "2027-01-02T05:00",
@@ -147,12 +147,12 @@
    }
   ],
   "current": {
-   "temp": 70.2,
-   "feels": 68.9,
+   "temp": 71.2,
+   "feels": 70.5,
    "humidity": 58,
-   "wind_mph": 6.5,
-   "wind_dir": 3,
-   "observed_at": "2027-01-02T11:15"
+   "wind_mph": 5.9,
+   "wind_dir": 360,
+   "observed_at": "2027-01-02T11:30"
   },
   "today": {
    "high": 75.1,
@@ -166,14 +166,14 @@
  "alerts": {
   "ok": true,
   "source": "NWS api.weather.gov/alerts",
-  "fetched_at": "2027-01-02T11:15:43-05:00",
+  "fetched_at": "2027-01-02T11:30:48-05:00",
   "alerts": [],
   "count": 0
  },
  "air": {
   "ok": true,
   "source": "Open-Meteo air quality (no key)",
-  "fetched_at": "2027-01-02T11:15:44-05:00",
+  "fetched_at": "2027-01-02T11:30:49-05:00",
   "aqi": 47,
   "category": "Good",
   "pm25": 8.4,
@@ -185,11 +185,33 @@
  "commute": {
   "ok": true,
   "source": "TomTom Traffic",
-  "fetched_at": "2027-01-02T11:15:44-05:00",
+  "fetched_at": "2027-01-02T11:30:49-05:00",
   "route_shown": false,
   "leg": null,
   "direction": null,
   "incidents": [
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "FL-5"
+    ],
+    "delay_s": 1568,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-02T16:07:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-821 S",
+     "Florida's Tpke S"
+    ],
+    "delay_s": 1059,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-02T15:59:45Z"
+   },
    {
     "county": "Miami-Dade",
     "roads": [
@@ -203,42 +225,20 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-41 S",
-     "FL-5"
+     "US-1 N",
+     "FL-970"
     ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2027-01-02T14:24:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-41 N",
-     "FL-5"
-    ],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Bridge closed",
-    "start": "2027-01-02T14:24:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "FL-821 S",
-     "Florida's Tpke S"
-    ],
-    "delay_s": 745,
+    "delay_s": 514,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-02T15:59:45Z"
+    "start": "2027-01-02T16:24:15Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
      "FL-887 N"
     ],
-    "delay_s": 623,
+    "delay_s": 468,
     "magnitude": 3,
     "description": "Stationary traffic",
     "start": "2027-01-02T13:42:45Z"
@@ -246,43 +246,89 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 N",
-     "FL-5"
+     "FL-836 E"
     ],
-    "delay_s": 536,
+    "delay_s": 373,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-02T16:07:45Z"
+    "start": "2027-01-02T15:45:45Z"
    },
    {
     "county": "Miami-Dade",
     "roads": [
-     "FL-836 E"
+     "FL-821 S"
     ],
-    "delay_s": 432,
+    "delay_s": 220,
     "magnitude": 3,
     "description": "Stationary traffic",
-    "start": "2027-01-02T15:45:45Z"
+    "start": "2027-01-02T16:16:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "US-41 S",
+     "FL-5"
+    ],
+    "delay_s": 218,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-02T16:26:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "FL-970"
+    ],
+    "delay_s": 208,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-02T16:26:45Z"
    },
    {
     "county": "Broward",
     "roads": [
      "FL-A1A"
     ],
-    "delay_s": 304,
-    "magnitude": 3,
-    "description": "Stationary traffic",
+    "delay_s": 158,
+    "magnitude": 2,
+    "description": "Queuing traffic",
     "start": "2027-01-02T16:08:45Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 S",
+     "FL-5"
+    ],
+    "delay_s": 156,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-02T16:22:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "US-1 N",
+     "US-1 S",
+     "US-41 S",
+     "FL-5"
+    ],
+    "delay_s": 154,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-02T16:28:15Z"
    },
    {
     "county": "Broward",
     "roads": [
-     "FL-814"
+     "I-595 E"
     ],
-    "delay_s": 219,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-02T16:05:45Z"
+    "delay_s": 149,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-02T16:18:15Z"
    },
    {
     "county": "Miami-Dade",
@@ -291,21 +337,30 @@
      "US-41 N",
      "FL-5"
     ],
-    "delay_s": 194,
+    "delay_s": 142,
     "magnitude": 2,
     "description": "Queuing traffic",
     "start": "2027-01-02T15:53:15Z"
    },
    {
-    "county": "Miami-Dade",
+    "county": "Broward",
     "roads": [
-     "US-1 N",
-     "FL-5"
+     "FL-814"
     ],
-    "delay_s": 182,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-02T15:54:15Z"
+    "delay_s": 137,
+    "magnitude": 2,
+    "description": "Queuing traffic",
+    "start": "2027-01-02T16:05:45Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "FL-814"
+    ],
+    "delay_s": 135,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-02T16:05:45Z"
    },
    {
     "county": "Miami-Dade",
@@ -313,72 +368,20 @@
      "US-1 S",
      "FL-5"
     ],
-    "delay_s": 177,
+    "delay_s": 115,
+    "magnitude": 3,
+    "description": "Stationary traffic",
+    "start": "2027-01-02T16:26:15Z"
+   },
+   {
+    "county": "Broward",
+    "roads": [
+     "I-95 N"
+    ],
+    "delay_s": 98,
     "magnitude": 1,
     "description": "Slow traffic",
-    "start": "2027-01-02T16:11:15Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "US-1 N",
-     "FL-5"
-    ],
-    "delay_s": 166,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-02T15:55:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-838"
-    ],
-    "delay_s": 157,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-02T16:13:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 156,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-02T16:02:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-A1A"
-    ],
-    "delay_s": 127,
-    "magnitude": 3,
-    "description": "Stationary traffic",
-    "start": "2027-01-02T16:14:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-91 N",
-     "Florida's Tpke N"
-    ],
-    "delay_s": 109,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-02T16:10:15Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [
-     "FL-816"
-    ],
-    "delay_s": 107,
-    "magnitude": 2,
-    "description": "Queuing traffic",
-    "start": "2027-01-02T16:08:15Z"
+    "start": "2027-01-02T16:12:45Z"
    },
    {
     "county": "Broward",
@@ -393,13 +396,34 @@
    {
     "county": "Miami-Dade",
     "roads": [
-     "US-1 S",
+     "US-1 N",
      "FL-5"
     ],
-    "delay_s": 55,
+    "delay_s": 57,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-02T16:27:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "I-395 E"
+    ],
+    "delay_s": 46,
     "magnitude": 2,
     "description": "Queuing traffic",
-    "start": "2027-01-02T16:03:45Z"
+    "start": "2027-01-02T16:15:15Z"
+   },
+   {
+    "county": "Miami-Dade",
+    "roads": [
+     "FL-836 E",
+     "I-395 E"
+    ],
+    "delay_s": 41,
+    "magnitude": 1,
+    "description": "Slow traffic",
+    "start": "2027-01-02T16:21:45Z"
    },
    {
     "county": "Broward",
@@ -431,16 +455,6 @@
     "magnitude": 0,
     "description": "Roadworks; New roadworks layout",
     "start": "2026-12-13T10:08:45Z"
-   },
-   {
-    "county": "Miami-Dade",
-    "roads": [
-     "I-395 E"
-    ],
-    "delay_s": null,
-    "magnitude": 0,
-    "description": "Accident; Right lane closed",
-    "start": "2027-01-02T16:13:45Z"
    },
    {
     "county": "Broward",
@@ -481,25 +495,17 @@
     "magnitude": 4,
     "description": "Closed",
     "start": "2026-11-18T15:46:45Z"
-   },
-   {
-    "county": "Broward",
-    "roads": [],
-    "delay_s": null,
-    "magnitude": 4,
-    "description": "Closed",
-    "start": "2026-06-19T12:50:30Z"
    }
   ],
-  "incident_count": 196,
-  "named_count": 24,
-  "major_count": 5,
+  "incident_count": 200,
+  "named_count": 25,
+  "major_count": 3,
   "coverage": "Miami-Dade + Broward"
  },
  "closures": {
   "ok": true,
   "source": "FDOT District 6 + FL511",
-  "fetched_at": "2027-01-02T11:15:44-05:00",
+  "fetched_at": "2027-01-02T11:30:50-05:00",
   "closures": [
    {
     "source": "FDOT District 6",
@@ -540,7 +546,7 @@
  "tropics": {
   "ok": true,
   "source": "NOAA NHC MIATWOAT",
-  "fetched_at": "2027-01-02T11:15:45-05:00",
+  "fetched_at": "2027-01-02T11:30:50-05:00",
   "issued": "1005 AM EST Mon Dec 28 2026",
   "areas": [
    {
@@ -554,7 +560,7 @@
  "fuel": {
   "ok": true,
   "source": "AAA state gas price averages",
-  "fetched_at": "2027-01-02T11:15:45-05:00",
+  "fetched_at": "2027-01-02T11:30:50-05:00",
   "florida": "$3.1862",
   "national": "$3.3340",
   "diesel": "$4.8439",
@@ -563,7 +569,7 @@
  "news": {
   "ok": true,
   "source": "RSS (Local 10, WSVN, El Tiempo, Kyiv Independent, NPR)",
-  "fetched_at": "2027-01-02T11:15:45-05:00",
+  "fetched_at": "2027-01-02T11:30:52-05:00",
   "streams": {
    "local": [
     {
@@ -936,7 +942,7 @@
  "fires": {
   "ok": true,
   "source": "Local 10 Florida feed (keyword filter)",
-  "fetched_at": "2027-01-02T11:15:46-05:00",
+  "fetched_at": "2027-01-02T11:30:52-05:00",
   "items": [],
   "scanned": 3,
   "note": "Headline-level only. Acreage and containment need the article."
@@ -944,7 +950,7 @@
  "events": {
   "ok": true,
   "source": "GDACS (115) + USGS (14)",
-  "fetched_at": "2027-01-02T11:15:48-05:00",
+  "fetched_at": "2027-01-02T11:30:54-05:00",
   "events": [
    {
     "lat": 14.402,
@@ -2413,7 +2419,7 @@
  "world": {
   "ok": true,
   "source": "Derived from the RSS headlines in this brief",
-  "fetched_at": "2027-01-02T11:15:48-05:00",
+  "fetched_at": "2027-01-02T11:30:54-05:00",
   "countries": [
    {
     "iso": "IRN",
